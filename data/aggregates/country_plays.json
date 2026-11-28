@@ -1,19 +1,19 @@
 [
   {
     "country": "FR",
-    "plays": 65903,
+    "plays": 65905,
     "artists": 438,
     "songs": 1066
   },
   {
     "country": "US",
-    "plays": 64032,
+    "plays": 64035,
     "artists": 758,
     "songs": 1346
   },
   {
     "country": "GB",
-    "plays": 31972,
+    "plays": 31981,
     "artists": 272,
     "songs": 572
   },
@@ -31,7 +31,7 @@
   },
   {
     "country": "AU",
-    "plays": 5503,
+    "plays": 5504,
     "artists": 54,
     "songs": 91
   },

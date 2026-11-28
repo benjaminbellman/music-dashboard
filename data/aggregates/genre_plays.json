@@ -1,7 +1,7 @@
 [
   {
     "genre": "Pop",
-    "plays": 36347,
+    "plays": 36350,
     "songs": 715
   },
   {
@@ -76,7 +76,7 @@
   },
   {
     "genre": "mashup",
-    "plays": 2900,
+    "plays": 2903,
     "songs": 71
   },
   {
@@ -131,7 +131,7 @@
   },
   {
     "genre": "Vaporwave",
-    "plays": 755,
+    "plays": 758,
     "songs": 8
   },
   {
@@ -176,7 +176,7 @@
   },
   {
     "genre": "R & B",
-    "plays": 353,
+    "plays": 356,
     "songs": 10
   },
   {
@@ -360,6 +360,11 @@
     "songs": 3
   },
   {
+    "genre": "Soul",
+    "plays": 68,
+    "songs": 2
+  },
+  {
     "genre": "Blues",
     "plays": 67,
     "songs": 1
@@ -368,11 +373,6 @@
     "genre": "Rap",
     "plays": 67,
     "songs": 6
-  },
-  {
-    "genre": "Soul",
-    "plays": 65,
-    "songs": 2
   },
   {
     "genre": "Nu-Metal",
@@ -621,8 +621,8 @@
   },
   {
     "genre": "Unspecified",
-    "plays": 0,
-    "songs": 1
+    "plays": 1,
+    "songs": 2
   },
   {
     "genre": "Music",

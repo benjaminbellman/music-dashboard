@@ -335,16 +335,32 @@
     {
       "date": "2026-11-26",
       "plays": 12
+    },
+    {
+      "date": "2026-11-28",
+      "plays": 16
     }
   ],
   "windows": {
     "3d": {
       "days": 3,
-      "total_plays": 12,
+      "total_plays": 28,
       "top_artists": [
         {
           "artist": "Bon Entendeur",
+          "plays": 8
+        },
+        {
+          "artist": "Sade",
           "plays": 6
+        },
+        {
+          "artist": "Olivia Dean",
+          "plays": 3
+        },
+        {
+          "artist": "Saint Pepsi",
+          "plays": 3
         },
         {
           "artist": "Watermät",
@@ -357,28 +373,80 @@
         {
           "artist": "Lifelike",
           "plays": 2
+        },
+        {
+          "artist": "Boston Bun",
+          "plays": 1
+        },
+        {
+          "artist": "Flight Facilities",
+          "plays": 1
         }
       ],
       "top_genres": [
         {
           "genre": "mashup",
-          "plays": 6
+          "plays": 9
         },
         {
           "genre": "Dance",
           "plays": 4
         },
         {
+          "genre": "R & B",
+          "plays": 3
+        },
+        {
+          "genre": "Vaporwave",
+          "plays": 3
+        },
+        {
+          "genre": "Pop",
+          "plays": 3
+        },
+        {
+          "genre": "Soul",
+          "plays": 3
+        },
+        {
           "genre": "Electronic",
           "plays": 2
+        },
+        {
+          "genre": "Unspecified",
+          "plays": 1
         }
       ],
       "top_tracks": [
         {
           "song": "Decade Mixtape 2010's",
           "artist": "Bon Entendeur",
-          "plays": 6,
+          "plays": 8,
           "genre": "mashup"
+        },
+        {
+          "song": "Man I Need",
+          "artist": "Olivia Dean",
+          "plays": 3,
+          "genre": "R & B"
+        },
+        {
+          "song": "Enjoy yourself",
+          "artist": "Saint Pepsi",
+          "plays": 3,
+          "genre": "Vaporwave"
+        },
+        {
+          "song": "Hang On To Your Love",
+          "artist": "Sade",
+          "plays": 3,
+          "genre": "Pop"
+        },
+        {
+          "song": "Paradise",
+          "artist": "Sade",
+          "plays": 3,
+          "genre": "Soul"
         },
         {
           "song": "Bullit (Official Music Video)",
@@ -397,16 +465,28 @@
           "artist": "Lifelike",
           "plays": 2,
           "genre": "Electronic"
+        },
+        {
+          "song": "Missing You",
+          "artist": "Boston Bun",
+          "plays": 1,
+          "genre": "Unspecified"
+        },
+        {
+          "song": "2012 - 2022 Decade Mix",
+          "artist": "Flight Facilities",
+          "plays": 1,
+          "genre": "mashup"
         }
       ]
     },
     "14d": {
       "days": 14,
-      "total_plays": 1158,
+      "total_plays": 1174,
       "top_artists": [
         {
           "artist": "Bon Entendeur",
-          "plays": 42
+          "plays": 44
         },
         {
           "artist": "Joe Dassin",
@@ -512,7 +592,7 @@
         },
         {
           "genre": "Pop",
-          "plays": 216
+          "plays": 219
         },
         {
           "genre": "Variete Francaise",
@@ -555,11 +635,11 @@
           "plays": 24
         },
         {
-          "genre": "Oldies",
-          "plays": 18
+          "genre": "mashup",
+          "plays": 21
         },
         {
-          "genre": "mashup",
+          "genre": "Oldies",
           "plays": 18
         },
         {
@@ -723,6 +803,12 @@
           "genre": "Europop"
         },
         {
+          "song": "Decade Mixtape 2010's",
+          "artist": "Bon Entendeur",
+          "plays": 8,
+          "genre": "mashup"
+        },
+        {
           "song": "Nightwalk",
           "artist": "Lifelike",
           "plays": 8,
@@ -751,18 +837,12 @@
           "artist": "Angèle",
           "plays": 6,
           "genre": "Variete Francaise"
-        },
-        {
-          "song": "With Love",
-          "artist": "Hilary Duff",
-          "plays": 6,
-          "genre": "Pop"
         }
       ]
     },
     "30d": {
       "days": 30,
-      "total_plays": 2247,
+      "total_plays": 2263,
       "top_artists": [
         {
           "artist": "Daft Punk",
@@ -770,7 +850,7 @@
         },
         {
           "artist": "Bon Entendeur",
-          "plays": 51
+          "plays": 53
         },
         {
           "artist": "Joe Dassin",
@@ -868,7 +948,7 @@
       "top_genres": [
         {
           "genre": "Pop",
-          "plays": 504
+          "plays": 507
         },
         {
           "genre": "Dance",
@@ -919,11 +999,11 @@
           "plays": 39
         },
         {
-          "genre": "K-Pop",
-          "plays": 36
+          "genre": "mashup",
+          "plays": 39
         },
         {
-          "genre": "mashup",
+          "genre": "K-Pop",
           "plays": 36
         },
         {
@@ -947,6 +1027,10 @@
           "plays": 12
         },
         {
+          "genre": "Vaporwave",
+          "plays": 12
+        },
+        {
           "genre": "Soft Rock",
           "plays": 9
         },
@@ -960,10 +1044,6 @@
         },
         {
           "genre": "Latin",
-          "plays": 9
-        },
-        {
-          "genre": "Lowfi",
           "plays": 9
         }
       ],
@@ -1122,39 +1202,27 @@
     },
     "90d": {
       "days": 90,
-      "total_plays": 5738,
+      "total_plays": 4897,
       "top_artists": [
         {
+          "artist": "Bon Entendeur",
+          "plays": 121
+        },
+        {
           "artist": "Daft Punk",
-          "plays": 205
+          "plays": 120
         },
         {
           "artist": "Anri",
-          "plays": 124
-        },
-        {
-          "artist": "Bon Entendeur",
-          "plays": 119
+          "plays": 100
         },
         {
           "artist": "Purple Disco Machine",
           "plays": 73
         },
         {
-          "artist": "Joe Dassin",
-          "plays": 61
-        },
-        {
-          "artist": "Dua Lipa",
-          "plays": 57
-        },
-        {
           "artist": "Coldplay",
           "plays": 53
-        },
-        {
-          "artist": "Benjamin Bellman",
-          "plays": 46
         },
         {
           "artist": "Avicii",
@@ -1165,12 +1233,16 @@
           "plays": 44
         },
         {
-          "artist": "Jacques Brel",
-          "plays": 42
+          "artist": "Joe Dassin",
+          "plays": 44
         },
         {
           "artist": "The Weeknd",
           "plays": 41
+        },
+        {
+          "artist": "Dua Lipa",
+          "plays": 40
         },
         {
           "artist": "Global Communication",
@@ -1186,10 +1258,6 @@
         },
         {
           "artist": "DJ Alex Man, PHURS, Andreea Flavia",
-          "plays": 32
-        },
-        {
-          "artist": "MACROSS 82-99",
           "plays": 32
         },
         {
@@ -1221,50 +1289,58 @@
           "plays": 28
         },
         {
-          "artist": "PNL",
+          "artist": "Illit",
           "plays": 27
+        },
+        {
+          "artist": "Nicky Romero",
+          "plays": 26
+        },
+        {
+          "artist": "Clean Bandit",
+          "plays": 26
+        },
+        {
+          "artist": "Vantage",
+          "plays": 26
         }
       ],
       "top_genres": [
         {
           "genre": "Pop",
-          "plays": 1052
+          "plays": 970
         },
         {
           "genre": "Dance",
-          "plays": 1028
+          "plays": 926
         },
         {
           "genre": "Electronic",
-          "plays": 532
-        },
-        {
-          "genre": "Rock",
-          "plays": 389
-        },
-        {
-          "genre": "Variete Francaise",
-          "plays": 384
+          "plays": 430
         },
         {
           "genre": "Alternative",
           "plays": 364
         },
         {
-          "genre": "Hip Hop/Rap",
-          "plays": 287
+          "genre": "Rock",
+          "plays": 338
         },
         {
-          "genre": "Comedy",
-          "plays": 191
+          "genre": "Variete Francaise",
+          "plays": 299
+        },
+        {
+          "genre": "Hip Hop/Rap",
+          "plays": 185
         },
         {
           "genre": "City Pop",
-          "plays": 164
+          "plays": 140
         },
         {
-          "genre": "mashup",
-          "plays": 133
+          "genre": "Comedy",
+          "plays": 140
         },
         {
           "genre": "Future Funk",
@@ -1279,19 +1355,15 @@
           "plays": 86
         },
         {
-          "genre": "Variété française",
-          "plays": 76
+          "genre": "mashup",
+          "plays": 85
         },
         {
           "genre": "Soft Rock",
           "plays": 70
         },
         {
-          "genre": "Oldies",
-          "plays": 61
-        },
-        {
-          "genre": "Disco",
+          "genre": "Variété française",
           "plays": 59
         },
         {
@@ -1299,8 +1371,12 @@
           "plays": 58
         },
         {
-          "genre": "Funk",
+          "genre": "Oldies",
           "plays": 44
+        },
+        {
+          "genre": "Disco",
+          "plays": 42
         },
         {
           "genre": "Lowfi",
@@ -1315,16 +1391,20 @@
           "plays": 30
         },
         {
-          "genre": "Hip-hop/Rap",
-          "plays": 25
+          "genre": "Funk",
+          "plays": 27
         },
         {
           "genre": "Britpop",
           "plays": 25
         },
         {
-          "genre": "R & B",
-          "plays": 25
+          "genre": "Europop",
+          "plays": 22
+        },
+        {
+          "genre": "Latin",
+          "plays": 21
         }
       ],
       "top_tracks": [
@@ -1351,12 +1431,6 @@
           "artist": "DJ Alex Man, PHURS, Andreea Flavia",
           "plays": 32,
           "genre": "Dance"
-        },
-        {
-          "song": "Remember Summer Days (MACROSS 82-99 Bootleg)",
-          "artist": "Anri & MACROSS 82-99",
-          "plays": 32,
-          "genre": "City Pop"
         },
         {
           "song": "Memories",
@@ -1455,12 +1529,6 @@
           "genre": "City Pop"
         },
         {
-          "song": "Johnny B. Goode",
-          "artist": "Chuck Berry",
-          "plays": 23,
-          "genre": "Oldies"
-        },
-        {
           "song": "Get A Guitar",
           "artist": "Riize",
           "plays": 22,
@@ -1473,16 +1541,28 @@
           "genre": "Dance"
         },
         {
-          "song": "New Rules",
-          "artist": "Dua Lipa",
+          "song": "Paprika Opening Full",
+          "artist": "Satoshi Kon",
           "plays": 21,
-          "genre": "Pop"
+          "genre": "J-Pop"
+        },
+        {
+          "song": "This Is What It Feels Like",
+          "artist": "Armin van Buuren",
+          "plays": 20,
+          "genre": "Dance"
+        },
+        {
+          "song": "Can't stop the Loneliness",
+          "artist": "Anri & Night Tempo",
+          "plays": 18,
+          "genre": "Future Funk"
         }
       ]
     },
     "180d": {
       "days": 180,
-      "total_plays": 8515,
+      "total_plays": 8531,
       "top_artists": [
         {
           "artist": "Purple Disco Machine",
@@ -1498,7 +1578,7 @@
         },
         {
           "artist": "Bon Entendeur",
-          "plays": 164
+          "plays": 166
         },
         {
           "artist": "Anri",
@@ -1570,7 +1650,7 @@
         },
         {
           "artist": "Flight Facilities",
-          "plays": 49
+          "plays": 50
         },
         {
           "artist": "The Weeknd",
@@ -1592,7 +1672,7 @@
         },
         {
           "genre": "Pop",
-          "plays": 1532
+          "plays": 1535
         },
         {
           "genre": "Electronic",
@@ -1624,7 +1704,7 @@
         },
         {
           "genre": "mashup",
-          "plays": 193
+          "plays": 196
         },
         {
           "genre": "Future Funk",
@@ -1842,7 +1922,7 @@
     },
     "365d": {
       "days": 365,
-      "total_plays": 9528,
+      "total_plays": 9544,
       "top_artists": [
         {
           "artist": "Daft Punk",
@@ -1858,7 +1938,7 @@
         },
         {
           "artist": "Bon Entendeur",
-          "plays": 184
+          "plays": 186
         },
         {
           "artist": "Anri",
@@ -1938,7 +2018,7 @@
         },
         {
           "artist": "Flight Facilities",
-          "plays": 51
+          "plays": 52
         },
         {
           "artist": "John Newman",
@@ -1952,7 +2032,7 @@
         },
         {
           "genre": "Pop",
-          "plays": 1648
+          "plays": 1651
         },
         {
           "genre": "Electronic",
@@ -1983,12 +2063,12 @@
           "plays": 235
         },
         {
-          "genre": "Soft Rock",
-          "plays": 208
+          "genre": "mashup",
+          "plays": 210
         },
         {
-          "genre": "mashup",
-          "plays": 207
+          "genre": "Soft Rock",
+          "plays": 208
         },
         {
           "genre": "Future Funk",
@@ -2035,12 +2115,12 @@
           "plays": 42
         },
         {
-          "genre": "Country",
-          "plays": 41
+          "genre": "Vaporwave",
+          "plays": 42
         },
         {
-          "genre": "Vaporwave",
-          "plays": 39
+          "genre": "Country",
+          "plays": 41
         },
         {
           "genre": "Hip-Hop/Rap",
@@ -5018,6 +5098,11 @@
       "plays": 1
     },
     {
+      "date": "2026-11-28",
+      "id": "40b0d2c8c6f24246",
+      "plays": 3
+    },
+    {
       "date": "2026-05-02",
       "id": "40da54079480ac31",
       "plays": 1
@@ -5235,6 +5320,11 @@
     {
       "date": "2026-08-31",
       "id": "468f844d1d80f0a9",
+      "plays": 3
+    },
+    {
+      "date": "2026-11-28",
+      "id": "469dbeab3b43a7ae",
       "plays": 3
     },
     {
@@ -6716,6 +6806,11 @@
       "date": "2026-11-24",
       "id": "667ae318502195a2",
       "plays": 6
+    },
+    {
+      "date": "2026-11-28",
+      "id": "66ae4e98656ebc05",
+      "plays": 1
     },
     {
       "date": "2026-06-19",
@@ -8813,6 +8908,11 @@
       "plays": 6
     },
     {
+      "date": "2026-11-28",
+      "id": "97bbc1dc11c86f78",
+      "plays": 2
+    },
+    {
       "date": "2026-07-04",
       "id": "97c172fcc502b663",
       "plays": 14
@@ -10126,6 +10226,11 @@
       "date": "2026-10-17",
       "id": "b5f1fff06fb5641f",
       "plays": 16
+    },
+    {
+      "date": "2026-11-28",
+      "id": "b5f1fff06fb5641f",
+      "plays": 1
     },
     {
       "date": "2026-08-30",
@@ -11943,6 +12048,11 @@
       "plays": 4
     },
     {
+      "date": "2026-11-28",
+      "id": "e079df161e51d8bd",
+      "plays": 3
+    },
+    {
       "date": "2026-04-23",
       "id": "e08367a5638b68c7",
       "plays": 1
@@ -13073,6 +13183,11 @@
       "plays": 16
     },
     {
+      "date": "2026-11-28",
+      "id": "f6b07ec8f8c5203f",
+      "plays": 3
+    },
+    {
       "date": "2026-08-07",
       "id": "f6fc0fa7b645826f",
       "plays": 1
@@ -13464,6 +13579,6 @@
     }
   ],
   "first_snapshot": "2026-04-18",
-  "latest_snapshot": "2026-11-27",
-  "snapshot_count": 196
+  "latest_snapshot": "2026-11-28",
+  "snapshot_count": 197
 }
