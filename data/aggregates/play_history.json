@@ -344,103 +344,10 @@
   "windows": {
     "3d": {
       "days": 3,
-      "total_plays": 16,
-      "top_artists": [
-        {
-          "artist": "Sade",
-          "plays": 6
-        },
-        {
-          "artist": "Olivia Dean",
-          "plays": 3
-        },
-        {
-          "artist": "Saint Pepsi",
-          "plays": 3
-        },
-        {
-          "artist": "Bon Entendeur",
-          "plays": 2
-        },
-        {
-          "artist": "Boston Bun",
-          "plays": 1
-        },
-        {
-          "artist": "Flight Facilities",
-          "plays": 1
-        }
-      ],
-      "top_genres": [
-        {
-          "genre": "R & B",
-          "plays": 3
-        },
-        {
-          "genre": "Vaporwave",
-          "plays": 3
-        },
-        {
-          "genre": "mashup",
-          "plays": 3
-        },
-        {
-          "genre": "Pop",
-          "plays": 3
-        },
-        {
-          "genre": "Soul",
-          "plays": 3
-        },
-        {
-          "genre": "Unspecified",
-          "plays": 1
-        }
-      ],
-      "top_tracks": [
-        {
-          "song": "Man I Need",
-          "artist": "Olivia Dean",
-          "plays": 3,
-          "genre": "R & B"
-        },
-        {
-          "song": "Enjoy yourself",
-          "artist": "Saint Pepsi",
-          "plays": 3,
-          "genre": "Vaporwave"
-        },
-        {
-          "song": "Hang On To Your Love",
-          "artist": "Sade",
-          "plays": 3,
-          "genre": "Pop"
-        },
-        {
-          "song": "Paradise",
-          "artist": "Sade",
-          "plays": 3,
-          "genre": "Soul"
-        },
-        {
-          "song": "Decade Mixtape 2010's",
-          "artist": "Bon Entendeur",
-          "plays": 2,
-          "genre": "mashup"
-        },
-        {
-          "song": "Missing You",
-          "artist": "Boston Bun",
-          "plays": 1,
-          "genre": "Unspecified"
-        },
-        {
-          "song": "2012 - 2022 Decade Mix",
-          "artist": "Flight Facilities",
-          "plays": 1,
-          "genre": "mashup"
-        }
-      ]
+      "total_plays": 0,
+      "top_artists": [],
+      "top_genres": [],
+      "top_tracks": []
     },
     "14d": {
       "days": 14,
@@ -804,7 +711,7 @@
     },
     "30d": {
       "days": 30,
-      "total_plays": 1177,
+      "total_plays": 1174,
       "top_artists": [
         {
           "artist": "Bon Entendeur",
@@ -969,11 +876,11 @@
           "plays": 18
         },
         {
-          "genre": "House",
-          "plays": 15
+          "genre": "Folk",
+          "plays": 12
         },
         {
-          "genre": "Folk",
+          "genre": "House",
           "plays": 12
         },
         {
@@ -1524,7 +1431,7 @@
     },
     "180d": {
       "days": 180,
-      "total_plays": 8346,
+      "total_plays": 8324,
       "top_artists": [
         {
           "artist": "Purple Disco Machine",
@@ -1607,11 +1514,11 @@
           "plays": 51
         },
         {
-          "artist": "Flight Facilities",
-          "plays": 50
+          "artist": "Benjamin Bellman",
+          "plays": 48
         },
         {
-          "artist": "Benjamin Bellman",
+          "artist": "Flight Facilities",
           "plays": 48
         },
         {
@@ -1630,15 +1537,15 @@
       "top_genres": [
         {
           "genre": "Dance",
-          "plays": 1800
+          "plays": 1795
         },
         {
           "genre": "Pop",
-          "plays": 1509
+          "plays": 1503
         },
         {
           "genre": "Electronic",
-          "plays": 790
+          "plays": 789
         },
         {
           "genre": "Variete Francaise",
@@ -1650,11 +1557,11 @@
         },
         {
           "genre": "Alternative",
-          "plays": 493
+          "plays": 491
         },
         {
           "genre": "Hip Hop/Rap",
-          "plays": 422
+          "plays": 419
         },
         {
           "genre": "Comedy",
@@ -1666,7 +1573,7 @@
         },
         {
           "genre": "mashup",
-          "plays": 193
+          "plays": 191
         },
         {
           "genre": "Future Funk",
@@ -13541,6 +13448,6 @@
     }
   ],
   "first_snapshot": "2026-04-18",
-  "latest_snapshot": "2026-11-30",
-  "snapshot_count": 199
+  "latest_snapshot": "2026-12-01",
+  "snapshot_count": 200
 }
