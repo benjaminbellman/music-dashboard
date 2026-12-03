@@ -1431,7 +1431,7 @@
     },
     "180d": {
       "days": 180,
-      "total_plays": 8324,
+      "total_plays": 8226,
       "top_artists": [
         {
           "artist": "Purple Disco Machine",
@@ -1474,10 +1474,6 @@
           "plays": 65
         },
         {
-          "artist": "Avicii",
-          "plays": 64
-        },
-        {
           "artist": "Dua Lipa",
           "plays": 64
         },
@@ -1514,6 +1510,10 @@
           "plays": 51
         },
         {
+          "artist": "Avicii",
+          "plays": 50
+        },
+        {
           "artist": "Benjamin Bellman",
           "plays": 48
         },
@@ -1537,7 +1537,7 @@
       "top_genres": [
         {
           "genre": "Dance",
-          "plays": 1795
+          "plays": 1773
         },
         {
           "genre": "Pop",
@@ -1545,7 +1545,7 @@
         },
         {
           "genre": "Electronic",
-          "plays": 789
+          "plays": 753
         },
         {
           "genre": "Variete Francaise",
@@ -1553,15 +1553,15 @@
         },
         {
           "genre": "Rock",
-          "plays": 494
+          "plays": 486
         },
         {
           "genre": "Alternative",
-          "plays": 491
+          "plays": 475
         },
         {
           "genre": "Hip Hop/Rap",
-          "plays": 419
+          "plays": 411
         },
         {
           "genre": "Comedy",
@@ -1577,7 +1577,7 @@
         },
         {
           "genre": "Future Funk",
-          "plays": 152
+          "plays": 144
         },
         {
           "genre": "Soft Rock",
@@ -1752,12 +1752,6 @@
           "genre": "Dance"
         },
         {
-          "song": "Can I Call You Tonight",
-          "artist": "Dayglow",
-          "plays": 31,
-          "genre": "Alternative"
-        },
-        {
           "song": "Memories",
           "artist": "French 79",
           "plays": 30,
@@ -1786,6 +1780,12 @@
           "artist": "Aden Foyer",
           "plays": 29,
           "genre": "Pop"
+        },
+        {
+          "song": "Margaritaville",
+          "artist": "Jimmy Buffett",
+          "plays": 28,
+          "genre": "Rock"
         }
       ]
     },
@@ -13448,6 +13448,6 @@
     }
   ],
   "first_snapshot": "2026-04-18",
-  "latest_snapshot": "2026-12-02",
-  "snapshot_count": 201
+  "latest_snapshot": "2026-12-03",
+  "snapshot_count": 202
 }
