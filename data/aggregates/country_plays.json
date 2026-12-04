@@ -1,13 +1,13 @@
 [
   {
     "country": "FR",
-    "plays": 65905,
+    "plays": 65921,
     "artists": 438,
     "songs": 1066
   },
   {
     "country": "US",
-    "plays": 64035,
+    "plays": 64041,
     "artists": 758,
     "songs": 1346
   },
@@ -91,7 +91,7 @@
   },
   {
     "country": "CO",
-    "plays": 892,
+    "plays": 894,
     "artists": 5,
     "songs": 14
   },
