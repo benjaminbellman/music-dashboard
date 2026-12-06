@@ -1190,7 +1190,7 @@
     },
     "90d": {
       "days": 90,
-      "total_plays": 4639,
+      "total_plays": 4615,
       "top_artists": [
         {
           "artist": "Bon Entendeur",
@@ -1304,7 +1304,7 @@
         },
         {
           "genre": "Electronic",
-          "plays": 417
+          "plays": 393
         },
         {
           "genre": "Alternative",
@@ -1481,12 +1481,6 @@
           "genre": "Dance"
         },
         {
-          "song": "Elevator",
-          "artist": "Beachcrimes & Tia Tia",
-          "plays": 24,
-          "genre": "Electronic"
-        },
-        {
           "song": "What the Cat ?",
           "artist": "Camellia",
           "plays": 24,
@@ -1545,12 +1539,18 @@
           "artist": "Armin van Buuren",
           "plays": 20,
           "genre": "Dance"
+        },
+        {
+          "song": "Can't stop the Loneliness",
+          "artist": "Anri & Night Tempo",
+          "plays": 18,
+          "genre": "Future Funk"
         }
       ]
     },
     "180d": {
       "days": 180,
-      "total_plays": 8211,
+      "total_plays": 8148,
       "top_artists": [
         {
           "artist": "Purple Disco Machine",
@@ -1585,16 +1585,8 @@
           "plays": 67
         },
         {
-          "artist": "France Football Anthem",
-          "plays": 65
-        },
-        {
           "artist": "Dua Lipa",
           "plays": 64
-        },
-        {
-          "artist": "442oons",
-          "plays": 60
         },
         {
           "artist": "Milky",
@@ -1603,6 +1595,10 @@
         {
           "artist": "Michael Jackson",
           "plays": 57
+        },
+        {
+          "artist": "France Football Anthem",
+          "plays": 56
         },
         {
           "artist": "DJ Alex Man, PHURS, Andreea Flavia",
@@ -1651,6 +1647,10 @@
         {
           "artist": "Tom Petty & the Heartbreakers",
           "plays": 44
+        },
+        {
+          "artist": "Jacques Brel",
+          "plays": 43
         }
       ],
       "top_genres": [
@@ -1660,7 +1660,7 @@
         },
         {
           "genre": "Pop",
-          "plays": 1503
+          "plays": 1483
         },
         {
           "genre": "Electronic",
@@ -1668,7 +1668,7 @@
         },
         {
           "genre": "Variete Francaise",
-          "plays": 550
+          "plays": 541
         },
         {
           "genre": "Rock",
@@ -1684,7 +1684,7 @@
         },
         {
           "genre": "Comedy",
-          "plays": 254
+          "plays": 223
         },
         {
           "genre": "City Pop",
@@ -1765,7 +1765,7 @@
         {
           "song": "Sous les lumières de Paris",
           "artist": "France Football Anthem",
-          "plays": 65,
+          "plays": 56,
           "genre": "Variete Francaise"
         },
         {
@@ -1889,12 +1889,6 @@
           "genre": "Pop"
         },
         {
-          "song": "Disappointed",
-          "artist": "Electronic",
-          "plays": 29,
-          "genre": "Pop"
-        },
-        {
           "song": "The Ballet Girl",
           "artist": "Aden Foyer",
           "plays": 29,
@@ -1903,6 +1897,12 @@
         {
           "song": "Margaritaville",
           "artist": "Jimmy Buffett",
+          "plays": 28,
+          "genre": "Rock"
+        },
+        {
+          "song": "How Far We've Come",
+          "artist": "Matchbox Twenty",
           "plays": 28,
           "genre": "Rock"
         }
@@ -13607,6 +13607,6 @@
     }
   ],
   "first_snapshot": "2026-04-18",
-  "latest_snapshot": "2026-12-04",
-  "snapshot_count": 203
+  "latest_snapshot": "2026-12-05",
+  "snapshot_count": 204
 }
