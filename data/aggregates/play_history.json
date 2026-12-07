@@ -348,125 +348,10 @@
   "windows": {
     "3d": {
       "days": 3,
-      "total_plays": 48,
-      "top_artists": [
-        {
-          "artist": "Boston Bun",
-          "plays": 24
-        },
-        {
-          "artist": "Bon Entendeur",
-          "plays": 10
-        },
-        {
-          "artist": "Moby",
-          "plays": 4
-        },
-        {
-          "artist": "Mr.Vtage",
-          "plays": 2
-        },
-        {
-          "artist": "Shakira",
-          "plays": 2
-        },
-        {
-          "artist": "Horalion",
-          "plays": 2
-        },
-        {
-          "artist": "Shakedown",
-          "plays": 2
-        },
-        {
-          "artist": "Synapson",
-          "plays": 2
-        }
-      ],
-      "top_genres": [
-        {
-          "genre": "Unspecified",
-          "plays": 24
-        },
-        {
-          "genre": "mashup",
-          "plays": 10
-        },
-        {
-          "genre": "Alternative",
-          "plays": 4
-        },
-        {
-          "genre": "Future Funk",
-          "plays": 2
-        },
-        {
-          "genre": "Pop",
-          "plays": 2
-        },
-        {
-          "genre": "Electronic",
-          "plays": 2
-        },
-        {
-          "genre": "Dance",
-          "plays": 2
-        },
-        {
-          "genre": "World",
-          "plays": 2
-        }
-      ],
-      "top_tracks": [
-        {
-          "song": "Missing You",
-          "artist": "Boston Bun",
-          "plays": 24,
-          "genre": "Unspecified"
-        },
-        {
-          "song": "Decade Mixtape 2010's",
-          "artist": "Bon Entendeur",
-          "plays": 10,
-          "genre": "mashup"
-        },
-        {
-          "song": "We Are All Made of Stars",
-          "artist": "Moby",
-          "plays": 4,
-          "genre": "Alternative"
-        },
-        {
-          "song": "Tropical Coctel (ft. tuuwa)",
-          "artist": "Mr.Vtage",
-          "plays": 2,
-          "genre": "Future Funk"
-        },
-        {
-          "song": "Waka Waka (This Time for Africa) [The Official 2010 FIFA World Cup Song] {feat. Freshlyground}",
-          "artist": "Shakira",
-          "plays": 2,
-          "genre": "Pop"
-        },
-        {
-          "song": "Autobahn (Horalion Remix)",
-          "artist": "Horalion & Kraftwek",
-          "plays": 2,
-          "genre": "Electronic"
-        },
-        {
-          "song": "At Night (Alan Braxe Remix)",
-          "artist": "Shakedown",
-          "plays": 2,
-          "genre": "Dance"
-        },
-        {
-          "song": "Soro Te Karaba (feat. Victor Démé)",
-          "artist": "Synapson",
-          "plays": 2,
-          "genre": "World"
-        }
-      ]
+      "total_plays": 0,
+      "top_artists": [],
+      "top_genres": [],
+      "top_tracks": []
     },
     "14d": {
       "days": 14,
@@ -1190,7 +1075,7 @@
     },
     "90d": {
       "days": 90,
-      "total_plays": 4615,
+      "total_plays": 4614,
       "top_artists": [
         {
           "artist": "Bon Entendeur",
@@ -1304,7 +1189,7 @@
         },
         {
           "genre": "Electronic",
-          "plays": 393
+          "plays": 392
         },
         {
           "genre": "Alternative",
@@ -1550,7 +1435,7 @@
     },
     "180d": {
       "days": 180,
-      "total_plays": 8148,
+      "total_plays": 8141,
       "top_artists": [
         {
           "artist": "Purple Disco Machine",
@@ -1562,7 +1447,7 @@
         },
         {
           "artist": "Kungs",
-          "plays": 225
+          "plays": 224
         },
         {
           "artist": "Bon Entendeur",
@@ -1656,7 +1541,7 @@
       "top_genres": [
         {
           "genre": "Dance",
-          "plays": 1759
+          "plays": 1757
         },
         {
           "genre": "Pop",
@@ -1668,7 +1553,7 @@
         },
         {
           "genre": "Variete Francaise",
-          "plays": 541
+          "plays": 540
         },
         {
           "genre": "Rock",
@@ -1676,7 +1561,7 @@
         },
         {
           "genre": "Alternative",
-          "plays": 477
+          "plays": 476
         },
         {
           "genre": "Hip Hop/Rap",
@@ -1696,7 +1581,7 @@
         },
         {
           "genre": "Future Funk",
-          "plays": 146
+          "plays": 145
         },
         {
           "genre": "Soft Rock",
@@ -1867,7 +1752,7 @@
         {
           "song": "Tell Me Why",
           "artist": "Supermode",
-          "plays": 31,
+          "plays": 30,
           "genre": "Dance"
         },
         {
@@ -13607,6 +13492,6 @@
     }
   ],
   "first_snapshot": "2026-04-18",
-  "latest_snapshot": "2026-12-06",
-  "snapshot_count": 205
+  "latest_snapshot": "2026-12-07",
+  "snapshot_count": 206
 }
