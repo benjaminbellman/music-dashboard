@@ -355,209 +355,113 @@
     },
     "14d": {
       "days": 14,
-      "total_plays": 1222,
+      "total_plays": 76,
       "top_artists": [
-        {
-          "artist": "Bon Entendeur",
-          "plays": 54
-        },
-        {
-          "artist": "Joe Dassin",
-          "plays": 36
-        },
-        {
-          "artist": "Anri",
-          "plays": 30
-        },
         {
           "artist": "Boston Bun",
           "plays": 25
         },
         {
-          "artist": "Maes, Ninho",
-          "plays": 24
-        },
-        {
-          "artist": "Avicii",
-          "plays": 24
-        },
-        {
-          "artist": "Supermode",
-          "plays": 24
-        },
-        {
-          "artist": "Matchbox Twenty",
-          "plays": 24
-        },
-        {
-          "artist": "S. Kiyotaka & Omega Tribe",
-          "plays": 24
-        },
-        {
-          "artist": "Daft Punk",
+          "artist": "Bon Entendeur",
           "plays": 18
         },
         {
-          "artist": "Nicky Romero",
-          "plays": 18
+          "artist": "Sade",
+          "plays": 6
         },
         {
-          "artist": "Night Tempo",
-          "plays": 18
+          "artist": "Moby",
+          "plays": 4
         },
         {
-          "artist": "Coldplay",
-          "plays": 18
+          "artist": "Olivia Dean",
+          "plays": 3
+        },
+        {
+          "artist": "Saint Pepsi",
+          "plays": 3
+        },
+        {
+          "artist": "Mr.Vtage",
+          "plays": 2
+        },
+        {
+          "artist": "Watermät",
+          "plays": 2
+        },
+        {
+          "artist": "Shakira",
+          "plays": 2
+        },
+        {
+          "artist": "Horalion",
+          "plays": 2
+        },
+        {
+          "artist": "La Roux",
+          "plays": 2
+        },
+        {
+          "artist": "Shakedown",
+          "plays": 2
         },
         {
           "artist": "Lifelike",
-          "plays": 14
+          "plays": 2
         },
         {
-          "artist": "Myles Smith",
-          "plays": 12
+          "artist": "Synapson",
+          "plays": 2
         },
         {
-          "artist": "Tseba",
-          "plays": 12
-        },
-        {
-          "artist": "Breakbot",
-          "plays": 12
-        },
-        {
-          "artist": "Lola Marsh",
-          "plays": 12
-        },
-        {
-          "artist": "The Weeknd",
-          "plays": 12
-        },
-        {
-          "artist": "Kate Bush",
-          "plays": 12
-        },
-        {
-          "artist": "Tony Igy",
-          "plays": 12
-        },
-        {
-          "artist": "Dua Lipa",
-          "plays": 12
-        },
-        {
-          "artist": "Polo & Pan",
-          "plays": 12
-        },
-        {
-          "artist": "Kate Ryan",
-          "plays": 12
-        },
-        {
-          "artist": "David Guetta",
-          "plays": 12
+          "artist": "Flight Facilities",
+          "plays": 1
         }
       ],
       "top_genres": [
-        {
-          "genre": "Dance",
-          "plays": 228
-        },
-        {
-          "genre": "Pop",
-          "plays": 221
-        },
-        {
-          "genre": "Variete Francaise",
-          "plays": 114
-        },
-        {
-          "genre": "Rock",
-          "plays": 96
-        },
-        {
-          "genre": "Alternative",
-          "plays": 76
-        },
-        {
-          "genre": "Electronic",
-          "plays": 76
-        },
-        {
-          "genre": "Hip Hop/Rap",
-          "plays": 66
-        },
-        {
-          "genre": "City Pop",
-          "plays": 42
-        },
-        {
-          "genre": "Future Funk",
-          "plays": 38
-        },
-        {
-          "genre": "Soundtrack",
-          "plays": 36
-        },
-        {
-          "genre": "mashup",
-          "plays": 31
-        },
-        {
-          "genre": "Variété française",
-          "plays": 30
-        },
         {
           "genre": "Unspecified",
           "plays": 25
         },
         {
-          "genre": "Comedy",
-          "plays": 24
+          "genre": "mashup",
+          "plays": 19
         },
         {
-          "genre": "Oldies",
-          "plays": 18
-        },
-        {
-          "genre": "Europop",
-          "plays": 18
-        },
-        {
-          "genre": "Folk",
-          "plays": 12
-        },
-        {
-          "genre": "House",
-          "plays": 12
-        },
-        {
-          "genre": "Nu Disco / Funk",
+          "genre": "Dance",
           "plays": 6
         },
         {
-          "genre": "R&B",
-          "plays": 6
+          "genre": "Pop",
+          "plays": 5
         },
         {
-          "genre": "Jazz",
-          "plays": 6
+          "genre": "Electronic",
+          "plays": 4
         },
         {
-          "genre": "Hip-Hop",
-          "plays": 6
+          "genre": "Alternative",
+          "plays": 4
         },
         {
-          "genre": "Funk",
-          "plays": 6
+          "genre": "R & B",
+          "plays": 3
         },
         {
-          "genre": "Musique francophone",
-          "plays": 6
+          "genre": "Vaporwave",
+          "plays": 3
         },
         {
-          "genre": "Country",
-          "plays": 6
+          "genre": "Soul",
+          "plays": 3
+        },
+        {
+          "genre": "Future Funk",
+          "plays": 2
+        },
+        {
+          "genre": "World",
+          "plays": 2
         }
       ],
       "top_tracks": [
@@ -568,148 +472,94 @@
           "genre": "Unspecified"
         },
         {
-          "song": "Distant",
-          "artist": "Maes, Ninho",
-          "plays": 24,
-          "genre": "Hip Hop/Rap"
-        },
-        {
-          "song": "Tell Me Why",
-          "artist": "Supermode",
-          "plays": 24,
-          "genre": "Dance"
-        },
-        {
-          "song": "How Far We've Come",
-          "artist": "Matchbox Twenty",
-          "plays": 24,
-          "genre": "Rock"
-        },
-        {
-          "song": "FUTARI NO NATSU MONOGATARI NEVER ENDING SUMMER",
-          "artist": "S. Kiyotaka & Omega Tribe",
-          "plays": 24,
-          "genre": "City Pop"
-        },
-        {
-          "song": "I Could Be the One [Avicii vs Nicky Romero] [Noonie Bao Acoustic Mix]",
-          "artist": "Avicii & Nicky Romero",
-          "plays": 18,
-          "genre": "Dance"
-        },
-        {
-          "song": "Can't stop the Loneliness",
-          "artist": "Anri & Night Tempo",
-          "plays": 18,
-          "genre": "Future Funk"
-        },
-        {
           "song": "Decade Mixtape 2010's",
           "artist": "Bon Entendeur",
           "plays": 18,
           "genre": "mashup"
         },
         {
-          "song": "L'equipe a jojo",
-          "artist": "Joe Dassin",
-          "plays": 18,
-          "genre": "Variete Francaise"
+          "song": "We Are All Made of Stars",
+          "artist": "Moby",
+          "plays": 4,
+          "genre": "Alternative"
         },
         {
-          "song": "Nice To Meet You",
-          "artist": "Myles Smith",
-          "plays": 12,
+          "song": "Man I Need",
+          "artist": "Olivia Dean",
+          "plays": 3,
+          "genre": "R & B"
+        },
+        {
+          "song": "Enjoy yourself",
+          "artist": "Saint Pepsi",
+          "plays": 3,
+          "genre": "Vaporwave"
+        },
+        {
+          "song": "Hang On To Your Love",
+          "artist": "Sade",
+          "plays": 3,
           "genre": "Pop"
         },
         {
-          "song": "Must Be Love (feat. Electric Fields)",
-          "artist": "Tseba",
-          "plays": 12,
-          "genre": "Pop"
+          "song": "Paradise",
+          "artist": "Sade",
+          "plays": 3,
+          "genre": "Soul"
         },
         {
-          "song": "Something Stupid",
-          "artist": "Lola Marsh",
-          "plays": 12,
-          "genre": "Soundtrack"
+          "song": "Tropical Coctel (ft. tuuwa)",
+          "artist": "Mr.Vtage",
+          "plays": 2,
+          "genre": "Future Funk"
         },
         {
-          "song": "Running up that Hill",
-          "artist": "Kate Bush",
-          "plays": 12,
-          "genre": "Pop"
-        },
-        {
-          "song": "Astronomia (Medieval Tavern Version)",
-          "artist": "Tony Igy",
-          "plays": 12,
-          "genre": "Folk"
-        },
-        {
-          "song": "Désenchantée",
-          "artist": "Kate Ryan",
-          "plays": 12,
-          "genre": "Pop"
-        },
-        {
-          "song": "L'amour",
-          "artist": "Bon Entendeur & Moulidgi",
-          "plays": 12,
+          "song": "Bullit (Official Music Video)",
+          "artist": "Watermät",
+          "plays": 2,
           "genre": "Dance"
         },
         {
-          "song": "Someone You Loved (Future Humans Remix)",
-          "artist": "Lewis Capaldi",
-          "plays": 12,
-          "genre": "Dance"
-        },
-        {
-          "song": "Around the World / Harder Better Faster Stronger",
-          "artist": "Daft Punk",
-          "plays": 12,
-          "genre": "Dance"
-        },
-        {
-          "song": "Anywhere",
-          "artist": "Rita Ora",
-          "plays": 12,
+          "song": "Waka Waka (This Time for Africa) [The Official 2010 FIFA World Cup Song] {feat. Freshlyground}",
+          "artist": "Shakira",
+          "plays": 2,
           "genre": "Pop"
         },
         {
-          "song": "Call On Me",
-          "artist": "Daft Punk (Thomas Bangalter & DJ Falcon as Together)",
-          "plays": 12,
+          "song": "Autobahn (Horalion Remix)",
+          "artist": "Horalion & Kraftwek",
+          "plays": 2,
+          "genre": "Electronic"
+        },
+        {
+          "song": "Bulletproof",
+          "artist": "La Roux",
+          "plays": 2,
           "genre": "Dance"
         },
         {
-          "song": "Cry For You",
-          "artist": "September",
-          "plays": 12,
-          "genre": "Europop"
+          "song": "At Night (Alan Braxe Remix)",
+          "artist": "Shakedown",
+          "plays": 2,
+          "genre": "Dance"
         },
         {
           "song": "Nightwalk",
           "artist": "Lifelike",
-          "plays": 8,
+          "plays": 2,
           "genre": "Electronic"
         },
         {
-          "song": "Johnny B. Goode",
-          "artist": "Chuck Berry",
-          "plays": 6,
-          "genre": "Oldies"
+          "song": "Soro Te Karaba (feat. Victor Démé)",
+          "artist": "Synapson",
+          "plays": 2,
+          "genre": "World"
         },
         {
-          "song": "Windy Summer",
-          "artist": "Anri",
-          "plays": 6,
-          "genre": "City Pop"
-        },
-        {
-          "song": "High Life",
-          "artist": "Daft Punk",
-          "plays": 6,
-          "genre": "Dance"
+          "song": "2012 - 2022 Decade Mix",
+          "artist": "Flight Facilities",
+          "plays": 1,
+          "genre": "mashup"
         }
       ]
     },
@@ -1435,7 +1285,7 @@
     },
     "180d": {
       "days": 180,
-      "total_plays": 8141,
+      "total_plays": 8087,
       "top_artists": [
         {
           "artist": "Purple Disco Machine",
@@ -1443,7 +1293,7 @@
         },
         {
           "artist": "Daft Punk",
-          "plays": 265
+          "plays": 262
         },
         {
           "artist": "Kungs",
@@ -1459,7 +1309,7 @@
         },
         {
           "artist": "David Guetta",
-          "plays": 101
+          "plays": 100
         },
         {
           "artist": "Joe Dassin",
@@ -1519,7 +1369,7 @@
         },
         {
           "artist": "Flight Facilities",
-          "plays": 48
+          "plays": 46
         },
         {
           "artist": "The Weeknd",
@@ -1541,27 +1391,27 @@
       "top_genres": [
         {
           "genre": "Dance",
-          "plays": 1757
+          "plays": 1747
         },
         {
           "genre": "Pop",
-          "plays": 1483
+          "plays": 1469
         },
         {
           "genre": "Electronic",
-          "plays": 749
+          "plays": 740
         },
         {
           "genre": "Variete Francaise",
-          "plays": 540
+          "plays": 538
         },
         {
           "genre": "Rock",
-          "plays": 480
+          "plays": 476
         },
         {
           "genre": "Alternative",
-          "plays": 476
+          "plays": 473
         },
         {
           "genre": "Hip Hop/Rap",
@@ -1577,7 +1427,7 @@
         },
         {
           "genre": "mashup",
-          "plays": 201
+          "plays": 199
         },
         {
           "genre": "Future Funk",
@@ -1585,11 +1435,11 @@
         },
         {
           "genre": "Soft Rock",
-          "plays": 138
+          "plays": 137
         },
         {
           "genre": "Soundtrack",
-          "plays": 116
+          "plays": 115
         },
         {
           "genre": "House",
@@ -1601,7 +1451,7 @@
         },
         {
           "genre": "Oldies",
-          "plays": 83
+          "plays": 82
         },
         {
           "genre": "K-Pop",
@@ -1621,15 +1471,15 @@
         },
         {
           "genre": "Lowfi",
-          "plays": 44
+          "plays": 43
         },
         {
           "genre": "Country",
-          "plays": 37
+          "plays": 36
         },
         {
           "genre": "Latin",
-          "plays": 35
+          "plays": 33
         },
         {
           "genre": "Hip-Hop/Rap",
@@ -13492,6 +13342,6 @@
     }
   ],
   "first_snapshot": "2026-04-18",
-  "latest_snapshot": "2026-12-07",
-  "snapshot_count": 206
+  "latest_snapshot": "2026-12-08",
+  "snapshot_count": 207
 }
