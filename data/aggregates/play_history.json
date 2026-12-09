@@ -1285,7 +1285,7 @@
     },
     "180d": {
       "days": 180,
-      "total_plays": 8087,
+      "total_plays": 8075,
       "top_artists": [
         {
           "artist": "Purple Disco Machine",
@@ -1293,7 +1293,7 @@
         },
         {
           "artist": "Daft Punk",
-          "plays": 262
+          "plays": 259
         },
         {
           "artist": "Kungs",
@@ -1309,7 +1309,7 @@
         },
         {
           "artist": "David Guetta",
-          "plays": 100
+          "plays": 99
         },
         {
           "artist": "Joe Dassin",
@@ -1369,7 +1369,7 @@
         },
         {
           "artist": "Flight Facilities",
-          "plays": 46
+          "plays": 45
         },
         {
           "artist": "The Weeknd",
@@ -1391,7 +1391,7 @@
       "top_genres": [
         {
           "genre": "Dance",
-          "plays": 1747
+          "plays": 1744
         },
         {
           "genre": "Pop",
@@ -1418,16 +1418,16 @@
           "plays": 409
         },
         {
-          "genre": "Comedy",
-          "plays": 223
-        },
-        {
           "genre": "City Pop",
           "plays": 217
         },
         {
+          "genre": "Comedy",
+          "plays": 216
+        },
+        {
           "genre": "mashup",
-          "plays": 199
+          "plays": 198
         },
         {
           "genre": "Future Funk",
@@ -1443,7 +1443,7 @@
         },
         {
           "genre": "House",
-          "plays": 95
+          "plays": 94
         },
         {
           "genre": "Variété française",
@@ -13342,6 +13342,6 @@
     }
   ],
   "first_snapshot": "2026-04-18",
-  "latest_snapshot": "2026-12-08",
-  "snapshot_count": 207
+  "latest_snapshot": "2026-12-09",
+  "snapshot_count": 208
 }
