@@ -355,7 +355,7 @@
     },
     "14d": {
       "days": 14,
-      "total_plays": 76,
+      "total_plays": 64,
       "top_artists": [
         {
           "artist": "Boston Bun",
@@ -363,7 +363,7 @@
         },
         {
           "artist": "Bon Entendeur",
-          "plays": 18
+          "plays": 12
         },
         {
           "artist": "Sade",
@@ -386,10 +386,6 @@
           "plays": 2
         },
         {
-          "artist": "Watermät",
-          "plays": 2
-        },
-        {
           "artist": "Shakira",
           "plays": 2
         },
@@ -398,15 +394,7 @@
           "plays": 2
         },
         {
-          "artist": "La Roux",
-          "plays": 2
-        },
-        {
           "artist": "Shakedown",
-          "plays": 2
-        },
-        {
-          "artist": "Lifelike",
           "plays": 2
         },
         {
@@ -425,19 +413,11 @@
         },
         {
           "genre": "mashup",
-          "plays": 19
-        },
-        {
-          "genre": "Dance",
-          "plays": 6
+          "plays": 13
         },
         {
           "genre": "Pop",
           "plays": 5
-        },
-        {
-          "genre": "Electronic",
-          "plays": 4
         },
         {
           "genre": "Alternative",
@@ -460,6 +440,14 @@
           "plays": 2
         },
         {
+          "genre": "Electronic",
+          "plays": 2
+        },
+        {
+          "genre": "Dance",
+          "plays": 2
+        },
+        {
           "genre": "World",
           "plays": 2
         }
@@ -474,7 +462,7 @@
         {
           "song": "Decade Mixtape 2010's",
           "artist": "Bon Entendeur",
-          "plays": 18,
+          "plays": 12,
           "genre": "mashup"
         },
         {
@@ -514,12 +502,6 @@
           "genre": "Future Funk"
         },
         {
-          "song": "Bullit (Official Music Video)",
-          "artist": "Watermät",
-          "plays": 2,
-          "genre": "Dance"
-        },
-        {
           "song": "Waka Waka (This Time for Africa) [The Official 2010 FIFA World Cup Song] {feat. Freshlyground}",
           "artist": "Shakira",
           "plays": 2,
@@ -532,22 +514,10 @@
           "genre": "Electronic"
         },
         {
-          "song": "Bulletproof",
-          "artist": "La Roux",
-          "plays": 2,
-          "genre": "Dance"
-        },
-        {
           "song": "At Night (Alan Braxe Remix)",
           "artist": "Shakedown",
           "plays": 2,
           "genre": "Dance"
-        },
-        {
-          "song": "Nightwalk",
-          "artist": "Lifelike",
-          "plays": 2,
-          "genre": "Electronic"
         },
         {
           "song": "Soro Te Karaba (feat. Victor Démé)",
@@ -1285,7 +1255,7 @@
     },
     "180d": {
       "days": 180,
-      "total_plays": 8075,
+      "total_plays": 8071,
       "top_artists": [
         {
           "artist": "Purple Disco Machine",
@@ -1340,15 +1310,15 @@
           "plays": 56
         },
         {
-          "artist": "Polo & Pan",
-          "plays": 55
-        },
-        {
           "artist": "Oliver Tree & Robin Schulz",
           "plays": 55
         },
         {
           "artist": "Britney Spears",
+          "plays": 54
+        },
+        {
+          "artist": "Polo & Pan",
           "plays": 54
         },
         {
@@ -1391,7 +1361,7 @@
       "top_genres": [
         {
           "genre": "Dance",
-          "plays": 1744
+          "plays": 1743
         },
         {
           "genre": "Pop",
@@ -1399,7 +1369,7 @@
         },
         {
           "genre": "Electronic",
-          "plays": 740
+          "plays": 738
         },
         {
           "genre": "Variete Francaise",
@@ -1411,7 +1381,7 @@
         },
         {
           "genre": "Alternative",
-          "plays": 473
+          "plays": 472
         },
         {
           "genre": "Hip Hop/Rap",
@@ -13342,6 +13312,6 @@
     }
   ],
   "first_snapshot": "2026-04-18",
-  "latest_snapshot": "2026-12-09",
-  "snapshot_count": 208
+  "latest_snapshot": "2026-12-10",
+  "snapshot_count": 209
 }
