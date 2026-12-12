@@ -355,31 +355,19 @@
     },
     "14d": {
       "days": 14,
-      "total_plays": 64,
+      "total_plays": 48,
       "top_artists": [
         {
           "artist": "Boston Bun",
-          "plays": 25
+          "plays": 24
         },
         {
           "artist": "Bon Entendeur",
-          "plays": 12
-        },
-        {
-          "artist": "Sade",
-          "plays": 6
+          "plays": 10
         },
         {
           "artist": "Moby",
           "plays": 4
-        },
-        {
-          "artist": "Olivia Dean",
-          "plays": 3
-        },
-        {
-          "artist": "Saint Pepsi",
-          "plays": 3
         },
         {
           "artist": "Mr.Vtage",
@@ -400,43 +388,27 @@
         {
           "artist": "Synapson",
           "plays": 2
-        },
-        {
-          "artist": "Flight Facilities",
-          "plays": 1
         }
       ],
       "top_genres": [
         {
           "genre": "Unspecified",
-          "plays": 25
+          "plays": 24
         },
         {
           "genre": "mashup",
-          "plays": 13
-        },
-        {
-          "genre": "Pop",
-          "plays": 5
+          "plays": 10
         },
         {
           "genre": "Alternative",
           "plays": 4
         },
         {
-          "genre": "R & B",
-          "plays": 3
-        },
-        {
-          "genre": "Vaporwave",
-          "plays": 3
-        },
-        {
-          "genre": "Soul",
-          "plays": 3
-        },
-        {
           "genre": "Future Funk",
+          "plays": 2
+        },
+        {
+          "genre": "Pop",
           "plays": 2
         },
         {
@@ -456,13 +428,13 @@
         {
           "song": "Missing You",
           "artist": "Boston Bun",
-          "plays": 25,
+          "plays": 24,
           "genre": "Unspecified"
         },
         {
           "song": "Decade Mixtape 2010's",
           "artist": "Bon Entendeur",
-          "plays": 12,
+          "plays": 10,
           "genre": "mashup"
         },
         {
@@ -470,30 +442,6 @@
           "artist": "Moby",
           "plays": 4,
           "genre": "Alternative"
-        },
-        {
-          "song": "Man I Need",
-          "artist": "Olivia Dean",
-          "plays": 3,
-          "genre": "R & B"
-        },
-        {
-          "song": "Enjoy yourself",
-          "artist": "Saint Pepsi",
-          "plays": 3,
-          "genre": "Vaporwave"
-        },
-        {
-          "song": "Hang On To Your Love",
-          "artist": "Sade",
-          "plays": 3,
-          "genre": "Pop"
-        },
-        {
-          "song": "Paradise",
-          "artist": "Sade",
-          "plays": 3,
-          "genre": "Soul"
         },
         {
           "song": "Tropical Coctel (ft. tuuwa)",
@@ -524,12 +472,6 @@
           "artist": "Synapson",
           "plays": 2,
           "genre": "World"
-        },
-        {
-          "song": "2012 - 2022 Decade Mix",
-          "artist": "Flight Facilities",
-          "plays": 1,
-          "genre": "mashup"
         }
       ]
     },
@@ -1255,7 +1197,7 @@
     },
     "180d": {
       "days": 180,
-      "total_plays": 8071,
+      "total_plays": 8056,
       "top_artists": [
         {
           "artist": "Purple Disco Machine",
@@ -1263,7 +1205,7 @@
         },
         {
           "artist": "Daft Punk",
-          "plays": 259
+          "plays": 258
         },
         {
           "artist": "Kungs",
@@ -1271,7 +1213,7 @@
         },
         {
           "artist": "Bon Entendeur",
-          "plays": 170
+          "plays": 169
         },
         {
           "artist": "Anri",
@@ -1282,16 +1224,16 @@
           "plays": 99
         },
         {
-          "artist": "Joe Dassin",
-          "plays": 70
-        },
-        {
           "artist": "Coldplay",
           "plays": 67
         },
         {
           "artist": "Dua Lipa",
           "plays": 64
+        },
+        {
+          "artist": "Joe Dassin",
+          "plays": 63
         },
         {
           "artist": "Milky",
@@ -1331,7 +1273,7 @@
         },
         {
           "artist": "Avicii",
-          "plays": 50
+          "plays": 49
         },
         {
           "artist": "Benjamin Bellman",
@@ -1361,15 +1303,15 @@
       "top_genres": [
         {
           "genre": "Dance",
-          "plays": 1743
+          "plays": 1742
         },
         {
           "genre": "Pop",
-          "plays": 1469
+          "plays": 1467
         },
         {
           "genre": "Electronic",
-          "plays": 738
+          "plays": 737
         },
         {
           "genre": "Variete Francaise",
@@ -1385,7 +1327,7 @@
         },
         {
           "genre": "Hip Hop/Rap",
-          "plays": 409
+          "plays": 408
         },
         {
           "genre": "City Pop",
@@ -1397,11 +1339,11 @@
         },
         {
           "genre": "mashup",
-          "plays": 198
+          "plays": 196
         },
         {
           "genre": "Future Funk",
-          "plays": 145
+          "plays": 144
         },
         {
           "genre": "Soft Rock",
@@ -1416,12 +1358,12 @@
           "plays": 94
         },
         {
-          "genre": "Variété française",
-          "plays": 84
-        },
-        {
           "genre": "Oldies",
           "plays": 82
+        },
+        {
+          "genre": "Variété française",
+          "plays": 77
         },
         {
           "genre": "K-Pop",
@@ -13312,6 +13254,6 @@
     }
   ],
   "first_snapshot": "2026-04-18",
-  "latest_snapshot": "2026-12-10",
-  "snapshot_count": 209
+  "latest_snapshot": "2026-12-12",
+  "snapshot_count": 210
 }
