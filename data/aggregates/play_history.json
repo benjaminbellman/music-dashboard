@@ -343,19 +343,54 @@
     {
       "date": "2026-12-04",
       "plays": 48
+    },
+    {
+      "date": "2026-12-12",
+      "plays": 3
     }
   ],
   "windows": {
     "3d": {
       "days": 3,
-      "total_plays": 0,
-      "top_artists": [],
-      "top_genres": [],
-      "top_tracks": []
+      "total_plays": 3,
+      "top_artists": [
+        {
+          "artist": "Sinsémilia",
+          "plays": 2
+        },
+        {
+          "artist": "Moby",
+          "plays": 1
+        }
+      ],
+      "top_genres": [
+        {
+          "genre": "Reggae",
+          "plays": 2
+        },
+        {
+          "genre": "Alternative",
+          "plays": 1
+        }
+      ],
+      "top_tracks": [
+        {
+          "song": "Tout le bonheur du monde",
+          "artist": "Sinsémilia",
+          "plays": 2,
+          "genre": "Reggae"
+        },
+        {
+          "song": "We Are All Made of Stars",
+          "artist": "Moby",
+          "plays": 1,
+          "genre": "Alternative"
+        }
+      ]
     },
     "14d": {
       "days": 14,
-      "total_plays": 48,
+      "total_plays": 51,
       "top_artists": [
         {
           "artist": "Boston Bun",
@@ -367,7 +402,7 @@
         },
         {
           "artist": "Moby",
-          "plays": 4
+          "plays": 5
         },
         {
           "artist": "Mr.Vtage",
@@ -386,6 +421,10 @@
           "plays": 2
         },
         {
+          "artist": "Sinsémilia",
+          "plays": 2
+        },
+        {
           "artist": "Synapson",
           "plays": 2
         }
@@ -401,7 +440,7 @@
         },
         {
           "genre": "Alternative",
-          "plays": 4
+          "plays": 5
         },
         {
           "genre": "Future Funk",
@@ -417,6 +456,10 @@
         },
         {
           "genre": "Dance",
+          "plays": 2
+        },
+        {
+          "genre": "Reggae",
           "plays": 2
         },
         {
@@ -440,7 +483,7 @@
         {
           "song": "We Are All Made of Stars",
           "artist": "Moby",
-          "plays": 4,
+          "plays": 5,
           "genre": "Alternative"
         },
         {
@@ -468,6 +511,12 @@
           "genre": "Dance"
         },
         {
+          "song": "Tout le bonheur du monde",
+          "artist": "Sinsémilia",
+          "plays": 2,
+          "genre": "Reggae"
+        },
+        {
           "song": "Soro Te Karaba (feat. Victor Démé)",
           "artist": "Synapson",
           "plays": 2,
@@ -477,7 +526,7 @@
     },
     "30d": {
       "days": 30,
-      "total_plays": 1222,
+      "total_plays": 1225,
       "top_artists": [
         {
           "artist": "Bon Entendeur",
@@ -599,7 +648,7 @@
         },
         {
           "genre": "Alternative",
-          "plays": 76
+          "plays": 77
         },
         {
           "genre": "Electronic",
@@ -837,7 +886,7 @@
     },
     "90d": {
       "days": 90,
-      "total_plays": 4614,
+      "total_plays": 4617,
       "top_artists": [
         {
           "artist": "Bon Entendeur",
@@ -955,7 +1004,7 @@
         },
         {
           "genre": "Alternative",
-          "plays": 346
+          "plays": 347
         },
         {
           "genre": "Rock",
@@ -1197,7 +1246,7 @@
     },
     "180d": {
       "days": 180,
-      "total_plays": 8056,
+      "total_plays": 8059,
       "top_artists": [
         {
           "artist": "Purple Disco Machine",
@@ -1323,7 +1372,7 @@
         },
         {
           "genre": "Alternative",
-          "plays": 472
+          "plays": 473
         },
         {
           "genre": "Hip Hop/Rap",
@@ -1557,7 +1606,7 @@
     },
     "365d": {
       "days": 365,
-      "total_plays": 9592,
+      "total_plays": 9595,
       "top_artists": [
         {
           "artist": "Daft Punk",
@@ -1679,7 +1728,7 @@
         },
         {
           "genre": "Alternative",
-          "plays": 547
+          "plays": 548
         },
         {
           "genre": "Rock",
@@ -8668,6 +8717,11 @@
       "plays": 4
     },
     {
+      "date": "2026-12-12",
+      "id": "9a0f6061a19a0934",
+      "plays": 1
+    },
+    {
       "date": "2026-10-17",
       "id": "9a244f968a0c57de",
       "plays": 4
@@ -10216,6 +10270,11 @@
       "date": "2026-08-31",
       "id": "c01c3760ba7ffbbf",
       "plays": 3
+    },
+    {
+      "date": "2026-12-12",
+      "id": "c06d549b76d8877d",
+      "plays": 2
     },
     {
       "date": "2026-05-29",
