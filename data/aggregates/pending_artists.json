@@ -1,22 +1,22 @@
 [
   {
     "artist": "Benjamin",
-    "attempts": 20,
+    "attempts": 21,
     "last_error": "mb error: caused by: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
   },
   {
     "artist": "Boston Bun",
-    "attempts": 18,
+    "attempts": 19,
     "last_error": "mb error: caused by: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
   },
   {
     "artist": "Daft Punk, Paul Williams",
-    "attempts": 49,
+    "attempts": 50,
     "last_error": "mb error: caused by: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
   },
   {
     "artist": "TR3N TEN",
-    "attempts": 58,
+    "attempts": 59,
     "last_error": "mb error: caused by: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
   }
 ]

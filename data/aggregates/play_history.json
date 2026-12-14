@@ -347,13 +347,29 @@
     {
       "date": "2026-12-12",
       "plays": 3
+    },
+    {
+      "date": "2026-12-13",
+      "plays": 36
     }
   ],
   "windows": {
     "3d": {
       "days": 3,
-      "total_plays": 3,
+      "total_plays": 39,
       "top_artists": [
+        {
+          "artist": "Bon Entendeur",
+          "plays": 24
+        },
+        {
+          "artist": "Boston Bun",
+          "plays": 6
+        },
+        {
+          "artist": "Coldplay",
+          "plays": 6
+        },
         {
           "artist": "Sinsémilia",
           "plays": 2
@@ -365,15 +381,47 @@
       ],
       "top_genres": [
         {
-          "genre": "Reggae",
-          "plays": 2
+          "genre": "mashup",
+          "plays": 24
         },
         {
           "genre": "Alternative",
-          "plays": 1
+          "plays": 7
+        },
+        {
+          "genre": "Unspecified",
+          "plays": 6
+        },
+        {
+          "genre": "Reggae",
+          "plays": 2
         }
       ],
       "top_tracks": [
+        {
+          "song": "Decade Mixtape 2010's",
+          "artist": "Bon Entendeur",
+          "plays": 24,
+          "genre": "mashup"
+        },
+        {
+          "song": "Missing You",
+          "artist": "Boston Bun",
+          "plays": 6,
+          "genre": "Unspecified"
+        },
+        {
+          "song": "Don't Panic",
+          "artist": "Coldplay",
+          "plays": 3,
+          "genre": "Alternative"
+        },
+        {
+          "song": "Trouble",
+          "artist": "Coldplay",
+          "plays": 3,
+          "genre": "Alternative"
+        },
         {
           "song": "Tout le bonheur du monde",
           "artist": "Sinsémilia",
@@ -390,15 +438,19 @@
     },
     "14d": {
       "days": 14,
-      "total_plays": 51,
+      "total_plays": 87,
       "top_artists": [
         {
-          "artist": "Boston Bun",
-          "plays": 24
+          "artist": "Bon Entendeur",
+          "plays": 34
         },
         {
-          "artist": "Bon Entendeur",
-          "plays": 10
+          "artist": "Boston Bun",
+          "plays": 30
+        },
+        {
+          "artist": "Coldplay",
+          "plays": 6
         },
         {
           "artist": "Moby",
@@ -431,16 +483,16 @@
       ],
       "top_genres": [
         {
-          "genre": "Unspecified",
-          "plays": 24
+          "genre": "mashup",
+          "plays": 34
         },
         {
-          "genre": "mashup",
-          "plays": 10
+          "genre": "Unspecified",
+          "plays": 30
         },
         {
           "genre": "Alternative",
-          "plays": 5
+          "plays": 11
         },
         {
           "genre": "Future Funk",
@@ -469,21 +521,33 @@
       ],
       "top_tracks": [
         {
-          "song": "Missing You",
-          "artist": "Boston Bun",
-          "plays": 24,
-          "genre": "Unspecified"
-        },
-        {
           "song": "Decade Mixtape 2010's",
           "artist": "Bon Entendeur",
-          "plays": 10,
+          "plays": 34,
           "genre": "mashup"
+        },
+        {
+          "song": "Missing You",
+          "artist": "Boston Bun",
+          "plays": 30,
+          "genre": "Unspecified"
         },
         {
           "song": "We Are All Made of Stars",
           "artist": "Moby",
           "plays": 5,
+          "genre": "Alternative"
+        },
+        {
+          "song": "Don't Panic",
+          "artist": "Coldplay",
+          "plays": 3,
+          "genre": "Alternative"
+        },
+        {
+          "song": "Trouble",
+          "artist": "Coldplay",
+          "plays": 3,
           "genre": "Alternative"
         },
         {
@@ -526,23 +590,23 @@
     },
     "30d": {
       "days": 30,
-      "total_plays": 1225,
+      "total_plays": 1261,
       "top_artists": [
         {
           "artist": "Bon Entendeur",
-          "plays": 54
+          "plays": 78
         },
         {
           "artist": "Joe Dassin",
           "plays": 36
         },
         {
-          "artist": "Anri",
-          "plays": 30
+          "artist": "Boston Bun",
+          "plays": 31
         },
         {
-          "artist": "Boston Bun",
-          "plays": 25
+          "artist": "Anri",
+          "plays": 30
         },
         {
           "artist": "Maes, Ninho",
@@ -561,6 +625,10 @@
           "plays": 24
         },
         {
+          "artist": "Coldplay",
+          "plays": 24
+        },
+        {
           "artist": "S. Kiyotaka & Omega Tribe",
           "plays": 24
         },
@@ -574,10 +642,6 @@
         },
         {
           "artist": "Night Tempo",
-          "plays": 18
-        },
-        {
-          "artist": "Coldplay",
           "plays": 18
         },
         {
@@ -648,7 +712,7 @@
         },
         {
           "genre": "Alternative",
-          "plays": 77
+          "plays": 83
         },
         {
           "genre": "Electronic",
@@ -657,6 +721,10 @@
         {
           "genre": "Hip Hop/Rap",
           "plays": 66
+        },
+        {
+          "genre": "mashup",
+          "plays": 55
         },
         {
           "genre": "City Pop",
@@ -671,16 +739,12 @@
           "plays": 36
         },
         {
-          "genre": "mashup",
+          "genre": "Unspecified",
           "plays": 31
         },
         {
           "genre": "Variété française",
           "plays": 30
-        },
-        {
-          "genre": "Unspecified",
-          "plays": 25
         },
         {
           "genre": "Comedy",
@@ -733,9 +797,15 @@
       ],
       "top_tracks": [
         {
+          "song": "Decade Mixtape 2010's",
+          "artist": "Bon Entendeur",
+          "plays": 42,
+          "genre": "mashup"
+        },
+        {
           "song": "Missing You",
           "artist": "Boston Bun",
-          "plays": 25,
+          "plays": 31,
           "genre": "Unspecified"
         },
         {
@@ -773,12 +843,6 @@
           "artist": "Anri & Night Tempo",
           "plays": 18,
           "genre": "Future Funk"
-        },
-        {
-          "song": "Decade Mixtape 2010's",
-          "artist": "Bon Entendeur",
-          "plays": 18,
-          "genre": "mashup"
         },
         {
           "song": "L'equipe a jojo",
@@ -859,6 +923,12 @@
           "genre": "Europop"
         },
         {
+          "song": "Don't Panic",
+          "artist": "Coldplay",
+          "plays": 9,
+          "genre": "Alternative"
+        },
+        {
           "song": "Nightwalk",
           "artist": "Lifelike",
           "plays": 8,
@@ -875,22 +945,16 @@
           "artist": "Anri",
           "plays": 6,
           "genre": "City Pop"
-        },
-        {
-          "song": "High Life",
-          "artist": "Daft Punk",
-          "plays": 6,
-          "genre": "Dance"
         }
       ]
     },
     "90d": {
       "days": 90,
-      "total_plays": 4617,
+      "total_plays": 4653,
       "top_artists": [
         {
           "artist": "Bon Entendeur",
-          "plays": 131
+          "plays": 155
         },
         {
           "artist": "Daft Punk",
@@ -906,7 +970,7 @@
         },
         {
           "artist": "Coldplay",
-          "plays": 50
+          "plays": 56
         },
         {
           "artist": "Avicii",
@@ -949,6 +1013,10 @@
           "plays": 31
         },
         {
+          "artist": "Boston Bun",
+          "plays": 31
+        },
+        {
           "artist": "French 79",
           "plays": 30
         },
@@ -983,10 +1051,6 @@
         {
           "artist": "Clean Bandit",
           "plays": 26
-        },
-        {
-          "artist": "Vantage",
-          "plays": 26
         }
       ],
       "top_genres": [
@@ -1004,7 +1068,7 @@
         },
         {
           "genre": "Alternative",
-          "plays": 347
+          "plays": 353
         },
         {
           "genre": "Rock",
@@ -1023,12 +1087,12 @@
           "plays": 126
         },
         {
-          "genre": "Future Funk",
-          "plays": 108
+          "genre": "mashup",
+          "plays": 117
         },
         {
-          "genre": "mashup",
-          "plays": 93
+          "genre": "Future Funk",
+          "plays": 108
         },
         {
           "genre": "City Pop",
@@ -1067,6 +1131,10 @@
           "plays": 34
         },
         {
+          "genre": "Unspecified",
+          "plays": 31
+        },
+        {
           "genre": "J-Pop",
           "plays": 30
         },
@@ -1083,15 +1151,17 @@
           "plays": 25
         },
         {
-          "genre": "Unspecified",
-          "plays": 25
-        },
-        {
           "genre": "Europop",
           "plays": 22
         }
       ],
       "top_tracks": [
+        {
+          "song": "Decade Mixtape 2010's",
+          "artist": "Bon Entendeur",
+          "plays": 42,
+          "genre": "mashup"
+        },
         {
           "song": "The Way (Secret Ingredients Mix)",
           "artist": "Global Communication",
@@ -1109,6 +1179,12 @@
           "artist": "DJ Alex Man, PHURS, Andreea Flavia",
           "plays": 32,
           "genre": "Dance"
+        },
+        {
+          "song": "Missing You",
+          "artist": "Boston Bun",
+          "plays": 31,
+          "genre": "Unspecified"
         },
         {
           "song": "Memories",
@@ -1145,12 +1221,6 @@
           "artist": "Illit",
           "plays": 27,
           "genre": "K-Pop"
-        },
-        {
-          "song": "Missing You",
-          "artist": "Boston Bun",
-          "plays": 25,
-          "genre": "Unspecified"
         },
         {
           "song": "Distant",
@@ -1235,18 +1305,12 @@
           "artist": "Armin van Buuren",
           "plays": 20,
           "genre": "Dance"
-        },
-        {
-          "song": "Can't stop the Loneliness",
-          "artist": "Anri & Night Tempo",
-          "plays": 18,
-          "genre": "Future Funk"
         }
       ]
     },
     "180d": {
       "days": 180,
-      "total_plays": 8059,
+      "total_plays": 8070,
       "top_artists": [
         {
           "artist": "Purple Disco Machine",
@@ -1262,7 +1326,7 @@
         },
         {
           "artist": "Bon Entendeur",
-          "plays": 169
+          "plays": 193
         },
         {
           "artist": "Anri",
@@ -1270,11 +1334,11 @@
         },
         {
           "artist": "David Guetta",
-          "plays": 99
+          "plays": 98
         },
         {
           "artist": "Coldplay",
-          "plays": 67
+          "plays": 73
         },
         {
           "artist": "Dua Lipa",
@@ -1291,10 +1355,6 @@
         {
           "artist": "Michael Jackson",
           "plays": 57
-        },
-        {
-          "artist": "France Football Anthem",
-          "plays": 56
         },
         {
           "artist": "DJ Alex Man, PHURS, Andreea Flavia",
@@ -1329,6 +1389,10 @@
           "plays": 48
         },
         {
+          "artist": "France Football Anthem",
+          "plays": 47
+        },
+        {
           "artist": "Flight Facilities",
           "plays": 45
         },
@@ -1352,31 +1416,35 @@
       "top_genres": [
         {
           "genre": "Dance",
-          "plays": 1742
+          "plays": 1739
         },
         {
           "genre": "Pop",
-          "plays": 1467
+          "plays": 1465
         },
         {
           "genre": "Electronic",
-          "plays": 737
+          "plays": 735
         },
         {
           "genre": "Variete Francaise",
-          "plays": 538
-        },
-        {
-          "genre": "Rock",
-          "plays": 476
+          "plays": 529
         },
         {
           "genre": "Alternative",
-          "plays": 473
+          "plays": 479
+        },
+        {
+          "genre": "Rock",
+          "plays": 475
         },
         {
           "genre": "Hip Hop/Rap",
-          "plays": 408
+          "plays": 406
+        },
+        {
+          "genre": "mashup",
+          "plays": 220
         },
         {
           "genre": "City Pop",
@@ -1384,11 +1452,7 @@
         },
         {
           "genre": "Comedy",
-          "plays": 216
-        },
-        {
-          "genre": "mashup",
-          "plays": 196
+          "plays": 215
         },
         {
           "genre": "Future Funk",
@@ -1396,11 +1460,11 @@
         },
         {
           "genre": "Soft Rock",
-          "plays": 137
+          "plays": 136
         },
         {
           "genre": "Soundtrack",
-          "plays": 115
+          "plays": 114
         },
         {
           "genre": "House",
@@ -1420,7 +1484,7 @@
         },
         {
           "genre": "Disco",
-          "plays": 69
+          "plays": 68
         },
         {
           "genre": "Funk",
@@ -1432,7 +1496,7 @@
         },
         {
           "genre": "Lowfi",
-          "plays": 43
+          "plays": 42
         },
         {
           "genre": "Country",
@@ -1457,12 +1521,6 @@
           "artist": "Kungs & Purple Disco Machine",
           "plays": 220,
           "genre": "Dance"
-        },
-        {
-          "song": "Sous les lumières de Paris",
-          "artist": "France Football Anthem",
-          "plays": 56,
-          "genre": "Variete Francaise"
         },
         {
           "song": "Me And My Broken Heart",
@@ -1495,6 +1553,12 @@
           "genre": "Dance"
         },
         {
+          "song": "Sous les lumières de Paris",
+          "artist": "France Football Anthem",
+          "plays": 47,
+          "genre": "Variete Francaise"
+        },
+        {
           "song": "Don't Do Me Like That",
           "artist": "Tom Petty & the Heartbreakers",
           "plays": 44,
@@ -1505,6 +1569,12 @@
           "artist": "Illit",
           "plays": 43,
           "genre": "K-Pop"
+        },
+        {
+          "song": "Decade Mixtape 2010's",
+          "artist": "Bon Entendeur",
+          "plays": 42,
+          "genre": "mashup"
         },
         {
           "song": "Pays Imaginaire",
@@ -1561,6 +1631,12 @@
           "genre": "City Pop"
         },
         {
+          "song": "Missing You",
+          "artist": "Boston Bun",
+          "plays": 31,
+          "genre": "Unspecified"
+        },
+        {
           "song": "Tell Me Why",
           "artist": "Supermode",
           "plays": 30,
@@ -1589,24 +1665,12 @@
           "artist": "Aden Foyer",
           "plays": 29,
           "genre": "Pop"
-        },
-        {
-          "song": "Margaritaville",
-          "artist": "Jimmy Buffett",
-          "plays": 28,
-          "genre": "Rock"
-        },
-        {
-          "song": "How Far We've Come",
-          "artist": "Matchbox Twenty",
-          "plays": 28,
-          "genre": "Rock"
         }
       ]
     },
     "365d": {
       "days": 365,
-      "total_plays": 9595,
+      "total_plays": 9631,
       "top_artists": [
         {
           "artist": "Daft Punk",
@@ -1622,7 +1686,7 @@
         },
         {
           "artist": "Bon Entendeur",
-          "plays": 196
+          "plays": 220
         },
         {
           "artist": "Anri",
@@ -1645,16 +1709,16 @@
           "plays": 86
         },
         {
+          "artist": "Coldplay",
+          "plays": 77
+        },
+        {
           "artist": "Calvin Harris",
           "plays": 77
         },
         {
           "artist": "Supermode",
           "plays": 74
-        },
-        {
-          "artist": "Coldplay",
-          "plays": 71
         },
         {
           "artist": "Joe Dassin",
@@ -1728,7 +1792,7 @@
         },
         {
           "genre": "Alternative",
-          "plays": 548
+          "plays": 554
         },
         {
           "genre": "Rock",
@@ -1743,12 +1807,12 @@
           "plays": 313
         },
         {
-          "genre": "City Pop",
-          "plays": 235
+          "genre": "mashup",
+          "plays": 244
         },
         {
-          "genre": "mashup",
-          "plays": 220
+          "genre": "City Pop",
+          "plays": 235
         },
         {
           "genre": "Soft Rock",
@@ -1897,6 +1961,12 @@
           "genre": "K-Pop"
         },
         {
+          "song": "Decade Mixtape 2010's",
+          "artist": "Bon Entendeur",
+          "plays": 42,
+          "genre": "mashup"
+        },
+        {
           "song": "Pays Imaginaire",
           "artist": "Polo & Pan",
           "plays": 41,
@@ -1955,12 +2025,6 @@
           "artist": "Boys Like Girls",
           "plays": 34,
           "genre": "Alternative"
-        },
-        {
-          "song": "Memories",
-          "artist": "French 79",
-          "plays": 33,
-          "genre": "Electronic"
         }
       ]
     }
@@ -6507,6 +6571,11 @@
       "plays": 24
     },
     {
+      "date": "2026-12-13",
+      "id": "66ae4e98656ebc05",
+      "plays": 6
+    },
+    {
       "date": "2026-06-19",
       "id": "66f1191f973173af",
       "plays": 1
@@ -7505,6 +7574,11 @@
       "date": "2026-11-24",
       "id": "7ec017429a4bd820",
       "plays": 6
+    },
+    {
+      "date": "2026-12-13",
+      "id": "7ec017429a4bd820",
+      "plays": 3
     },
     {
       "date": "2026-04-30",
@@ -8620,6 +8694,11 @@
       "date": "2026-12-04",
       "id": "97bbc1dc11c86f78",
       "plays": 10
+    },
+    {
+      "date": "2026-12-13",
+      "id": "97bbc1dc11c86f78",
+      "plays": 24
     },
     {
       "date": "2026-07-04",
@@ -12302,6 +12381,11 @@
       "plays": 4
     },
     {
+      "date": "2026-12-13",
+      "id": "ea373c691cd48ab3",
+      "plays": 3
+    },
+    {
       "date": "2026-10-17",
       "id": "ea4596a3a3372a82",
       "plays": 4
@@ -13313,6 +13397,6 @@
     }
   ],
   "first_snapshot": "2026-04-18",
-  "latest_snapshot": "2026-12-12",
-  "snapshot_count": 210
+  "latest_snapshot": "2026-12-13",
+  "snapshot_count": 211
 }
