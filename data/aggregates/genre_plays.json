@@ -455,6 +455,11 @@
     "songs": 1
   },
   {
+    "genre": "Unspecified",
+    "plays": 43,
+    "songs": 2
+  },
+  {
     "genre": "Easy Listening",
     "plays": 40,
     "songs": 1
@@ -488,11 +493,6 @@
     "genre": "Summertime, All The Time",
     "plays": 32,
     "songs": 1
-  },
-  {
-    "genre": "Unspecified",
-    "plays": 31,
-    "songs": 2
   },
   {
     "genre": "Classical Music - Chamber Music",
