@@ -360,7 +360,7 @@
   "windows": {
     "3d": {
       "days": 3,
-      "total_plays": 51,
+      "total_plays": 48,
       "top_artists": [
         {
           "artist": "Bon Entendeur",
@@ -373,14 +373,6 @@
         {
           "artist": "Coldplay",
           "plays": 6
-        },
-        {
-          "artist": "Sinsémilia",
-          "plays": 2
-        },
-        {
-          "artist": "Moby",
-          "plays": 1
         }
       ],
       "top_genres": [
@@ -394,11 +386,7 @@
         },
         {
           "genre": "Alternative",
-          "plays": 7
-        },
-        {
-          "genre": "Reggae",
-          "plays": 2
+          "plays": 6
         }
       ],
       "top_tracks": [
@@ -424,18 +412,6 @@
           "song": "Trouble",
           "artist": "Coldplay",
           "plays": 3,
-          "genre": "Alternative"
-        },
-        {
-          "song": "Tout le bonheur du monde",
-          "artist": "Sinsémilia",
-          "plays": 2,
-          "genre": "Reggae"
-        },
-        {
-          "song": "We Are All Made of Stars",
-          "artist": "Moby",
-          "plays": 1,
           "genre": "Alternative"
         }
       ]
@@ -13406,6 +13382,6 @@
     }
   ],
   "first_snapshot": "2026-04-18",
-  "latest_snapshot": "2026-12-14",
-  "snapshot_count": 212
+  "latest_snapshot": "2026-12-15",
+  "snapshot_count": 213
 }
