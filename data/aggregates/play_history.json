@@ -355,78 +355,62 @@
     {
       "date": "2026-12-14",
       "plays": 12
+    },
+    {
+      "date": "2026-12-16",
+      "plays": 2
     }
   ],
   "windows": {
     "3d": {
       "days": 3,
-      "total_plays": 48,
+      "total_plays": 14,
       "top_artists": [
         {
-          "artist": "Bon Entendeur",
-          "plays": 24
-        },
-        {
           "artist": "Boston Bun",
-          "plays": 18
+          "plays": 13
         },
         {
-          "artist": "Coldplay",
-          "plays": 6
+          "artist": "Bon Entendeur",
+          "plays": 1
         }
       ],
       "top_genres": [
         {
-          "genre": "mashup",
-          "plays": 24
-        },
-        {
           "genre": "Unspecified",
-          "plays": 18
+          "plays": 13
         },
         {
-          "genre": "Alternative",
-          "plays": 6
+          "genre": "mashup",
+          "plays": 1
         }
       ],
       "top_tracks": [
         {
-          "song": "Decade Mixtape 2010's",
-          "artist": "Bon Entendeur",
-          "plays": 24,
-          "genre": "mashup"
-        },
-        {
           "song": "Missing You",
           "artist": "Boston Bun",
-          "plays": 18,
+          "plays": 13,
           "genre": "Unspecified"
         },
         {
-          "song": "Don't Panic",
-          "artist": "Coldplay",
-          "plays": 3,
-          "genre": "Alternative"
-        },
-        {
-          "song": "Trouble",
-          "artist": "Coldplay",
-          "plays": 3,
-          "genre": "Alternative"
+          "song": "Decade Mixtape 2010's",
+          "artist": "Bon Entendeur",
+          "plays": 1,
+          "genre": "mashup"
         }
       ]
     },
     "14d": {
       "days": 14,
-      "total_plays": 99,
+      "total_plays": 101,
       "top_artists": [
         {
           "artist": "Boston Bun",
-          "plays": 42
+          "plays": 43
         },
         {
           "artist": "Bon Entendeur",
-          "plays": 34
+          "plays": 35
         },
         {
           "artist": "Coldplay",
@@ -464,11 +448,11 @@
       "top_genres": [
         {
           "genre": "Unspecified",
-          "plays": 42
+          "plays": 43
         },
         {
           "genre": "mashup",
-          "plays": 34
+          "plays": 35
         },
         {
           "genre": "Alternative",
@@ -503,13 +487,13 @@
         {
           "song": "Missing You",
           "artist": "Boston Bun",
-          "plays": 42,
+          "plays": 43,
           "genre": "Unspecified"
         },
         {
           "song": "Decade Mixtape 2010's",
           "artist": "Bon Entendeur",
-          "plays": 34,
+          "plays": 35,
           "genre": "mashup"
         },
         {
@@ -570,15 +554,15 @@
     },
     "30d": {
       "days": 30,
-      "total_plays": 1273,
+      "total_plays": 1275,
       "top_artists": [
         {
           "artist": "Bon Entendeur",
-          "plays": 78
+          "plays": 79
         },
         {
           "artist": "Boston Bun",
-          "plays": 43
+          "plays": 44
         },
         {
           "artist": "Joe Dassin",
@@ -704,11 +688,11 @@
         },
         {
           "genre": "mashup",
-          "plays": 55
+          "plays": 56
         },
         {
           "genre": "Unspecified",
-          "plays": 43
+          "plays": 44
         },
         {
           "genre": "City Pop",
@@ -779,13 +763,13 @@
         {
           "song": "Missing You",
           "artist": "Boston Bun",
-          "plays": 43,
+          "plays": 44,
           "genre": "Unspecified"
         },
         {
           "song": "Decade Mixtape 2010's",
           "artist": "Bon Entendeur",
-          "plays": 42,
+          "plays": 43,
           "genre": "mashup"
         },
         {
@@ -930,11 +914,11 @@
     },
     "90d": {
       "days": 90,
-      "total_plays": 4665,
+      "total_plays": 4667,
       "top_artists": [
         {
           "artist": "Bon Entendeur",
-          "plays": 155
+          "plays": 156
         },
         {
           "artist": "Daft Punk",
@@ -957,12 +941,12 @@
           "plays": 44
         },
         {
-          "artist": "Joe Dassin",
+          "artist": "Boston Bun",
           "plays": 44
         },
         {
-          "artist": "Boston Bun",
-          "plays": 43
+          "artist": "Joe Dassin",
+          "plays": 44
         },
         {
           "artist": "David Guetta",
@@ -1068,7 +1052,7 @@
         },
         {
           "genre": "mashup",
-          "plays": 117
+          "plays": 118
         },
         {
           "genre": "Future Funk",
@@ -1100,7 +1084,7 @@
         },
         {
           "genre": "Unspecified",
-          "plays": 43
+          "plays": 44
         },
         {
           "genre": "Oldies",
@@ -1139,13 +1123,13 @@
         {
           "song": "Missing You",
           "artist": "Boston Bun",
-          "plays": 43,
+          "plays": 44,
           "genre": "Unspecified"
         },
         {
           "song": "Decade Mixtape 2010's",
           "artist": "Bon Entendeur",
-          "plays": 42,
+          "plays": 43,
           "genre": "mashup"
         },
         {
@@ -1290,7 +1274,7 @@
     },
     "180d": {
       "days": 180,
-      "total_plays": 8082,
+      "total_plays": 8067,
       "top_artists": [
         {
           "artist": "Purple Disco Machine",
@@ -1306,7 +1290,7 @@
         },
         {
           "artist": "Bon Entendeur",
-          "plays": 193
+          "plays": 190
         },
         {
           "artist": "Anri",
@@ -1326,7 +1310,7 @@
         },
         {
           "artist": "Joe Dassin",
-          "plays": 63
+          "plays": 62
         },
         {
           "artist": "Milky",
@@ -1369,15 +1353,19 @@
           "plays": 48
         },
         {
-          "artist": "France Football Anthem",
-          "plays": 47
-        },
-        {
           "artist": "Flight Facilities",
           "plays": 45
         },
         {
+          "artist": "France Football Anthem",
+          "plays": 45
+        },
+        {
           "artist": "The Weeknd",
+          "plays": 44
+        },
+        {
+          "artist": "Boston Bun",
           "plays": 44
         },
         {
@@ -1387,32 +1375,28 @@
         {
           "artist": "Tom Petty & the Heartbreakers",
           "plays": 44
-        },
-        {
-          "artist": "Jacques Brel",
-          "plays": 43
         }
       ],
       "top_genres": [
         {
           "genre": "Dance",
-          "plays": 1739
+          "plays": 1737
         },
         {
           "genre": "Pop",
-          "plays": 1465
+          "plays": 1464
         },
         {
           "genre": "Electronic",
-          "plays": 735
+          "plays": 731
         },
         {
           "genre": "Variete Francaise",
-          "plays": 529
+          "plays": 526
         },
         {
           "genre": "Alternative",
-          "plays": 479
+          "plays": 478
         },
         {
           "genre": "Rock",
@@ -1420,11 +1404,11 @@
         },
         {
           "genre": "Hip Hop/Rap",
-          "plays": 406
+          "plays": 404
         },
         {
           "genre": "mashup",
-          "plays": 220
+          "plays": 218
         },
         {
           "genre": "City Pop",
@@ -1468,7 +1452,7 @@
         },
         {
           "genre": "Funk",
-          "plays": 48
+          "plays": 47
         },
         {
           "genre": "French Pop",
@@ -1476,7 +1460,7 @@
         },
         {
           "genre": "Unspecified",
-          "plays": 43
+          "plays": 44
         },
         {
           "genre": "Lowfi",
@@ -1535,8 +1519,14 @@
         {
           "song": "Sous les lumières de Paris",
           "artist": "France Football Anthem",
-          "plays": 47,
+          "plays": 45,
           "genre": "Variete Francaise"
+        },
+        {
+          "song": "Missing You",
+          "artist": "Boston Bun",
+          "plays": 44,
+          "genre": "Unspecified"
         },
         {
           "song": "Don't Do Me Like That",
@@ -1551,15 +1541,9 @@
           "genre": "K-Pop"
         },
         {
-          "song": "Missing You",
-          "artist": "Boston Bun",
-          "plays": 43,
-          "genre": "Unspecified"
-        },
-        {
           "song": "Decade Mixtape 2010's",
           "artist": "Bon Entendeur",
-          "plays": 42,
+          "plays": 43,
           "genre": "mashup"
         },
         {
@@ -1650,7 +1634,7 @@
     },
     "365d": {
       "days": 365,
-      "total_plays": 9643,
+      "total_plays": 9645,
       "top_artists": [
         {
           "artist": "Daft Punk",
@@ -1666,7 +1650,7 @@
         },
         {
           "artist": "Bon Entendeur",
-          "plays": 220
+          "plays": 221
         },
         {
           "artist": "Anri",
@@ -1788,7 +1772,7 @@
         },
         {
           "genre": "mashup",
-          "plays": 244
+          "plays": 245
         },
         {
           "genre": "City Pop",
@@ -1840,7 +1824,7 @@
         },
         {
           "genre": "Unspecified",
-          "plays": 43
+          "plays": 44
         },
         {
           "genre": "Latin",
@@ -1929,6 +1913,12 @@
           "genre": "Electronic"
         },
         {
+          "song": "Missing You",
+          "artist": "Boston Bun",
+          "plays": 44,
+          "genre": "Unspecified"
+        },
+        {
           "song": "Don't Do Me Like That",
           "artist": "Tom Petty & the Heartbreakers",
           "plays": 44,
@@ -1941,15 +1931,9 @@
           "genre": "K-Pop"
         },
         {
-          "song": "Missing You",
-          "artist": "Boston Bun",
-          "plays": 43,
-          "genre": "Unspecified"
-        },
-        {
           "song": "Decade Mixtape 2010's",
           "artist": "Bon Entendeur",
-          "plays": 42,
+          "plays": 43,
           "genre": "mashup"
         },
         {
@@ -6561,6 +6545,11 @@
       "plays": 12
     },
     {
+      "date": "2026-12-16",
+      "id": "66ae4e98656ebc05",
+      "plays": 1
+    },
+    {
       "date": "2026-06-19",
       "id": "66f1191f973173af",
       "plays": 1
@@ -8684,6 +8673,11 @@
       "date": "2026-12-13",
       "id": "97bbc1dc11c86f78",
       "plays": 24
+    },
+    {
+      "date": "2026-12-16",
+      "id": "97bbc1dc11c86f78",
+      "plays": 1
     },
     {
       "date": "2026-07-04",
@@ -13382,6 +13376,6 @@
     }
   ],
   "first_snapshot": "2026-04-18",
-  "latest_snapshot": "2026-12-15",
-  "snapshot_count": 213
+  "latest_snapshot": "2026-12-16",
+  "snapshot_count": 214
 }
