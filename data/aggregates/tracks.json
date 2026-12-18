@@ -6657,6 +6657,21 @@
     "country": "CA"
   },
   {
+    "id": "6629df487694ac69",
+    "song": "S. S. in Uruguay",
+    "artist": "Serge Gainsbourg",
+    "credits": [
+      "Serge Gainsbourg"
+    ],
+    "album": "",
+    "plays": 111,
+    "duration_sec": 136,
+    "date_added": "2024-02-10T15:12:30",
+    "last_played": "2026-12-16T07:56:39",
+    "genre": "Variete Francaise",
+    "country": "FR"
+  },
+  {
     "id": "5def791cd52ec2bd",
     "song": "Sun in California",
     "artist": "Skibblez & My NamE",
@@ -8817,21 +8832,6 @@
     "duration_sec": 148,
     "date_added": "2016-01-25T12:07:23",
     "last_played": "2026-09-24T08:50:01",
-    "genre": "Variete Francaise",
-    "country": "FR"
-  },
-  {
-    "id": "6629df487694ac69",
-    "song": "S. S. in Uruguay",
-    "artist": "Serge Gainsbourg",
-    "credits": [
-      "Serge Gainsbourg"
-    ],
-    "album": "",
-    "plays": 97,
-    "duration_sec": 136,
-    "date_added": "2024-02-10T15:12:30",
-    "last_played": "2024-06-04T08:38:39",
     "genre": "Variete Francaise",
     "country": "FR"
   },

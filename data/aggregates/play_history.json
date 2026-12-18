@@ -359,16 +359,24 @@
     {
       "date": "2026-12-16",
       "plays": 2
+    },
+    {
+      "date": "2026-12-18",
+      "plays": 14
     }
   ],
   "windows": {
     "3d": {
       "days": 3,
-      "total_plays": 14,
+      "total_plays": 16,
       "top_artists": [
         {
+          "artist": "Serge Gainsbourg",
+          "plays": 14
+        },
+        {
           "artist": "Boston Bun",
-          "plays": 13
+          "plays": 1
         },
         {
           "artist": "Bon Entendeur",
@@ -377,8 +385,12 @@
       ],
       "top_genres": [
         {
+          "genre": "Variete Francaise",
+          "plays": 14
+        },
+        {
           "genre": "Unspecified",
-          "plays": 13
+          "plays": 1
         },
         {
           "genre": "mashup",
@@ -387,9 +399,15 @@
       ],
       "top_tracks": [
         {
+          "song": "S. S. in Uruguay",
+          "artist": "Serge Gainsbourg",
+          "plays": 14,
+          "genre": "Variete Francaise"
+        },
+        {
           "song": "Missing You",
           "artist": "Boston Bun",
-          "plays": 13,
+          "plays": 1,
           "genre": "Unspecified"
         },
         {
@@ -402,105 +420,73 @@
     },
     "14d": {
       "days": 14,
-      "total_plays": 101,
+      "total_plays": 67,
       "top_artists": [
         {
-          "artist": "Boston Bun",
-          "plays": 43
+          "artist": "Bon Entendeur",
+          "plays": 25
         },
         {
-          "artist": "Bon Entendeur",
-          "plays": 35
+          "artist": "Boston Bun",
+          "plays": 19
+        },
+        {
+          "artist": "Serge Gainsbourg",
+          "plays": 14
         },
         {
           "artist": "Coldplay",
           "plays": 6
         },
         {
-          "artist": "Moby",
-          "plays": 5
-        },
-        {
-          "artist": "Mr.Vtage",
-          "plays": 2
-        },
-        {
-          "artist": "Shakira",
-          "plays": 2
-        },
-        {
-          "artist": "Horalion",
-          "plays": 2
-        },
-        {
-          "artist": "Shakedown",
-          "plays": 2
-        },
-        {
           "artist": "Sinsémilia",
           "plays": 2
         },
         {
-          "artist": "Synapson",
-          "plays": 2
+          "artist": "Moby",
+          "plays": 1
         }
       ],
       "top_genres": [
         {
-          "genre": "Unspecified",
-          "plays": 43
+          "genre": "mashup",
+          "plays": 25
         },
         {
-          "genre": "mashup",
-          "plays": 35
+          "genre": "Unspecified",
+          "plays": 19
+        },
+        {
+          "genre": "Variete Francaise",
+          "plays": 14
         },
         {
           "genre": "Alternative",
-          "plays": 11
-        },
-        {
-          "genre": "Future Funk",
-          "plays": 2
-        },
-        {
-          "genre": "Pop",
-          "plays": 2
-        },
-        {
-          "genre": "Electronic",
-          "plays": 2
-        },
-        {
-          "genre": "Dance",
-          "plays": 2
+          "plays": 7
         },
         {
           "genre": "Reggae",
-          "plays": 2
-        },
-        {
-          "genre": "World",
           "plays": 2
         }
       ],
       "top_tracks": [
         {
-          "song": "Missing You",
-          "artist": "Boston Bun",
-          "plays": 43,
-          "genre": "Unspecified"
-        },
-        {
           "song": "Decade Mixtape 2010's",
           "artist": "Bon Entendeur",
-          "plays": 35,
+          "plays": 25,
           "genre": "mashup"
         },
         {
-          "song": "We Are All Made of Stars",
-          "artist": "Moby",
-          "plays": 5,
-          "genre": "Alternative"
+          "song": "Missing You",
+          "artist": "Boston Bun",
+          "plays": 19,
+          "genre": "Unspecified"
+        },
+        {
+          "song": "S. S. in Uruguay",
+          "artist": "Serge Gainsbourg",
+          "plays": 14,
+          "genre": "Variete Francaise"
         },
         {
           "song": "Don't Panic",
@@ -515,46 +501,22 @@
           "genre": "Alternative"
         },
         {
-          "song": "Tropical Coctel (ft. tuuwa)",
-          "artist": "Mr.Vtage",
-          "plays": 2,
-          "genre": "Future Funk"
-        },
-        {
-          "song": "Waka Waka (This Time for Africa) [The Official 2010 FIFA World Cup Song] {feat. Freshlyground}",
-          "artist": "Shakira",
-          "plays": 2,
-          "genre": "Pop"
-        },
-        {
-          "song": "Autobahn (Horalion Remix)",
-          "artist": "Horalion & Kraftwek",
-          "plays": 2,
-          "genre": "Electronic"
-        },
-        {
-          "song": "At Night (Alan Braxe Remix)",
-          "artist": "Shakedown",
-          "plays": 2,
-          "genre": "Dance"
-        },
-        {
           "song": "Tout le bonheur du monde",
           "artist": "Sinsémilia",
           "plays": 2,
           "genre": "Reggae"
         },
         {
-          "song": "Soro Te Karaba (feat. Victor Démé)",
-          "artist": "Synapson",
-          "plays": 2,
-          "genre": "World"
+          "song": "We Are All Made of Stars",
+          "artist": "Moby",
+          "plays": 1,
+          "genre": "Alternative"
         }
       ]
     },
     "30d": {
       "days": 30,
-      "total_plays": 1275,
+      "total_plays": 1289,
       "top_artists": [
         {
           "artist": "Bon Entendeur",
@@ -595,6 +557,10 @@
         {
           "artist": "S. Kiyotaka & Omega Tribe",
           "plays": 24
+        },
+        {
+          "artist": "Serge Gainsbourg",
+          "plays": 20
         },
         {
           "artist": "Daft Punk",
@@ -651,10 +617,6 @@
         {
           "artist": "Kate Ryan",
           "plays": 12
-        },
-        {
-          "artist": "David Guetta",
-          "plays": 12
         }
       ],
       "top_genres": [
@@ -668,7 +630,7 @@
         },
         {
           "genre": "Variete Francaise",
-          "plays": 114
+          "plays": 128
         },
         {
           "genre": "Rock",
@@ -815,6 +777,12 @@
           "genre": "Variete Francaise"
         },
         {
+          "song": "S. S. in Uruguay",
+          "artist": "Serge Gainsbourg",
+          "plays": 14,
+          "genre": "Variete Francaise"
+        },
+        {
           "song": "Nice To Meet You",
           "artist": "Myles Smith",
           "plays": 12,
@@ -903,18 +871,12 @@
           "artist": "Chuck Berry",
           "plays": 6,
           "genre": "Oldies"
-        },
-        {
-          "song": "Windy Summer",
-          "artist": "Anri",
-          "plays": 6,
-          "genre": "City Pop"
         }
       ]
     },
     "90d": {
       "days": 90,
-      "total_plays": 4667,
+      "total_plays": 4681,
       "top_artists": [
         {
           "artist": "Bon Entendeur",
@@ -1001,6 +963,10 @@
           "plays": 28
         },
         {
+          "artist": "Serge Gainsbourg",
+          "plays": 28
+        },
+        {
           "artist": "Kungs",
           "plays": 28
         },
@@ -1010,10 +976,6 @@
         },
         {
           "artist": "Nicky Romero",
-          "plays": 26
-        },
-        {
-          "artist": "Clean Bandit",
           "plays": 26
         }
       ],
@@ -1040,7 +1002,7 @@
         },
         {
           "genre": "Variete Francaise",
-          "plays": 276
+          "plays": 290
         },
         {
           "genre": "Hip Hop/Rap",
@@ -1274,7 +1236,7 @@
     },
     "180d": {
       "days": 180,
-      "total_plays": 8067,
+      "total_plays": 8027,
       "top_artists": [
         {
           "artist": "Purple Disco Machine",
@@ -1297,10 +1259,6 @@
           "plays": 125
         },
         {
-          "artist": "David Guetta",
-          "plays": 98
-        },
-        {
           "artist": "Coldplay",
           "plays": 73
         },
@@ -1313,7 +1271,7 @@
           "plays": 62
         },
         {
-          "artist": "Milky",
+          "artist": "David Guetta",
           "plays": 60
         },
         {
@@ -1375,12 +1333,16 @@
         {
           "artist": "Tom Petty & the Heartbreakers",
           "plays": 44
+        },
+        {
+          "artist": "Jacques Brel",
+          "plays": 43
         }
       ],
       "top_genres": [
         {
           "genre": "Dance",
-          "plays": 1737
+          "plays": 1699
         },
         {
           "genre": "Pop",
@@ -1392,7 +1354,7 @@
         },
         {
           "genre": "Variete Francaise",
-          "plays": 526
+          "plays": 540
         },
         {
           "genre": "Alternative",
@@ -1404,7 +1366,7 @@
         },
         {
           "genre": "Hip Hop/Rap",
-          "plays": 404
+          "plays": 388
         },
         {
           "genre": "mashup",
@@ -1507,12 +1469,6 @@
         {
           "song": "Blunted People",
           "artist": "Demon",
-          "plays": 50,
-          "genre": "Dance"
-        },
-        {
-          "song": "Just The Way You Are",
-          "artist": "Milky & David Guetta",
           "plays": 50,
           "genre": "Dance"
         },
@@ -1629,12 +1585,18 @@
           "artist": "Aden Foyer",
           "plays": 29,
           "genre": "Pop"
+        },
+        {
+          "song": "Margaritaville",
+          "artist": "Jimmy Buffett",
+          "plays": 28,
+          "genre": "Rock"
         }
       ]
     },
     "365d": {
       "days": 365,
-      "total_plays": 9645,
+      "total_plays": 9659,
       "top_artists": [
         {
           "artist": "Daft Punk",
@@ -1752,7 +1714,7 @@
         },
         {
           "genre": "Variete Francaise",
-          "plays": 695
+          "plays": 709
         },
         {
           "genre": "Alternative",
@@ -6503,6 +6465,11 @@
       "date": "2026-05-10",
       "id": "65d1283fbf587d98",
       "plays": 8
+    },
+    {
+      "date": "2026-12-18",
+      "id": "6629df487694ac69",
+      "plays": 14
     },
     {
       "date": "2026-10-17",
@@ -13376,6 +13343,6 @@
     }
   ],
   "first_snapshot": "2026-04-18",
-  "latest_snapshot": "2026-12-16",
-  "snapshot_count": 214
+  "latest_snapshot": "2026-12-18",
+  "snapshot_count": 215
 }
