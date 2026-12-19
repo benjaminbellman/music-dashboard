@@ -363,24 +363,32 @@
     {
       "date": "2026-12-18",
       "plays": 14
+    },
+    {
+      "date": "2026-12-19",
+      "plays": 18
     }
   ],
   "windows": {
     "3d": {
       "days": 3,
-      "total_plays": 16,
+      "total_plays": 32,
       "top_artists": [
         {
           "artist": "Serge Gainsbourg",
           "plays": 14
         },
         {
-          "artist": "Boston Bun",
-          "plays": 1
+          "artist": "Bon Entendeur",
+          "plays": 10
         },
         {
-          "artist": "Bon Entendeur",
-          "plays": 1
+          "artist": "Jim Carrey",
+          "plays": 5
+        },
+        {
+          "artist": "Os Tincoas",
+          "plays": 3
         }
       ],
       "top_genres": [
@@ -389,12 +397,16 @@
           "plays": 14
         },
         {
-          "genre": "Unspecified",
-          "plays": 1
+          "genre": "mashup",
+          "plays": 10
         },
         {
-          "genre": "mashup",
-          "plays": 1
+          "genre": "Soundtrack",
+          "plays": 5
+        },
+        {
+          "genre": "Electronic",
+          "plays": 3
         }
       ],
       "top_tracks": [
@@ -405,26 +417,32 @@
           "genre": "Variete Francaise"
         },
         {
-          "song": "Missing You",
-          "artist": "Boston Bun",
-          "plays": 1,
-          "genre": "Unspecified"
-        },
-        {
           "song": "Decade Mixtape 2010's",
           "artist": "Bon Entendeur",
-          "plays": 1,
+          "plays": 10,
           "genre": "mashup"
+        },
+        {
+          "song": "The Mask 2 song",
+          "artist": "Jim Carrey",
+          "plays": 5,
+          "genre": "Soundtrack"
+        },
+        {
+          "song": "Deixa A Gira Girar (Jgb rework)",
+          "artist": "Os Tincoas",
+          "plays": 3,
+          "genre": "Electronic"
         }
       ]
     },
     "14d": {
       "days": 14,
-      "total_plays": 67,
+      "total_plays": 85,
       "top_artists": [
         {
           "artist": "Bon Entendeur",
-          "plays": 25
+          "plays": 35
         },
         {
           "artist": "Boston Bun",
@@ -439,6 +457,14 @@
           "plays": 6
         },
         {
+          "artist": "Jim Carrey",
+          "plays": 5
+        },
+        {
+          "artist": "Os Tincoas",
+          "plays": 3
+        },
+        {
           "artist": "Sinsémilia",
           "plays": 2
         },
@@ -450,7 +476,7 @@
       "top_genres": [
         {
           "genre": "mashup",
-          "plays": 25
+          "plays": 35
         },
         {
           "genre": "Unspecified",
@@ -465,6 +491,14 @@
           "plays": 7
         },
         {
+          "genre": "Soundtrack",
+          "plays": 5
+        },
+        {
+          "genre": "Electronic",
+          "plays": 3
+        },
+        {
           "genre": "Reggae",
           "plays": 2
         }
@@ -473,7 +507,7 @@
         {
           "song": "Decade Mixtape 2010's",
           "artist": "Bon Entendeur",
-          "plays": 25,
+          "plays": 35,
           "genre": "mashup"
         },
         {
@@ -489,10 +523,22 @@
           "genre": "Variete Francaise"
         },
         {
+          "song": "The Mask 2 song",
+          "artist": "Jim Carrey",
+          "plays": 5,
+          "genre": "Soundtrack"
+        },
+        {
           "song": "Don't Panic",
           "artist": "Coldplay",
           "plays": 3,
           "genre": "Alternative"
+        },
+        {
+          "song": "Deixa A Gira Girar (Jgb rework)",
+          "artist": "Os Tincoas",
+          "plays": 3,
+          "genre": "Electronic"
         },
         {
           "song": "Trouble",
@@ -516,11 +562,11 @@
     },
     "30d": {
       "days": 30,
-      "total_plays": 1289,
+      "total_plays": 1307,
       "top_artists": [
         {
           "artist": "Bon Entendeur",
-          "plays": 79
+          "plays": 89
         },
         {
           "artist": "Boston Bun",
@@ -642,7 +688,7 @@
         },
         {
           "genre": "Electronic",
-          "plays": 76
+          "plays": 79
         },
         {
           "genre": "Hip Hop/Rap",
@@ -650,7 +696,7 @@
         },
         {
           "genre": "mashup",
-          "plays": 56
+          "plays": 66
         },
         {
           "genre": "Unspecified",
@@ -661,12 +707,12 @@
           "plays": 42
         },
         {
-          "genre": "Future Funk",
-          "plays": 38
+          "genre": "Soundtrack",
+          "plays": 41
         },
         {
-          "genre": "Soundtrack",
-          "plays": 36
+          "genre": "Future Funk",
+          "plays": 38
         },
         {
           "genre": "Variété française",
@@ -723,16 +769,16 @@
       ],
       "top_tracks": [
         {
+          "song": "Decade Mixtape 2010's",
+          "artist": "Bon Entendeur",
+          "plays": 53,
+          "genre": "mashup"
+        },
+        {
           "song": "Missing You",
           "artist": "Boston Bun",
           "plays": 44,
           "genre": "Unspecified"
-        },
-        {
-          "song": "Decade Mixtape 2010's",
-          "artist": "Bon Entendeur",
-          "plays": 43,
-          "genre": "mashup"
         },
         {
           "song": "Distant",
@@ -855,6 +901,12 @@
           "genre": "Europop"
         },
         {
+          "song": "The Mask 2 song",
+          "artist": "Jim Carrey",
+          "plays": 11,
+          "genre": "Soundtrack"
+        },
+        {
           "song": "Don't Panic",
           "artist": "Coldplay",
           "plays": 9,
@@ -865,22 +917,16 @@
           "artist": "Lifelike",
           "plays": 8,
           "genre": "Electronic"
-        },
-        {
-          "song": "Johnny B. Goode",
-          "artist": "Chuck Berry",
-          "plays": 6,
-          "genre": "Oldies"
         }
       ]
     },
     "90d": {
       "days": 90,
-      "total_plays": 4681,
+      "total_plays": 4699,
       "top_artists": [
         {
           "artist": "Bon Entendeur",
-          "plays": 156
+          "plays": 166
         },
         {
           "artist": "Daft Punk",
@@ -990,7 +1036,7 @@
         },
         {
           "genre": "Electronic",
-          "plays": 392
+          "plays": 395
         },
         {
           "genre": "Alternative",
@@ -1009,24 +1055,24 @@
           "plays": 175
         },
         {
-          "genre": "Comedy",
-          "plays": 126
+          "genre": "mashup",
+          "plays": 128
         },
         {
-          "genre": "mashup",
-          "plays": 118
+          "genre": "Comedy",
+          "plays": 126
         },
         {
           "genre": "Future Funk",
           "plays": 108
         },
         {
-          "genre": "City Pop",
-          "plays": 90
+          "genre": "Soundtrack",
+          "plays": 94
         },
         {
-          "genre": "Soundtrack",
-          "plays": 89
+          "genre": "City Pop",
+          "plays": 90
         },
         {
           "genre": "House",
@@ -1083,16 +1129,16 @@
       ],
       "top_tracks": [
         {
+          "song": "Decade Mixtape 2010's",
+          "artist": "Bon Entendeur",
+          "plays": 53,
+          "genre": "mashup"
+        },
+        {
           "song": "Missing You",
           "artist": "Boston Bun",
           "plays": 44,
           "genre": "Unspecified"
-        },
-        {
-          "song": "Decade Mixtape 2010's",
-          "artist": "Bon Entendeur",
-          "plays": 43,
-          "genre": "mashup"
         },
         {
           "song": "The Way (Secret Ingredients Mix)",
@@ -1236,7 +1282,7 @@
     },
     "180d": {
       "days": 180,
-      "total_plays": 8027,
+      "total_plays": 8033,
       "top_artists": [
         {
           "artist": "Purple Disco Machine",
@@ -1252,7 +1298,7 @@
         },
         {
           "artist": "Bon Entendeur",
-          "plays": 190
+          "plays": 200
         },
         {
           "artist": "Anri",
@@ -1350,7 +1396,7 @@
         },
         {
           "genre": "Electronic",
-          "plays": 731
+          "plays": 734
         },
         {
           "genre": "Variete Francaise",
@@ -1362,7 +1408,7 @@
         },
         {
           "genre": "Rock",
-          "plays": 475
+          "plays": 463
         },
         {
           "genre": "Hip Hop/Rap",
@@ -1370,7 +1416,7 @@
         },
         {
           "genre": "mashup",
-          "plays": 218
+          "plays": 228
         },
         {
           "genre": "City Pop",
@@ -1390,7 +1436,7 @@
         },
         {
           "genre": "Soundtrack",
-          "plays": 114
+          "plays": 119
         },
         {
           "genre": "House",
@@ -1467,6 +1513,12 @@
           "genre": "Dance"
         },
         {
+          "song": "Decade Mixtape 2010's",
+          "artist": "Bon Entendeur",
+          "plays": 53,
+          "genre": "mashup"
+        },
+        {
           "song": "Blunted People",
           "artist": "Demon",
           "plays": 50,
@@ -1495,12 +1547,6 @@
           "artist": "Illit",
           "plays": 43,
           "genre": "K-Pop"
-        },
-        {
-          "song": "Decade Mixtape 2010's",
-          "artist": "Bon Entendeur",
-          "plays": 43,
-          "genre": "mashup"
         },
         {
           "song": "Pays Imaginaire",
@@ -1596,7 +1642,7 @@
     },
     "365d": {
       "days": 365,
-      "total_plays": 9659,
+      "total_plays": 9677,
       "top_artists": [
         {
           "artist": "Daft Punk",
@@ -1607,12 +1653,12 @@
           "plays": 275
         },
         {
-          "artist": "Kungs",
-          "plays": 225
+          "artist": "Bon Entendeur",
+          "plays": 231
         },
         {
-          "artist": "Bon Entendeur",
-          "plays": 221
+          "artist": "Kungs",
+          "plays": 225
         },
         {
           "artist": "Anri",
@@ -1710,7 +1756,7 @@
         },
         {
           "genre": "Electronic",
-          "plays": 975
+          "plays": 978
         },
         {
           "genre": "Variete Francaise",
@@ -1734,7 +1780,7 @@
         },
         {
           "genre": "mashup",
-          "plays": 245
+          "plays": 255
         },
         {
           "genre": "City Pop",
@@ -1750,7 +1796,7 @@
         },
         {
           "genre": "Soundtrack",
-          "plays": 122
+          "plays": 127
         },
         {
           "genre": "House",
@@ -1851,6 +1897,12 @@
           "genre": "Dance"
         },
         {
+          "song": "Decade Mixtape 2010's",
+          "artist": "Bon Entendeur",
+          "plays": 53,
+          "genre": "mashup"
+        },
+        {
           "song": "Blame",
           "artist": "Calvin Harris & John Newman",
           "plays": 51,
@@ -1891,12 +1943,6 @@
           "artist": "Illit",
           "plays": 43,
           "genre": "K-Pop"
-        },
-        {
-          "song": "Decade Mixtape 2010's",
-          "artist": "Bon Entendeur",
-          "plays": 43,
-          "genre": "mashup"
         },
         {
           "song": "Pays Imaginaire",
@@ -3490,6 +3536,11 @@
       "date": "2026-11-24",
       "id": "1e914657018a9f6c",
       "plays": 6
+    },
+    {
+      "date": "2026-12-19",
+      "id": "1e914657018a9f6c",
+      "plays": 5
     },
     {
       "date": "2026-06-02",
@@ -8647,6 +8698,11 @@
       "plays": 1
     },
     {
+      "date": "2026-12-19",
+      "id": "97bbc1dc11c86f78",
+      "plays": 10
+    },
+    {
       "date": "2026-07-04",
       "id": "97c172fcc502b663",
       "plays": 14
@@ -10865,6 +10921,11 @@
       "date": "2026-10-17",
       "id": "cd4d5ab1a3259215",
       "plays": 4
+    },
+    {
+      "date": "2026-12-19",
+      "id": "cd4d5ab1a3259215",
+      "plays": 3
     },
     {
       "date": "2026-10-17",
@@ -13343,6 +13404,6 @@
     }
   ],
   "first_snapshot": "2026-04-18",
-  "latest_snapshot": "2026-12-18",
-  "snapshot_count": 215
+  "latest_snapshot": "2026-12-19",
+  "snapshot_count": 216
 }
