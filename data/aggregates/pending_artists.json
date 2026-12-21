@@ -1,22 +1,97 @@
 [
   {
     "artist": "Benjamin",
-    "attempts": 28,
+    "attempts": 29,
+    "last_error": "mb error: caused by: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1108)>"
+  },
+  {
+    "artist": "Bertrand Burgalat",
+    "attempts": 2,
     "last_error": "mb error: caused by: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1108)>"
   },
   {
     "artist": "Boston Bun",
-    "attempts": 26,
+    "attempts": 27,
+    "last_error": "mb error: caused by: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1108)>"
+  },
+  {
+    "artist": "Boy Throb",
+    "attempts": 2,
+    "last_error": "mb error: caused by: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1108)>"
+  },
+  {
+    "artist": "Claudio Capéo",
+    "attempts": 2,
     "last_error": "mb error: caused by: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1108)>"
   },
   {
     "artist": "Daft Punk, Paul Williams",
-    "attempts": 57,
+    "attempts": 58,
+    "last_error": "mb error: caused by: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1108)>"
+  },
+  {
+    "artist": "Dexter Winsel",
+    "attempts": 2,
+    "last_error": "mb error: caused by: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1108)>"
+  },
+  {
+    "artist": "Glee Cast",
+    "attempts": 2,
+    "last_error": "mb error: caused by: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1108)>"
+  },
+  {
+    "artist": "HypnoLove & L'Impératrice",
+    "attempts": 2,
+    "last_error": "mb error: caused by: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1108)>"
+  },
+  {
+    "artist": "Inan",
+    "attempts": 2,
+    "last_error": "mb error: caused by: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1108)>"
+  },
+  {
+    "artist": "Jan Blomqvist",
+    "attempts": 2,
+    "last_error": "mb error: caused by: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1108)>"
+  },
+  {
+    "artist": "Jorge Ben",
+    "attempts": 2,
+    "last_error": "mb error: caused by: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1108)>"
+  },
+  {
+    "artist": "Kazy Lambist",
+    "attempts": 2,
+    "last_error": "mb error: caused by: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1108)>"
+  },
+  {
+    "artist": "Lamchopz",
+    "attempts": 2,
+    "last_error": "mb error: caused by: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1108)>"
+  },
+  {
+    "artist": "Mobb Deep",
+    "attempts": 2,
+    "last_error": "mb error: caused by: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1108)>"
+  },
+  {
+    "artist": "POLO & PAN",
+    "attempts": 2,
+    "last_error": "mb error: caused by: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1108)>"
+  },
+  {
+    "artist": "Pino D'Angiò",
+    "attempts": 2,
     "last_error": "mb error: caused by: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1108)>"
   },
   {
     "artist": "TR3N TEN",
-    "attempts": 66,
+    "attempts": 67,
+    "last_error": "mb error: caused by: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1108)>"
+  },
+  {
+    "artist": "Troye Sivan",
+    "attempts": 2,
     "last_error": "mb error: caused by: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1108)>"
   }
 ]

@@ -50,15 +50,15 @@
     },
     {
       "rank": 9,
-      "artist": "Dua Lipa",
-      "count": 22,
-      "country": "GB"
+      "artist": "Madonna",
+      "count": 23,
+      "country": "US"
     },
     {
       "rank": 10,
-      "artist": "Madonna",
+      "artist": "Dua Lipa",
       "count": 22,
-      "country": "US"
+      "country": "GB"
     },
     {
       "rank": 11,
@@ -296,9 +296,9 @@
     },
     {
       "rank": 50,
-      "artist": "Chromeo",
+      "artist": "Ariana Grande",
       "count": 8,
-      "country": "CA"
+      "country": "US"
     }
   ],
   "by_play_count": [
@@ -341,7 +341,7 @@
     {
       "rank": 7,
       "artist": "Polo & Pan",
-      "plays": 1906,
+      "plays": 1908,
       "country": "FR"
     },
     {

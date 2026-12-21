@@ -1748,6 +1748,21 @@
     "country": "FR"
   },
   {
+    "id": "77b387823850785e",
+    "song": "Canopée",
+    "artist": "Polo & Pan",
+    "credits": [
+      "Polo & Pan"
+    ],
+    "album": "Caravelle",
+    "plays": 191,
+    "duration_sec": 277,
+    "date_added": "2018-10-25T06:26:21",
+    "last_played": "2026-12-19T09:23:18",
+    "genre": "Electronic",
+    "country": "FR"
+  },
+  {
     "id": "12befded4eec5c32",
     "song": "Somebody To Love",
     "artist": "Queen",
@@ -1791,21 +1806,6 @@
     "last_played": "2026-02-14T08:58:47",
     "genre": "Alternative",
     "country": "US"
-  },
-  {
-    "id": "77b387823850785e",
-    "song": "Canopée",
-    "artist": "Polo & Pan",
-    "credits": [
-      "Polo & Pan"
-    ],
-    "album": "Caravelle",
-    "plays": 189,
-    "duration_sec": 277,
-    "date_added": "2018-10-25T06:26:21",
-    "last_played": "2026-12-19T09:23:18",
-    "genre": "Electronic",
-    "country": "FR"
   },
   {
     "id": "544941b694ff4b0c",
@@ -12606,7 +12606,7 @@
     "plays": 77,
     "duration_sec": 4575,
     "date_added": "2026-11-23T10:19:52",
-    "last_played": "2026-12-19T15:35:52",
+    "last_played": "2026-12-20T09:29:02",
     "genre": "mashup",
     "country": "FR"
   },
@@ -25250,7 +25250,7 @@
     "duration_sec": 203,
     "date_added": "2026-11-25T11:40:42",
     "last_played": "2026-12-13T10:19:07",
-    "genre": "",
+    "genre": "Electronic",
     "country": null
   },
   {
@@ -58080,6 +58080,21 @@
     "country": "FR"
   },
   {
+    "id": "9725cb0ba96638f7",
+    "song": "2010s Ben Mixtape v36 (2010-2014)",
+    "artist": "Benjamin x Claude",
+    "credits": [
+      "Benjamin"
+    ],
+    "album": "2010s Ben Mixtape",
+    "plays": 1,
+    "duration_sec": 1308,
+    "date_added": "2026-11-30T20:25:17",
+    "last_played": "2026-12-21T05:52:23",
+    "genre": "mashup",
+    "country": null
+  },
+  {
     "id": "e8fd82f52f918806",
     "song": "Love To Love You Baby",
     "artist": "Donna Summer",
@@ -58140,17 +58155,19 @@
     "country": "IL"
   },
   {
-    "id": "9758edc9de9f054a",
-    "song": "Watch Daft Punk_s _Random Access Memories_ Win Album Of The Year In 2014 GRAMMY Rewind",
-    "artist": "",
-    "credits": [],
+    "id": "5a3b77e0089c3e41",
+    "song": "Hate that i made you love me",
+    "artist": "Ariana Grande",
+    "credits": [
+      "Ariana Grande"
+    ],
     "album": "",
     "plays": 0,
-    "duration_sec": 169,
-    "date_added": "2026-11-27T17:51:25",
+    "duration_sec": 198,
+    "date_added": "2026-12-21T05:59:44",
     "last_played": null,
-    "genre": "",
-    "country": null
+    "genre": "Pop",
+    "country": "US"
   },
   {
     "id": "4700a1254f334856",
@@ -58183,18 +58200,18 @@
     "country": "DE"
   },
   {
-    "id": "9725cb0ba96638f7",
-    "song": "2010s Ben Mixtape v36 (2010-2014)",
-    "artist": "Benjamin x Claude",
+    "id": "ed022d7ae6663df6",
+    "song": "L'homme idéal (Yuksek Radio Edit)",
+    "artist": "Bertrand Burgalat",
     "credits": [
-      "Benjamin"
+      "Bertrand Burgalat"
     ],
-    "album": "2010s Ben Mixtape",
+    "album": "",
     "plays": 0,
-    "duration_sec": 1308,
-    "date_added": "2026-11-30T20:25:17",
+    "duration_sec": 212,
+    "date_added": "2026-12-21T06:13:27",
     "last_played": null,
-    "genre": "mashup",
+    "genre": "Variete Francaise",
     "country": null
   },
   {
@@ -58213,6 +58230,36 @@
     "country": "FR"
   },
   {
+    "id": "7b0be24e3bd5c501",
+    "song": "4GETHER",
+    "artist": "Boy Throb",
+    "credits": [
+      "Boy Throb"
+    ],
+    "album": "",
+    "plays": 0,
+    "duration_sec": 165,
+    "date_added": "2026-12-21T06:20:16",
+    "last_played": null,
+    "genre": "Pop",
+    "country": null
+  },
+  {
+    "id": "0a0b2d1a3ae13efb",
+    "song": "Qu'est ce qu'il me restera",
+    "artist": "Claudio Capéo",
+    "credits": [
+      "Claudio Capéo"
+    ],
+    "album": "",
+    "plays": 0,
+    "duration_sec": 142,
+    "date_added": "2026-12-21T06:17:54",
+    "last_played": null,
+    "genre": "Variete Francaise",
+    "country": null
+  },
+  {
     "id": "9481a3789785adf5",
     "song": "Blunted People",
     "artist": "Demon",
@@ -58228,6 +58275,96 @@
     "country": "FR"
   },
   {
+    "id": "19f038c2bad4b13d",
+    "song": "The Sweetest Pain",
+    "artist": "Dexter Winsel",
+    "credits": [
+      "Dexter Winsel"
+    ],
+    "album": "",
+    "plays": 0,
+    "duration_sec": 345,
+    "date_added": "2026-12-21T06:09:35",
+    "last_played": null,
+    "genre": "Soft Rock",
+    "country": null
+  },
+  {
+    "id": "f662149fa26db43f",
+    "song": "Survivor × I Will Survive Slowed & Reverb",
+    "artist": "Glee Cast",
+    "credits": [
+      "Glee Cast"
+    ],
+    "album": "",
+    "plays": 0,
+    "duration_sec": 247,
+    "date_added": "2026-12-21T05:53:43",
+    "last_played": null,
+    "genre": "mashup",
+    "country": null
+  },
+  {
+    "id": "9cb1333e32343866",
+    "song": "La piscine (L'Impératrice Remix)",
+    "artist": "HypnoLove & L'Impératrice",
+    "credits": [
+      "HypnoLove & L'Impératrice"
+    ],
+    "album": "",
+    "plays": 0,
+    "duration_sec": 301,
+    "date_added": "2026-12-21T05:55:49",
+    "last_played": null,
+    "genre": "Variete Francaise",
+    "country": null
+  },
+  {
+    "id": "8add6d75c86b1169",
+    "song": "I could be the one (Ambient) (sped up)",
+    "artist": "Inan",
+    "credits": [
+      "Inan"
+    ],
+    "album": "",
+    "plays": 0,
+    "duration_sec": 77,
+    "date_added": "2026-12-21T05:54:36",
+    "last_played": null,
+    "genre": "Ambient",
+    "country": null
+  },
+  {
+    "id": "34e0dc7359f837f2",
+    "song": "I don´t think about you (Original Mix)",
+    "artist": "Jan Blomqvist",
+    "credits": [
+      "Jan Blomqvist"
+    ],
+    "album": "",
+    "plays": 0,
+    "duration_sec": 431,
+    "date_added": "2026-12-21T06:30:42",
+    "last_played": null,
+    "genre": "House",
+    "country": null
+  },
+  {
+    "id": "51331da7822270db",
+    "song": "Xica Da Silva",
+    "artist": "Jorge Ben",
+    "credits": [
+      "Jorge Ben"
+    ],
+    "album": "",
+    "plays": 0,
+    "duration_sec": 243,
+    "date_added": "2026-12-21T06:11:25",
+    "last_played": null,
+    "genre": "Foreign",
+    "country": null
+  },
+  {
     "id": "930237f96d004282",
     "song": "Oh la la amour",
     "artist": "Julio Iglesias",
@@ -58240,6 +58377,156 @@
     "date_added": "2026-08-24T14:52:46",
     "last_played": null,
     "genre": "Variete Francaise",
+    "country": "ES"
+  },
+  {
+    "id": "e0b44b1aaf47a16c",
+    "song": "Doing Yoga",
+    "artist": "Kazy Lambist",
+    "credits": [
+      "Kazy Lambist"
+    ],
+    "album": "",
+    "plays": 0,
+    "duration_sec": 292,
+    "date_added": "2026-12-21T06:21:34",
+    "last_played": null,
+    "genre": "Indie",
+    "country": null
+  },
+  {
+    "id": "698a597b01f358a1",
+    "song": "Light Years (From the Infinite Disco Livestream)",
+    "artist": "Kylie Minogue",
+    "credits": [
+      "Kylie Minogue"
+    ],
+    "album": "",
+    "plays": 0,
+    "duration_sec": 166,
+    "date_added": "2026-12-21T06:04:46",
+    "last_played": null,
+    "genre": "Dance",
+    "country": "AU"
+  },
+  {
+    "id": "3c6f4f3f2b730d92",
+    "song": "Nights Out",
+    "artist": "Lamchopz",
+    "credits": [
+      "Lamchopz"
+    ],
+    "album": "",
+    "plays": 0,
+    "duration_sec": 344,
+    "date_added": "2026-12-21T05:57:28",
+    "last_played": null,
+    "genre": "Alternative",
+    "country": null
+  },
+  {
+    "id": "e563072b62bca6c4",
+    "song": "Jump",
+    "artist": "Madonna",
+    "credits": [
+      "Madonna"
+    ],
+    "album": "",
+    "plays": 0,
+    "duration_sec": 213,
+    "date_added": "2026-12-21T06:07:21",
+    "last_played": null,
+    "genre": "Pop",
+    "country": "US"
+  },
+  {
+    "id": "d4d1b5ed156152d5",
+    "song": "Shook Ones, Pt. II",
+    "artist": "Mobb Deep",
+    "credits": [
+      "Mobb Deep"
+    ],
+    "album": "",
+    "plays": 0,
+    "duration_sec": 265,
+    "date_added": "2026-12-21T06:00:59",
+    "last_played": null,
+    "genre": "Hip Hop/Rap",
+    "country": null
+  },
+  {
+    "id": "007724d97c3b9308",
+    "song": "Nagori",
+    "artist": "POLO & PAN",
+    "credits": [
+      "POLO & PAN"
+    ],
+    "album": "",
+    "plays": 0,
+    "duration_sec": 227,
+    "date_added": "2026-12-21T06:02:34",
+    "last_played": null,
+    "genre": "Dance",
+    "country": null
+  },
+  {
+    "id": "76c50862f1ba1e13",
+    "song": "Okay okay",
+    "artist": "Pino D'Angiò",
+    "credits": [
+      "Pino D'Angiò"
+    ],
+    "album": "",
+    "plays": 0,
+    "duration_sec": 259,
+    "date_added": "2026-12-21T06:16:16",
+    "last_played": null,
+    "genre": "Foreign",
+    "country": null
+  },
+  {
+    "id": "ec9b9a57b2882440",
+    "song": "Burning Down the House (2003 Remaster)",
+    "artist": "Talking Heads",
+    "credits": [
+      "Talking Heads"
+    ],
+    "album": "",
+    "plays": 0,
+    "duration_sec": 243,
+    "date_added": "2026-12-21T06:15:18",
+    "last_played": null,
+    "genre": "Alternative",
+    "country": "US"
+  },
+  {
+    "id": "52fbba00911a4a64",
+    "song": "Rush",
+    "artist": "Troye Sivan",
+    "credits": [
+      "Troye Sivan"
+    ],
+    "album": "",
+    "plays": 0,
+    "duration_sec": 222,
+    "date_added": "2026-12-21T06:05:54",
+    "last_played": null,
+    "genre": "Pop",
+    "country": null
+  },
+  {
+    "id": "8b0431acec6cff0d",
+    "song": "Far Away Place (Rampa Remix)",
+    "artist": "Xinobi & Rampas",
+    "credits": [
+      "Xinobi"
+    ],
+    "album": "",
+    "plays": 0,
+    "duration_sec": 332,
+    "date_added": "2026-12-21T06:27:12",
+    "last_played": null,
+    "genre": "Dance",
     "country": "ES"
   }
 ]

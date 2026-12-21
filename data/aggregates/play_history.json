@@ -370,13 +370,13 @@
     },
     {
       "date": "2026-12-21",
-      "plays": 33
+      "plays": 36
     }
   ],
   "windows": {
     "3d": {
       "days": 3,
-      "total_plays": 51,
+      "total_plays": 54,
       "top_artists": [
         {
           "artist": "Bon Entendeur",
@@ -384,7 +384,7 @@
         },
         {
           "artist": "Polo & Pan",
-          "plays": 9
+          "plays": 11
         },
         {
           "artist": "Jim Carrey",
@@ -393,16 +393,20 @@
         {
           "artist": "Os Tincoas",
           "plays": 3
+        },
+        {
+          "artist": "Benjamin",
+          "plays": 1
         }
       ],
       "top_genres": [
         {
           "genre": "mashup",
-          "plays": 34
+          "plays": 35
         },
         {
           "genre": "Electronic",
-          "plays": 12
+          "plays": 14
         },
         {
           "genre": "Soundtrack",
@@ -419,7 +423,7 @@
         {
           "song": "Canopée",
           "artist": "Polo & Pan",
-          "plays": 9,
+          "plays": 11,
           "genre": "Electronic"
         },
         {
@@ -433,12 +437,18 @@
           "artist": "Os Tincoas",
           "plays": 3,
           "genre": "Electronic"
+        },
+        {
+          "song": "2010s Ben Mixtape v36 (2010-2014)",
+          "artist": "Benjamin x Claude",
+          "plays": 1,
+          "genre": "mashup"
         }
       ]
     },
     "14d": {
       "days": 14,
-      "total_plays": 118,
+      "total_plays": 121,
       "top_artists": [
         {
           "artist": "Bon Entendeur",
@@ -454,7 +464,7 @@
         },
         {
           "artist": "Polo & Pan",
-          "plays": 9
+          "plays": 11
         },
         {
           "artist": "Coldplay",
@@ -473,6 +483,10 @@
           "plays": 2
         },
         {
+          "artist": "Benjamin",
+          "plays": 1
+        },
+        {
           "artist": "Moby",
           "plays": 1
         }
@@ -480,19 +494,15 @@
       "top_genres": [
         {
           "genre": "mashup",
-          "plays": 59
+          "plays": 60
         },
         {
-          "genre": "Unspecified",
-          "plays": 19
+          "genre": "Electronic",
+          "plays": 33
         },
         {
           "genre": "Variete Francaise",
           "plays": 14
-        },
-        {
-          "genre": "Electronic",
-          "plays": 12
         },
         {
           "genre": "Alternative",
@@ -518,7 +528,7 @@
           "song": "Missing You",
           "artist": "Boston Bun",
           "plays": 19,
-          "genre": "Unspecified"
+          "genre": "Electronic"
         },
         {
           "song": "S. S. in Uruguay",
@@ -529,7 +539,7 @@
         {
           "song": "Canopée",
           "artist": "Polo & Pan",
-          "plays": 9,
+          "plays": 11,
           "genre": "Electronic"
         },
         {
@@ -563,6 +573,12 @@
           "genre": "Reggae"
         },
         {
+          "song": "2010s Ben Mixtape v36 (2010-2014)",
+          "artist": "Benjamin x Claude",
+          "plays": 1,
+          "genre": "mashup"
+        },
+        {
           "song": "We Are All Made of Stars",
           "artist": "Moby",
           "plays": 1,
@@ -572,7 +588,7 @@
     },
     "30d": {
       "days": 30,
-      "total_plays": 1340,
+      "total_plays": 1343,
       "top_artists": [
         {
           "artist": "Bon Entendeur",
@@ -616,7 +632,7 @@
         },
         {
           "artist": "Polo & Pan",
-          "plays": 21
+          "plays": 23
         },
         {
           "artist": "Serge Gainsbourg",
@@ -685,6 +701,10 @@
           "plays": 221
         },
         {
+          "genre": "Electronic",
+          "plays": 134
+        },
+        {
           "genre": "Variete Francaise",
           "plays": 128
         },
@@ -694,11 +714,7 @@
         },
         {
           "genre": "mashup",
-          "plays": 90
-        },
-        {
-          "genre": "Electronic",
-          "plays": 88
+          "plays": 91
         },
         {
           "genre": "Alternative",
@@ -707,10 +723,6 @@
         {
           "genre": "Hip Hop/Rap",
           "plays": 66
-        },
-        {
-          "genre": "Unspecified",
-          "plays": 44
         },
         {
           "genre": "City Pop",
@@ -775,6 +787,10 @@
         {
           "genre": "Country",
           "plays": 6
+        },
+        {
+          "genre": "Psychedlic Rock",
+          "plays": 6
         }
       ],
       "top_tracks": [
@@ -788,7 +804,7 @@
           "song": "Missing You",
           "artist": "Boston Bun",
           "plays": 44,
-          "genre": "Unspecified"
+          "genre": "Electronic"
         },
         {
           "song": "Distant",
@@ -919,7 +935,7 @@
         {
           "song": "Canopée",
           "artist": "Polo & Pan",
-          "plays": 9,
+          "plays": 11,
           "genre": "Electronic"
         },
         {
@@ -932,7 +948,7 @@
     },
     "90d": {
       "days": 90,
-      "total_plays": 4732,
+      "total_plays": 4735,
       "top_artists": [
         {
           "artist": "Bon Entendeur",
@@ -983,12 +999,12 @@
           "plays": 37
         },
         {
-          "artist": "Patrick Cowley",
+          "artist": "Polo & Pan",
           "plays": 36
         },
         {
-          "artist": "Polo & Pan",
-          "plays": 34
+          "artist": "Patrick Cowley",
+          "plays": 36
         },
         {
           "artist": "Matchbox Twenty",
@@ -1046,7 +1062,7 @@
         },
         {
           "genre": "Electronic",
-          "plays": 404
+          "plays": 450
         },
         {
           "genre": "Alternative",
@@ -1066,7 +1082,7 @@
         },
         {
           "genre": "mashup",
-          "plays": 152
+          "plays": 153
         },
         {
           "genre": "Comedy",
@@ -1101,10 +1117,6 @@
           "plays": 57
         },
         {
-          "genre": "Unspecified",
-          "plays": 44
-        },
-        {
           "genre": "Oldies",
           "plays": 42
         },
@@ -1135,6 +1147,10 @@
         {
           "genre": "Europop",
           "plays": 22
+        },
+        {
+          "genre": "Latin",
+          "plays": 17
         }
       ],
       "top_tracks": [
@@ -1148,7 +1164,7 @@
           "song": "Missing You",
           "artist": "Boston Bun",
           "plays": 44,
-          "genre": "Unspecified"
+          "genre": "Electronic"
         },
         {
           "song": "The Way (Secret Ingredients Mix)",
@@ -1292,7 +1308,7 @@
     },
     "180d": {
       "days": 180,
-      "total_plays": 8066,
+      "total_plays": 8069,
       "top_artists": [
         {
           "artist": "Purple Disco Machine",
@@ -1319,12 +1335,12 @@
           "plays": 73
         },
         {
-          "artist": "Dua Lipa",
-          "plays": 64
+          "artist": "Polo & Pan",
+          "plays": 65
         },
         {
-          "artist": "Polo & Pan",
-          "plays": 63
+          "artist": "Dua Lipa",
+          "plays": 64
         },
         {
           "artist": "Joe Dassin",
@@ -1406,7 +1422,7 @@
         },
         {
           "genre": "Electronic",
-          "plays": 743
+          "plays": 789
         },
         {
           "genre": "Variete Francaise",
@@ -1426,7 +1442,7 @@
         },
         {
           "genre": "mashup",
-          "plays": 252
+          "plays": 253
         },
         {
           "genre": "City Pop",
@@ -1477,10 +1493,6 @@
           "plays": 46
         },
         {
-          "genre": "Unspecified",
-          "plays": 44
-        },
-        {
           "genre": "Lowfi",
           "plays": 42
         },
@@ -1494,6 +1506,10 @@
         },
         {
           "genre": "Hip-Hop/Rap",
+          "plays": 33
+        },
+        {
+          "genre": "Soul and R&B",
           "plays": 33
         }
       ],
@@ -1544,7 +1560,7 @@
           "song": "Missing You",
           "artist": "Boston Bun",
           "plays": 44,
-          "genre": "Unspecified"
+          "genre": "Electronic"
         },
         {
           "song": "Don't Do Me Like That",
@@ -1652,7 +1668,7 @@
     },
     "365d": {
       "days": 365,
-      "total_plays": 9710,
+      "total_plays": 9713,
       "top_artists": [
         {
           "artist": "Daft Punk",
@@ -1703,12 +1719,12 @@
           "plays": 74
         },
         {
-          "artist": "Joe Dassin",
-          "plays": 71
+          "artist": "Polo & Pan",
+          "plays": 72
         },
         {
-          "artist": "Polo & Pan",
-          "plays": 70
+          "artist": "Joe Dassin",
+          "plays": 71
         },
         {
           "artist": "Dua Lipa",
@@ -1766,7 +1782,7 @@
         },
         {
           "genre": "Electronic",
-          "plays": 987
+          "plays": 1033
         },
         {
           "genre": "Variete Francaise",
@@ -1790,7 +1806,7 @@
         },
         {
           "genre": "mashup",
-          "plays": 279
+          "plays": 280
         },
         {
           "genre": "City Pop",
@@ -1841,10 +1857,6 @@
           "plays": 47
         },
         {
-          "genre": "Unspecified",
-          "plays": 44
-        },
-        {
           "genre": "Latin",
           "plays": 42
         },
@@ -1855,6 +1867,10 @@
         {
           "genre": "Country",
           "plays": 41
+        },
+        {
+          "genre": "Hip-Hop/Rap",
+          "plays": 36
         }
       ],
       "top_tracks": [
@@ -1940,7 +1956,7 @@
           "song": "Missing You",
           "artist": "Boston Bun",
           "plays": 44,
-          "genre": "Unspecified"
+          "genre": "Electronic"
         },
         {
           "song": "Don't Do Me Like That",
@@ -7290,7 +7306,7 @@
     {
       "date": "2026-12-21",
       "id": "77b387823850785e",
-      "plays": 9
+      "plays": 11
     },
     {
       "date": "2026-08-07",
@@ -8676,6 +8692,11 @@
       "date": "2026-08-30",
       "id": "97017becff0a3934",
       "plays": 17
+    },
+    {
+      "date": "2026-12-21",
+      "id": "9725cb0ba96638f7",
+      "plays": 1
     },
     {
       "date": "2026-08-07",

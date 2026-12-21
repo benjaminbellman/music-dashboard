@@ -2,32 +2,32 @@
   {
     "genre": "Pop",
     "plays": 36352,
-    "songs": 715
+    "songs": 719
   },
   {
     "genre": "Dance",
     "plays": 31109,
-    "songs": 492
+    "songs": 495
   },
   {
     "genre": "Electronic",
-    "plays": 23849,
-    "songs": 392
+    "plays": 23895,
+    "songs": 393
   },
   {
     "genre": "Variete Francaise",
     "plays": 18566,
-    "songs": 284
+    "songs": 287
   },
   {
     "genre": "Alternative",
     "plays": 14389,
-    "songs": 292
+    "songs": 294
   },
   {
     "genre": "Hip Hop/Rap",
     "plays": 11931,
-    "songs": 262
+    "songs": 263
   },
   {
     "genre": "Rock",
@@ -37,7 +37,7 @@
   {
     "genre": "Soft Rock",
     "plays": 6763,
-    "songs": 74
+    "songs": 75
   },
   {
     "genre": "Future Funk",
@@ -76,8 +76,8 @@
   },
   {
     "genre": "mashup",
-    "plays": 2972,
-    "songs": 71
+    "plays": 2973,
+    "songs": 72
   },
   {
     "genre": "Soundtrack",
@@ -102,7 +102,7 @@
   {
     "genre": "House",
     "plays": 1640,
-    "songs": 28
+    "songs": 29
   },
   {
     "genre": "Hip-Hop/Rap",
@@ -157,7 +157,7 @@
   {
     "genre": "Indie",
     "plays": 437,
-    "songs": 7
+    "songs": 8
   },
   {
     "genre": "Indie Dance",
@@ -422,7 +422,7 @@
   {
     "genre": "Foreign",
     "plays": 56,
-    "songs": 1
+    "songs": 3
   },
   {
     "genre": "Club",
@@ -453,11 +453,6 @@
     "genre": "Melodic Deep House",
     "plays": 45,
     "songs": 1
-  },
-  {
-    "genre": "Unspecified",
-    "plays": 44,
-    "songs": 2
   },
   {
     "genre": "Easy Listening",
@@ -512,7 +507,7 @@
   {
     "genre": "Ambient",
     "plays": 28,
-    "songs": 2
+    "songs": 3
   },
   {
     "genre": "Rap & Hip-Hop",
