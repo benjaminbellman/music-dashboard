@@ -367,20 +367,24 @@
     {
       "date": "2026-12-19",
       "plays": 18
+    },
+    {
+      "date": "2026-12-21",
+      "plays": 33
     }
   ],
   "windows": {
     "3d": {
       "days": 3,
-      "total_plays": 32,
+      "total_plays": 51,
       "top_artists": [
         {
-          "artist": "Serge Gainsbourg",
-          "plays": 14
+          "artist": "Bon Entendeur",
+          "plays": 34
         },
         {
-          "artist": "Bon Entendeur",
-          "plays": 10
+          "artist": "Polo & Pan",
+          "plays": 9
         },
         {
           "artist": "Jim Carrey",
@@ -393,34 +397,30 @@
       ],
       "top_genres": [
         {
-          "genre": "Variete Francaise",
-          "plays": 14
+          "genre": "mashup",
+          "plays": 34
         },
         {
-          "genre": "mashup",
-          "plays": 10
+          "genre": "Electronic",
+          "plays": 12
         },
         {
           "genre": "Soundtrack",
           "plays": 5
-        },
-        {
-          "genre": "Electronic",
-          "plays": 3
         }
       ],
       "top_tracks": [
         {
-          "song": "S. S. in Uruguay",
-          "artist": "Serge Gainsbourg",
-          "plays": 14,
-          "genre": "Variete Francaise"
-        },
-        {
           "song": "Decade Mixtape 2010's",
           "artist": "Bon Entendeur",
-          "plays": 10,
+          "plays": 34,
           "genre": "mashup"
+        },
+        {
+          "song": "Canopée",
+          "artist": "Polo & Pan",
+          "plays": 9,
+          "genre": "Electronic"
         },
         {
           "song": "The Mask 2 song",
@@ -438,11 +438,11 @@
     },
     "14d": {
       "days": 14,
-      "total_plays": 85,
+      "total_plays": 118,
       "top_artists": [
         {
           "artist": "Bon Entendeur",
-          "plays": 35
+          "plays": 59
         },
         {
           "artist": "Boston Bun",
@@ -451,6 +451,10 @@
         {
           "artist": "Serge Gainsbourg",
           "plays": 14
+        },
+        {
+          "artist": "Polo & Pan",
+          "plays": 9
         },
         {
           "artist": "Coldplay",
@@ -476,7 +480,7 @@
       "top_genres": [
         {
           "genre": "mashup",
-          "plays": 35
+          "plays": 59
         },
         {
           "genre": "Unspecified",
@@ -487,16 +491,16 @@
           "plays": 14
         },
         {
+          "genre": "Electronic",
+          "plays": 12
+        },
+        {
           "genre": "Alternative",
           "plays": 7
         },
         {
           "genre": "Soundtrack",
           "plays": 5
-        },
-        {
-          "genre": "Electronic",
-          "plays": 3
         },
         {
           "genre": "Reggae",
@@ -507,7 +511,7 @@
         {
           "song": "Decade Mixtape 2010's",
           "artist": "Bon Entendeur",
-          "plays": 35,
+          "plays": 59,
           "genre": "mashup"
         },
         {
@@ -521,6 +525,12 @@
           "artist": "Serge Gainsbourg",
           "plays": 14,
           "genre": "Variete Francaise"
+        },
+        {
+          "song": "Canopée",
+          "artist": "Polo & Pan",
+          "plays": 9,
+          "genre": "Electronic"
         },
         {
           "song": "The Mask 2 song",
@@ -562,11 +572,11 @@
     },
     "30d": {
       "days": 30,
-      "total_plays": 1307,
+      "total_plays": 1340,
       "top_artists": [
         {
           "artist": "Bon Entendeur",
-          "plays": 89
+          "plays": 113
         },
         {
           "artist": "Boston Bun",
@@ -603,6 +613,10 @@
         {
           "artist": "S. Kiyotaka & Omega Tribe",
           "plays": 24
+        },
+        {
+          "artist": "Polo & Pan",
+          "plays": 21
         },
         {
           "artist": "Serge Gainsbourg",
@@ -657,10 +671,6 @@
           "plays": 12
         },
         {
-          "artist": "Polo & Pan",
-          "plays": 12
-        },
-        {
           "artist": "Kate Ryan",
           "plays": 12
         }
@@ -683,19 +693,19 @@
           "plays": 96
         },
         {
+          "genre": "mashup",
+          "plays": 90
+        },
+        {
+          "genre": "Electronic",
+          "plays": 88
+        },
+        {
           "genre": "Alternative",
           "plays": 83
         },
         {
-          "genre": "Electronic",
-          "plays": 79
-        },
-        {
           "genre": "Hip Hop/Rap",
-          "plays": 66
-        },
-        {
-          "genre": "mashup",
           "plays": 66
         },
         {
@@ -771,7 +781,7 @@
         {
           "song": "Decade Mixtape 2010's",
           "artist": "Bon Entendeur",
-          "plays": 53,
+          "plays": 77,
           "genre": "mashup"
         },
         {
@@ -907,26 +917,26 @@
           "genre": "Soundtrack"
         },
         {
+          "song": "Canopée",
+          "artist": "Polo & Pan",
+          "plays": 9,
+          "genre": "Electronic"
+        },
+        {
           "song": "Don't Panic",
           "artist": "Coldplay",
           "plays": 9,
           "genre": "Alternative"
-        },
-        {
-          "song": "Nightwalk",
-          "artist": "Lifelike",
-          "plays": 8,
-          "genre": "Electronic"
         }
       ]
     },
     "90d": {
       "days": 90,
-      "total_plays": 4699,
+      "total_plays": 4732,
       "top_artists": [
         {
           "artist": "Bon Entendeur",
-          "plays": 166
+          "plays": 190
         },
         {
           "artist": "Daft Punk",
@@ -977,6 +987,10 @@
           "plays": 36
         },
         {
+          "artist": "Polo & Pan",
+          "plays": 34
+        },
+        {
           "artist": "Matchbox Twenty",
           "plays": 32
         },
@@ -1019,10 +1033,6 @@
         {
           "artist": "Illit",
           "plays": 27
-        },
-        {
-          "artist": "Nicky Romero",
-          "plays": 26
         }
       ],
       "top_genres": [
@@ -1036,7 +1046,7 @@
         },
         {
           "genre": "Electronic",
-          "plays": 395
+          "plays": 404
         },
         {
           "genre": "Alternative",
@@ -1056,7 +1066,7 @@
         },
         {
           "genre": "mashup",
-          "plays": 128
+          "plays": 152
         },
         {
           "genre": "Comedy",
@@ -1131,7 +1141,7 @@
         {
           "song": "Decade Mixtape 2010's",
           "artist": "Bon Entendeur",
-          "plays": 53,
+          "plays": 77,
           "genre": "mashup"
         },
         {
@@ -1282,7 +1292,7 @@
     },
     "180d": {
       "days": 180,
-      "total_plays": 8033,
+      "total_plays": 8066,
       "top_artists": [
         {
           "artist": "Purple Disco Machine",
@@ -1293,12 +1303,12 @@
           "plays": 258
         },
         {
-          "artist": "Kungs",
+          "artist": "Bon Entendeur",
           "plays": 224
         },
         {
-          "artist": "Bon Entendeur",
-          "plays": 200
+          "artist": "Kungs",
+          "plays": 224
         },
         {
           "artist": "Anri",
@@ -1311,6 +1321,10 @@
         {
           "artist": "Dua Lipa",
           "plays": 64
+        },
+        {
+          "artist": "Polo & Pan",
+          "plays": 63
         },
         {
           "artist": "Joe Dassin",
@@ -1334,10 +1348,6 @@
         },
         {
           "artist": "Britney Spears",
-          "plays": 54
-        },
-        {
-          "artist": "Polo & Pan",
           "plays": 54
         },
         {
@@ -1396,7 +1406,7 @@
         },
         {
           "genre": "Electronic",
-          "plays": 734
+          "plays": 743
         },
         {
           "genre": "Variete Francaise",
@@ -1416,7 +1426,7 @@
         },
         {
           "genre": "mashup",
-          "plays": 228
+          "plays": 252
         },
         {
           "genre": "City Pop",
@@ -1495,6 +1505,12 @@
           "genre": "Dance"
         },
         {
+          "song": "Decade Mixtape 2010's",
+          "artist": "Bon Entendeur",
+          "plays": 77,
+          "genre": "mashup"
+        },
+        {
           "song": "Me And My Broken Heart",
           "artist": "DJ Alex Man, PHURS, Andreea Flavia",
           "plays": 56,
@@ -1511,12 +1527,6 @@
           "artist": "ANOTR ft. 54 Ultra",
           "plays": 53,
           "genre": "Dance"
-        },
-        {
-          "song": "Decade Mixtape 2010's",
-          "artist": "Bon Entendeur",
-          "plays": 53,
-          "genre": "mashup"
         },
         {
           "song": "Blunted People",
@@ -1642,7 +1652,7 @@
     },
     "365d": {
       "days": 365,
-      "total_plays": 9677,
+      "total_plays": 9710,
       "top_artists": [
         {
           "artist": "Daft Punk",
@@ -1654,7 +1664,7 @@
         },
         {
           "artist": "Bon Entendeur",
-          "plays": 231
+          "plays": 255
         },
         {
           "artist": "Kungs",
@@ -1697,16 +1707,16 @@
           "plays": 71
         },
         {
+          "artist": "Polo & Pan",
+          "plays": 70
+        },
+        {
           "artist": "Dua Lipa",
           "plays": 68
         },
         {
           "artist": "Avicii",
           "plays": 65
-        },
-        {
-          "artist": "Polo & Pan",
-          "plays": 61
         },
         {
           "artist": "Michael Jackson",
@@ -1756,7 +1766,7 @@
         },
         {
           "genre": "Electronic",
-          "plays": 978
+          "plays": 987
         },
         {
           "genre": "Variete Francaise",
@@ -1780,7 +1790,7 @@
         },
         {
           "genre": "mashup",
-          "plays": 255
+          "plays": 279
         },
         {
           "genre": "City Pop",
@@ -1861,6 +1871,12 @@
           "genre": "Variete Francaise"
         },
         {
+          "song": "Decade Mixtape 2010's",
+          "artist": "Bon Entendeur",
+          "plays": 77,
+          "genre": "mashup"
+        },
+        {
           "song": "Tell Me Why",
           "artist": "Supermode",
           "plays": 74,
@@ -1895,12 +1911,6 @@
           "artist": "ANOTR ft. 54 Ultra",
           "plays": 53,
           "genre": "Dance"
-        },
-        {
-          "song": "Decade Mixtape 2010's",
-          "artist": "Bon Entendeur",
-          "plays": 53,
-          "genre": "mashup"
         },
         {
           "song": "Blame",
@@ -7278,6 +7288,11 @@
       "plays": 2
     },
     {
+      "date": "2026-12-21",
+      "id": "77b387823850785e",
+      "plays": 9
+    },
+    {
       "date": "2026-08-07",
       "id": "782293f22e296dd5",
       "plays": 1
@@ -8701,6 +8716,11 @@
       "date": "2026-12-19",
       "id": "97bbc1dc11c86f78",
       "plays": 10
+    },
+    {
+      "date": "2026-12-21",
+      "id": "97bbc1dc11c86f78",
+      "plays": 24
     },
     {
       "date": "2026-07-04",
@@ -13404,6 +13424,6 @@
     }
   ],
   "first_snapshot": "2026-04-18",
-  "latest_snapshot": "2026-12-20",
-  "snapshot_count": 217
+  "latest_snapshot": "2026-12-21",
+  "snapshot_count": 218
 }
