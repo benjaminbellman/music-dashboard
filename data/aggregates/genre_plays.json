@@ -1,12 +1,12 @@
 [
   {
     "genre": "Pop",
-    "plays": 36352,
+    "plays": 36353,
     "songs": 719
   },
   {
     "genre": "Dance",
-    "plays": 31109,
+    "plays": 31110,
     "songs": 495
   },
   {
@@ -16,12 +16,12 @@
   },
   {
     "genre": "Variete Francaise",
-    "plays": 18566,
+    "plays": 18569,
     "songs": 287
   },
   {
     "genre": "Alternative",
-    "plays": 14389,
+    "plays": 14390,
     "songs": 294
   },
   {
@@ -36,7 +36,7 @@
   },
   {
     "genre": "Soft Rock",
-    "plays": 6763,
+    "plays": 6764,
     "songs": 75
   },
   {
@@ -76,7 +76,7 @@
   },
   {
     "genre": "mashup",
-    "plays": 2973,
+    "plays": 2977,
     "songs": 72
   },
   {
@@ -101,7 +101,7 @@
   },
   {
     "genre": "House",
-    "plays": 1640,
+    "plays": 1641,
     "songs": 29
   },
   {
@@ -156,7 +156,7 @@
   },
   {
     "genre": "Indie",
-    "plays": 437,
+    "plays": 438,
     "songs": 8
   },
   {
@@ -400,6 +400,11 @@
     "songs": 1
   },
   {
+    "genre": "Foreign",
+    "plays": 58,
+    "songs": 3
+  },
+  {
     "genre": "Summertime All The Time",
     "plays": 58,
     "songs": 1
@@ -416,11 +421,6 @@
   },
   {
     "genre": "Bandes originales",
-    "plays": 56,
-    "songs": 3
-  },
-  {
-    "genre": "Foreign",
     "plays": 56,
     "songs": 3
   },

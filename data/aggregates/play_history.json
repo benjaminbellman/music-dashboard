@@ -371,53 +371,121 @@
     {
       "date": "2026-12-21",
       "plays": 36
+    },
+    {
+      "date": "2026-12-22",
+      "plays": 15
     }
   ],
   "windows": {
     "3d": {
       "days": 3,
-      "total_plays": 54,
+      "total_plays": 51,
       "top_artists": [
         {
           "artist": "Bon Entendeur",
-          "plays": 34
+          "plays": 24
         },
         {
           "artist": "Polo & Pan",
           "plays": 11
         },
         {
-          "artist": "Jim Carrey",
-          "plays": 5
+          "artist": "Glee Cast",
+          "plays": 4
         },
         {
-          "artist": "Os Tincoas",
-          "plays": 3
+          "artist": "Bertrand Burgalat",
+          "plays": 2
+        },
+        {
+          "artist": "Claudio Capéo",
+          "plays": 1
+        },
+        {
+          "artist": "Dexter Winsel",
+          "plays": 1
+        },
+        {
+          "artist": "Jan Blomqvist",
+          "plays": 1
+        },
+        {
+          "artist": "Jorge Ben",
+          "plays": 1
+        },
+        {
+          "artist": "Pino D'Angiò",
+          "plays": 1
+        },
+        {
+          "artist": "Boy Throb",
+          "plays": 1
+        },
+        {
+          "artist": "Xinobi",
+          "plays": 1
         },
         {
           "artist": "Benjamin",
+          "plays": 1
+        },
+        {
+          "artist": "Kazy Lambist",
+          "plays": 1
+        },
+        {
+          "artist": "Talking Heads",
           "plays": 1
         }
       ],
       "top_genres": [
         {
           "genre": "mashup",
-          "plays": 35
+          "plays": 29
         },
         {
           "genre": "Electronic",
-          "plays": 14
+          "plays": 11
         },
         {
-          "genre": "Soundtrack",
-          "plays": 5
+          "genre": "Variete Francaise",
+          "plays": 3
+        },
+        {
+          "genre": "Foreign",
+          "plays": 2
+        },
+        {
+          "genre": "Soft Rock",
+          "plays": 1
+        },
+        {
+          "genre": "House",
+          "plays": 1
+        },
+        {
+          "genre": "Pop",
+          "plays": 1
+        },
+        {
+          "genre": "Dance",
+          "plays": 1
+        },
+        {
+          "genre": "Indie",
+          "plays": 1
+        },
+        {
+          "genre": "Alternative",
+          "plays": 1
         }
       ],
       "top_tracks": [
         {
           "song": "Decade Mixtape 2010's",
           "artist": "Bon Entendeur",
-          "plays": 34,
+          "plays": 24,
           "genre": "mashup"
         },
         {
@@ -427,28 +495,82 @@
           "genre": "Electronic"
         },
         {
-          "song": "The Mask 2 song",
-          "artist": "Jim Carrey",
-          "plays": 5,
-          "genre": "Soundtrack"
+          "song": "Survivor × I Will Survive Slowed & Reverb",
+          "artist": "Glee Cast",
+          "plays": 4,
+          "genre": "mashup"
         },
         {
-          "song": "Deixa A Gira Girar (Jgb rework)",
-          "artist": "Os Tincoas",
-          "plays": 3,
-          "genre": "Electronic"
+          "song": "L'homme idéal (Yuksek Radio Edit)",
+          "artist": "Bertrand Burgalat",
+          "plays": 2,
+          "genre": "Variete Francaise"
+        },
+        {
+          "song": "Qu'est ce qu'il me restera",
+          "artist": "Claudio Capéo",
+          "plays": 1,
+          "genre": "Variete Francaise"
+        },
+        {
+          "song": "The Sweetest Pain",
+          "artist": "Dexter Winsel",
+          "plays": 1,
+          "genre": "Soft Rock"
+        },
+        {
+          "song": "I don´t think about you (Original Mix)",
+          "artist": "Jan Blomqvist",
+          "plays": 1,
+          "genre": "House"
+        },
+        {
+          "song": "Xica Da Silva",
+          "artist": "Jorge Ben",
+          "plays": 1,
+          "genre": "Foreign"
+        },
+        {
+          "song": "Okay okay",
+          "artist": "Pino D'Angiò",
+          "plays": 1,
+          "genre": "Foreign"
+        },
+        {
+          "song": "4GETHER",
+          "artist": "Boy Throb",
+          "plays": 1,
+          "genre": "Pop"
+        },
+        {
+          "song": "Far Away Place (Rampa Remix)",
+          "artist": "Xinobi & Rampas",
+          "plays": 1,
+          "genre": "Dance"
         },
         {
           "song": "2010s Ben Mixtape v36 (2010-2014)",
           "artist": "Benjamin x Claude",
           "plays": 1,
           "genre": "mashup"
+        },
+        {
+          "song": "Doing Yoga",
+          "artist": "Kazy Lambist",
+          "plays": 1,
+          "genre": "Indie"
+        },
+        {
+          "song": "Burning Down the House (2003 Remaster)",
+          "artist": "Talking Heads",
+          "plays": 1,
+          "genre": "Alternative"
         }
       ]
     },
     "14d": {
       "days": 14,
-      "total_plays": 121,
+      "total_plays": 136,
       "top_artists": [
         {
           "artist": "Bon Entendeur",
@@ -475,6 +597,10 @@
           "plays": 5
         },
         {
+          "artist": "Glee Cast",
+          "plays": 4
+        },
+        {
           "artist": "Os Tincoas",
           "plays": 3
         },
@@ -483,18 +609,58 @@
           "plays": 2
         },
         {
+          "artist": "Bertrand Burgalat",
+          "plays": 2
+        },
+        {
+          "artist": "Claudio Capéo",
+          "plays": 1
+        },
+        {
+          "artist": "Dexter Winsel",
+          "plays": 1
+        },
+        {
+          "artist": "Jan Blomqvist",
+          "plays": 1
+        },
+        {
+          "artist": "Jorge Ben",
+          "plays": 1
+        },
+        {
+          "artist": "Pino D'Angiò",
+          "plays": 1
+        },
+        {
+          "artist": "Boy Throb",
+          "plays": 1
+        },
+        {
+          "artist": "Xinobi",
+          "plays": 1
+        },
+        {
           "artist": "Benjamin",
           "plays": 1
         },
         {
           "artist": "Moby",
           "plays": 1
+        },
+        {
+          "artist": "Kazy Lambist",
+          "plays": 1
+        },
+        {
+          "artist": "Talking Heads",
+          "plays": 1
         }
       ],
       "top_genres": [
         {
           "genre": "mashup",
-          "plays": 60
+          "plays": 64
         },
         {
           "genre": "Electronic",
@@ -502,19 +668,43 @@
         },
         {
           "genre": "Variete Francaise",
-          "plays": 14
+          "plays": 17
         },
         {
           "genre": "Alternative",
-          "plays": 7
+          "plays": 8
         },
         {
           "genre": "Soundtrack",
           "plays": 5
         },
         {
+          "genre": "Foreign",
+          "plays": 2
+        },
+        {
           "genre": "Reggae",
           "plays": 2
+        },
+        {
+          "genre": "Soft Rock",
+          "plays": 1
+        },
+        {
+          "genre": "House",
+          "plays": 1
+        },
+        {
+          "genre": "Pop",
+          "plays": 1
+        },
+        {
+          "genre": "Dance",
+          "plays": 1
+        },
+        {
+          "genre": "Indie",
+          "plays": 1
         }
       ],
       "top_tracks": [
@@ -549,6 +739,12 @@
           "genre": "Soundtrack"
         },
         {
+          "song": "Survivor × I Will Survive Slowed & Reverb",
+          "artist": "Glee Cast",
+          "plays": 4,
+          "genre": "mashup"
+        },
+        {
           "song": "Don't Panic",
           "artist": "Coldplay",
           "plays": 3,
@@ -573,6 +769,54 @@
           "genre": "Reggae"
         },
         {
+          "song": "L'homme idéal (Yuksek Radio Edit)",
+          "artist": "Bertrand Burgalat",
+          "plays": 2,
+          "genre": "Variete Francaise"
+        },
+        {
+          "song": "Qu'est ce qu'il me restera",
+          "artist": "Claudio Capéo",
+          "plays": 1,
+          "genre": "Variete Francaise"
+        },
+        {
+          "song": "The Sweetest Pain",
+          "artist": "Dexter Winsel",
+          "plays": 1,
+          "genre": "Soft Rock"
+        },
+        {
+          "song": "I don´t think about you (Original Mix)",
+          "artist": "Jan Blomqvist",
+          "plays": 1,
+          "genre": "House"
+        },
+        {
+          "song": "Xica Da Silva",
+          "artist": "Jorge Ben",
+          "plays": 1,
+          "genre": "Foreign"
+        },
+        {
+          "song": "Okay okay",
+          "artist": "Pino D'Angiò",
+          "plays": 1,
+          "genre": "Foreign"
+        },
+        {
+          "song": "4GETHER",
+          "artist": "Boy Throb",
+          "plays": 1,
+          "genre": "Pop"
+        },
+        {
+          "song": "Far Away Place (Rampa Remix)",
+          "artist": "Xinobi & Rampas",
+          "plays": 1,
+          "genre": "Dance"
+        },
+        {
           "song": "2010s Ben Mixtape v36 (2010-2014)",
           "artist": "Benjamin x Claude",
           "plays": 1,
@@ -583,12 +827,24 @@
           "artist": "Moby",
           "plays": 1,
           "genre": "Alternative"
+        },
+        {
+          "song": "Doing Yoga",
+          "artist": "Kazy Lambist",
+          "plays": 1,
+          "genre": "Indie"
+        },
+        {
+          "song": "Burning Down the House (2003 Remaster)",
+          "artist": "Talking Heads",
+          "plays": 1,
+          "genre": "Alternative"
         }
       ]
     },
     "30d": {
       "days": 30,
-      "total_plays": 1343,
+      "total_plays": 1358,
       "top_artists": [
         {
           "artist": "Bon Entendeur",
@@ -694,11 +950,11 @@
       "top_genres": [
         {
           "genre": "Dance",
-          "plays": 228
+          "plays": 229
         },
         {
           "genre": "Pop",
-          "plays": 221
+          "plays": 222
         },
         {
           "genre": "Electronic",
@@ -706,7 +962,7 @@
         },
         {
           "genre": "Variete Francaise",
-          "plays": 128
+          "plays": 131
         },
         {
           "genre": "Rock",
@@ -714,11 +970,11 @@
         },
         {
           "genre": "mashup",
-          "plays": 91
+          "plays": 95
         },
         {
           "genre": "Alternative",
-          "plays": 83
+          "plays": 84
         },
         {
           "genre": "Hip Hop/Rap",
@@ -753,11 +1009,11 @@
           "plays": 18
         },
         {
-          "genre": "Folk",
-          "plays": 12
+          "genre": "House",
+          "plays": 13
         },
         {
-          "genre": "House",
+          "genre": "Folk",
           "plays": 12
         },
         {
@@ -948,7 +1204,7 @@
     },
     "90d": {
       "days": 90,
-      "total_plays": 4735,
+      "total_plays": 4750,
       "top_artists": [
         {
           "artist": "Bon Entendeur",
@@ -1054,11 +1310,11 @@
       "top_genres": [
         {
           "genre": "Pop",
-          "plays": 937
+          "plays": 938
         },
         {
           "genre": "Dance",
-          "plays": 876
+          "plays": 877
         },
         {
           "genre": "Electronic",
@@ -1066,7 +1322,7 @@
         },
         {
           "genre": "Alternative",
-          "plays": 353
+          "plays": 354
         },
         {
           "genre": "Rock",
@@ -1074,7 +1330,7 @@
         },
         {
           "genre": "Variete Francaise",
-          "plays": 290
+          "plays": 293
         },
         {
           "genre": "Hip Hop/Rap",
@@ -1082,7 +1338,7 @@
         },
         {
           "genre": "mashup",
-          "plays": 153
+          "plays": 157
         },
         {
           "genre": "Comedy",
@@ -1102,7 +1358,7 @@
         },
         {
           "genre": "House",
-          "plays": 86
+          "plays": 87
         },
         {
           "genre": "Variété française",
@@ -1114,7 +1370,7 @@
         },
         {
           "genre": "Soft Rock",
-          "plays": 57
+          "plays": 58
         },
         {
           "genre": "Oldies",
@@ -1308,7 +1564,7 @@
     },
     "180d": {
       "days": 180,
-      "total_plays": 8069,
+      "total_plays": 8084,
       "top_artists": [
         {
           "artist": "Purple Disco Machine",
@@ -1414,11 +1670,11 @@
       "top_genres": [
         {
           "genre": "Dance",
-          "plays": 1699
+          "plays": 1700
         },
         {
           "genre": "Pop",
-          "plays": 1464
+          "plays": 1465
         },
         {
           "genre": "Electronic",
@@ -1426,11 +1682,11 @@
         },
         {
           "genre": "Variete Francaise",
-          "plays": 540
+          "plays": 543
         },
         {
           "genre": "Alternative",
-          "plays": 478
+          "plays": 479
         },
         {
           "genre": "Rock",
@@ -1442,7 +1698,7 @@
         },
         {
           "genre": "mashup",
-          "plays": 253
+          "plays": 257
         },
         {
           "genre": "City Pop",
@@ -1458,7 +1714,7 @@
         },
         {
           "genre": "Soft Rock",
-          "plays": 136
+          "plays": 137
         },
         {
           "genre": "Soundtrack",
@@ -1466,7 +1722,7 @@
         },
         {
           "genre": "House",
-          "plays": 94
+          "plays": 95
         },
         {
           "genre": "Oldies",
@@ -1668,7 +1924,7 @@
     },
     "365d": {
       "days": 365,
-      "total_plays": 9713,
+      "total_plays": 9728,
       "top_artists": [
         {
           "artist": "Daft Punk",
@@ -1774,11 +2030,11 @@
       "top_genres": [
         {
           "genre": "Dance",
-          "plays": 2025
+          "plays": 2026
         },
         {
           "genre": "Pop",
-          "plays": 1653
+          "plays": 1654
         },
         {
           "genre": "Electronic",
@@ -1786,11 +2042,11 @@
         },
         {
           "genre": "Variete Francaise",
-          "plays": 709
+          "plays": 712
         },
         {
           "genre": "Alternative",
-          "plays": 554
+          "plays": 555
         },
         {
           "genre": "Rock",
@@ -1806,7 +2062,7 @@
         },
         {
           "genre": "mashup",
-          "plays": 280
+          "plays": 284
         },
         {
           "genre": "City Pop",
@@ -1814,7 +2070,7 @@
         },
         {
           "genre": "Soft Rock",
-          "plays": 208
+          "plays": 209
         },
         {
           "genre": "Future Funk",
@@ -1826,7 +2082,7 @@
         },
         {
           "genre": "House",
-          "plays": 120
+          "plays": 121
         },
         {
           "genre": "Oldies",
@@ -2492,6 +2748,11 @@
       "date": "2026-07-10",
       "id": "09e739a638d014e5",
       "plays": 2
+    },
+    {
+      "date": "2026-12-22",
+      "id": "0a0b2d1a3ae13efb",
+      "plays": 1
     },
     {
       "date": "2026-10-17",
@@ -3317,6 +3578,11 @@
       "date": "2026-10-17",
       "id": "19625dabf80b3938",
       "plays": 4
+    },
+    {
+      "date": "2026-12-22",
+      "id": "19f038c2bad4b13d",
+      "plays": 1
     },
     {
       "date": "2026-08-07",
@@ -4426,6 +4692,11 @@
     {
       "date": "2026-08-07",
       "id": "349a41df2c008b80",
+      "plays": 1
+    },
+    {
+      "date": "2026-12-22",
+      "id": "34e0dc7359f837f2",
       "plays": 1
     },
     {
@@ -5722,6 +5993,11 @@
       "date": "2026-11-24",
       "id": "5130005cb8985edd",
       "plays": 12
+    },
+    {
+      "date": "2026-12-22",
+      "id": "51331da7822270db",
+      "plays": 1
     },
     {
       "date": "2026-08-30",
@@ -7274,6 +7550,11 @@
       "plays": 4
     },
     {
+      "date": "2026-12-22",
+      "id": "76c50862f1ba1e13",
+      "plays": 1
+    },
+    {
       "date": "2026-06-16",
       "id": "76e42757bae4dba4",
       "plays": 1
@@ -7426,6 +7707,11 @@
     {
       "date": "2026-08-07",
       "id": "7ae9b4ecde216701",
+      "plays": 1
+    },
+    {
+      "date": "2026-12-22",
+      "id": "7b0be24e3bd5c501",
       "plays": 1
     },
     {
@@ -8241,6 +8527,11 @@
     {
       "date": "2026-05-29",
       "id": "8a5875162fb22825",
+      "plays": 1
+    },
+    {
+      "date": "2026-12-22",
+      "id": "8b0431acec6cff0d",
       "plays": 1
     },
     {
@@ -11924,6 +12215,11 @@
       "plays": 4
     },
     {
+      "date": "2026-12-22",
+      "id": "e0b44b1aaf47a16c",
+      "plays": 1
+    },
+    {
       "date": "2026-10-30",
       "id": "e0b78453fbd1204e",
       "plays": 9
@@ -12494,6 +12790,11 @@
       "plays": 4
     },
     {
+      "date": "2026-12-22",
+      "id": "ec9b9a57b2882440",
+      "plays": 1
+    },
+    {
       "date": "2026-10-30",
       "id": "eca97f31a668aafc",
       "plays": 9
@@ -12502,6 +12803,11 @@
       "date": "2026-07-20",
       "id": "ecc213e0d54b8274",
       "plays": 15
+    },
+    {
+      "date": "2026-12-22",
+      "id": "ed022d7ae6663df6",
+      "plays": 2
     },
     {
       "date": "2026-07-20",
@@ -13009,6 +13315,11 @@
       "plays": 1
     },
     {
+      "date": "2026-12-22",
+      "id": "f662149fa26db43f",
+      "plays": 4
+    },
+    {
       "date": "2026-10-30",
       "id": "f6712cb55bd8c643",
       "plays": 9
@@ -13445,6 +13756,6 @@
     }
   ],
   "first_snapshot": "2026-04-18",
-  "latest_snapshot": "2026-12-21",
-  "snapshot_count": 218
+  "latest_snapshot": "2026-12-22",
+  "snapshot_count": 219
 }
