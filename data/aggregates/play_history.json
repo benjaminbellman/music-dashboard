@@ -380,163 +380,14 @@
   "windows": {
     "3d": {
       "days": 3,
-      "total_plays": 15,
-      "top_artists": [
-        {
-          "artist": "Glee Cast",
-          "plays": 4
-        },
-        {
-          "artist": "Bertrand Burgalat",
-          "plays": 2
-        },
-        {
-          "artist": "Claudio Capéo",
-          "plays": 1
-        },
-        {
-          "artist": "Dexter Winsel",
-          "plays": 1
-        },
-        {
-          "artist": "Jan Blomqvist",
-          "plays": 1
-        },
-        {
-          "artist": "Jorge Ben",
-          "plays": 1
-        },
-        {
-          "artist": "Pino D'Angiò",
-          "plays": 1
-        },
-        {
-          "artist": "Boy Throb",
-          "plays": 1
-        },
-        {
-          "artist": "Xinobi",
-          "plays": 1
-        },
-        {
-          "artist": "Kazy Lambist",
-          "plays": 1
-        },
-        {
-          "artist": "Talking Heads",
-          "plays": 1
-        }
-      ],
-      "top_genres": [
-        {
-          "genre": "mashup",
-          "plays": 4
-        },
-        {
-          "genre": "Variete Francaise",
-          "plays": 3
-        },
-        {
-          "genre": "Foreign",
-          "plays": 2
-        },
-        {
-          "genre": "Soft Rock",
-          "plays": 1
-        },
-        {
-          "genre": "House",
-          "plays": 1
-        },
-        {
-          "genre": "Pop",
-          "plays": 1
-        },
-        {
-          "genre": "Dance",
-          "plays": 1
-        },
-        {
-          "genre": "Indie",
-          "plays": 1
-        },
-        {
-          "genre": "Alternative",
-          "plays": 1
-        }
-      ],
-      "top_tracks": [
-        {
-          "song": "Survivor × I Will Survive Slowed & Reverb",
-          "artist": "Glee Cast",
-          "plays": 4,
-          "genre": "mashup"
-        },
-        {
-          "song": "L'homme idéal (Yuksek Radio Edit)",
-          "artist": "Bertrand Burgalat",
-          "plays": 2,
-          "genre": "Variete Francaise"
-        },
-        {
-          "song": "Qu'est ce qu'il me restera",
-          "artist": "Claudio Capéo",
-          "plays": 1,
-          "genre": "Variete Francaise"
-        },
-        {
-          "song": "The Sweetest Pain",
-          "artist": "Dexter Winsel",
-          "plays": 1,
-          "genre": "Soft Rock"
-        },
-        {
-          "song": "I don´t think about you (Original Mix)",
-          "artist": "Jan Blomqvist",
-          "plays": 1,
-          "genre": "House"
-        },
-        {
-          "song": "Xica Da Silva",
-          "artist": "Jorge Ben",
-          "plays": 1,
-          "genre": "Foreign"
-        },
-        {
-          "song": "Okay okay",
-          "artist": "Pino D'Angiò",
-          "plays": 1,
-          "genre": "Foreign"
-        },
-        {
-          "song": "4GETHER",
-          "artist": "Boy Throb",
-          "plays": 1,
-          "genre": "Pop"
-        },
-        {
-          "song": "Far Away Place (Rampa Remix)",
-          "artist": "Xinobi & Rampas",
-          "plays": 1,
-          "genre": "Dance"
-        },
-        {
-          "song": "Doing Yoga",
-          "artist": "Kazy Lambist",
-          "plays": 1,
-          "genre": "Indie"
-        },
-        {
-          "song": "Burning Down the House (2003 Remaster)",
-          "artist": "Talking Heads",
-          "plays": 1,
-          "genre": "Alternative"
-        }
-      ]
+      "total_plays": 0,
+      "top_artists": [],
+      "top_genres": [],
+      "top_tracks": []
     },
     "14d": {
       "days": 14,
-      "total_plays": 136,
+      "total_plays": 133,
       "top_artists": [
         {
           "artist": "Bon Entendeur",
@@ -569,10 +420,6 @@
         {
           "artist": "Os Tincoas",
           "plays": 3
-        },
-        {
-          "artist": "Sinsémilia",
-          "plays": 2
         },
         {
           "artist": "Bertrand Burgalat",
@@ -611,10 +458,6 @@
           "plays": 1
         },
         {
-          "artist": "Moby",
-          "plays": 1
-        },
-        {
           "artist": "Kazy Lambist",
           "plays": 1
         },
@@ -638,7 +481,7 @@
         },
         {
           "genre": "Alternative",
-          "plays": 8
+          "plays": 7
         },
         {
           "genre": "Soundtrack",
@@ -646,10 +489,6 @@
         },
         {
           "genre": "Foreign",
-          "plays": 2
-        },
-        {
-          "genre": "Reggae",
           "plays": 2
         },
         {
@@ -729,12 +568,6 @@
           "genre": "Alternative"
         },
         {
-          "song": "Tout le bonheur du monde",
-          "artist": "Sinsémilia",
-          "plays": 2,
-          "genre": "Reggae"
-        },
-        {
           "song": "L'homme idéal (Yuksek Radio Edit)",
           "artist": "Bertrand Burgalat",
           "plays": 2,
@@ -789,12 +622,6 @@
           "genre": "mashup"
         },
         {
-          "song": "We Are All Made of Stars",
-          "artist": "Moby",
-          "plays": 1,
-          "genre": "Alternative"
-        },
-        {
           "song": "Doing Yoga",
           "artist": "Kazy Lambist",
           "plays": 1,
@@ -810,11 +637,11 @@
     },
     "30d": {
       "days": 30,
-      "total_plays": 212,
+      "total_plays": 200,
       "top_artists": [
         {
           "artist": "Bon Entendeur",
-          "plays": 77
+          "plays": 71
         },
         {
           "artist": "Boston Bun",
@@ -865,10 +692,6 @@
           "plays": 2
         },
         {
-          "artist": "Watermät",
-          "plays": 2
-        },
-        {
           "artist": "Shakira",
           "plays": 2
         },
@@ -877,19 +700,11 @@
           "plays": 2
         },
         {
-          "artist": "La Roux",
-          "plays": 2
-        },
-        {
           "artist": "Shakedown",
           "plays": 2
         },
         {
           "artist": "Sinsémilia",
-          "plays": 2
-        },
-        {
-          "artist": "Lifelike",
           "plays": 2
         },
         {
@@ -911,16 +726,28 @@
         {
           "artist": "Jan Blomqvist",
           "plays": 1
+        },
+        {
+          "artist": "Jorge Ben",
+          "plays": 1
+        },
+        {
+          "artist": "Pino D'Angiò",
+          "plays": 1
+        },
+        {
+          "artist": "Boy Throb",
+          "plays": 1
         }
       ],
       "top_genres": [
         {
           "genre": "mashup",
-          "plays": 83
+          "plays": 77
         },
         {
           "genre": "Electronic",
-          "plays": 62
+          "plays": 60
         },
         {
           "genre": "Variete Francaise",
@@ -929,10 +756,6 @@
         {
           "genre": "Alternative",
           "plays": 12
-        },
-        {
-          "genre": "Dance",
-          "plays": 7
         },
         {
           "genre": "Pop",
@@ -948,6 +771,10 @@
         },
         {
           "genre": "Vaporwave",
+          "plays": 3
+        },
+        {
+          "genre": "Dance",
           "plays": 3
         },
         {
@@ -987,7 +814,7 @@
         {
           "song": "Decade Mixtape 2010's",
           "artist": "Bon Entendeur",
-          "plays": 77,
+          "plays": 71,
           "genre": "mashup"
         },
         {
@@ -1075,12 +902,6 @@
           "genre": "Future Funk"
         },
         {
-          "song": "Bullit (Official Music Video)",
-          "artist": "Watermät",
-          "plays": 2,
-          "genre": "Dance"
-        },
-        {
           "song": "Waka Waka (This Time for Africa) [The Official 2010 FIFA World Cup Song] {feat. Freshlyground}",
           "artist": "Shakira",
           "plays": 2,
@@ -1093,12 +914,6 @@
           "genre": "Electronic"
         },
         {
-          "song": "Bulletproof",
-          "artist": "La Roux",
-          "plays": 2,
-          "genre": "Dance"
-        },
-        {
           "song": "At Night (Alan Braxe Remix)",
           "artist": "Shakedown",
           "plays": 2,
@@ -1109,12 +924,6 @@
           "artist": "Sinsémilia",
           "plays": 2,
           "genre": "Reggae"
-        },
-        {
-          "song": "Nightwalk",
-          "artist": "Lifelike",
-          "plays": 2,
-          "genre": "Electronic"
         },
         {
           "song": "Soro Te Karaba (feat. Victor Démé)",
@@ -1133,12 +942,30 @@
           "artist": "Claudio Capéo",
           "plays": 1,
           "genre": "Variete Francaise"
+        },
+        {
+          "song": "The Sweetest Pain",
+          "artist": "Dexter Winsel",
+          "plays": 1,
+          "genre": "Soft Rock"
+        },
+        {
+          "song": "I don´t think about you (Original Mix)",
+          "artist": "Jan Blomqvist",
+          "plays": 1,
+          "genre": "House"
+        },
+        {
+          "song": "Xica Da Silva",
+          "artist": "Jorge Ben",
+          "plays": 1,
+          "genre": "Foreign"
         }
       ]
     },
     "90d": {
       "days": 90,
-      "total_plays": 4750,
+      "total_plays": 4749,
       "top_artists": [
         {
           "artist": "Bon Entendeur",
@@ -1186,7 +1013,7 @@
         },
         {
           "artist": "Dua Lipa",
-          "plays": 37
+          "plays": 36
         },
         {
           "artist": "Polo & Pan",
@@ -1252,7 +1079,7 @@
         },
         {
           "genre": "Electronic",
-          "plays": 450
+          "plays": 449
         },
         {
           "genre": "Alternative",
@@ -1498,7 +1325,7 @@
     },
     "180d": {
       "days": 180,
-      "total_plays": 7902,
+      "total_plays": 7513,
       "top_artists": [
         {
           "artist": "Purple Disco Machine",
@@ -1506,7 +1333,7 @@
         },
         {
           "artist": "Daft Punk",
-          "plays": 258
+          "plays": 234
         },
         {
           "artist": "Kungs",
@@ -1539,10 +1366,6 @@
         {
           "artist": "DJ Alex Man, PHURS, Andreea Flavia",
           "plays": 56
-        },
-        {
-          "artist": "Michael Jackson",
-          "plays": 55
         },
         {
           "artist": "Oliver Tree & Robin Schulz",
@@ -1599,60 +1422,64 @@
         {
           "artist": "Jacques Brel",
           "plays": 43
+        },
+        {
+          "artist": "Illit",
+          "plays": 43
         }
       ],
       "top_genres": [
         {
           "genre": "Dance",
-          "plays": 1680
+          "plays": 1607
         },
         {
           "genre": "Pop",
-          "plays": 1362
+          "plays": 1281
         },
         {
           "genre": "Electronic",
-          "plays": 781
+          "plays": 753
         },
         {
           "genre": "Variete Francaise",
-          "plays": 537
+          "plays": 511
         },
         {
           "genre": "Alternative",
-          "plays": 474
+          "plays": 449
         },
         {
           "genre": "Rock",
-          "plays": 462
+          "plays": 434
         },
         {
           "genre": "Hip Hop/Rap",
-          "plays": 381
+          "plays": 357
         },
         {
           "genre": "mashup",
           "plays": 251
         },
         {
-          "genre": "City Pop",
-          "plays": 217
-        },
-        {
           "genre": "Comedy",
           "plays": 211
+        },
+        {
+          "genre": "City Pop",
+          "plays": 192
         },
         {
           "genre": "Future Funk",
           "plays": 138
         },
         {
-          "genre": "Soft Rock",
-          "plays": 135
-        },
-        {
           "genre": "Soundtrack",
           "plays": 117
+        },
+        {
+          "genre": "Soft Rock",
+          "plays": 109
         },
         {
           "genre": "House",
@@ -1660,7 +1487,7 @@
         },
         {
           "genre": "Oldies",
-          "plays": 82
+          "plays": 81
         },
         {
           "genre": "Variété française",
@@ -1672,11 +1499,7 @@
         },
         {
           "genre": "Disco",
-          "plays": 66
-        },
-        {
-          "genre": "French Pop",
-          "plays": 46
+          "plays": 65
         },
         {
           "genre": "Funk",
@@ -1699,8 +1522,12 @@
           "plays": 33
         },
         {
-          "genre": "Soul and R&B",
-          "plays": 33
+          "genre": "Europop",
+          "plays": 31
+        },
+        {
+          "genre": "J-Pop",
+          "plays": 31
         }
       ],
       "top_tracks": [
@@ -1807,12 +1634,6 @@
           "genre": "Alternative"
         },
         {
-          "song": "Billy Jean",
-          "artist": "Michael Jackson",
-          "plays": 32,
-          "genre": "Soul and R&B"
-        },
-        {
           "song": "Remember Summer Days (MACROSS 82-99 Bootleg)",
           "artist": "Anri & MACROSS 82-99",
           "plays": 32,
@@ -1849,10 +1670,16 @@
           "genre": "Rock"
         },
         {
-          "song": "Don't call me baby (Mousse T Extended Remix)",
-          "artist": "Madison Avenue",
-          "plays": 25,
-          "genre": "Dance"
+          "song": "Distant",
+          "artist": "Maes, Ninho",
+          "plays": 24,
+          "genre": "Hip Hop/Rap"
+        },
+        {
+          "song": "Discotirso",
+          "artist": "Knightlife",
+          "plays": 24,
+          "genre": "Electronic"
         }
       ]
     },
@@ -13690,6 +13517,6 @@
     }
   ],
   "first_snapshot": "2026-04-18",
-  "latest_snapshot": "2026-12-24",
-  "snapshot_count": 221
+  "latest_snapshot": "2026-12-26",
+  "snapshot_count": 222
 }
