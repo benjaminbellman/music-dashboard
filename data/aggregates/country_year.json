@@ -33,16 +33,16 @@
       "plays": 43
     },
     {
+      "country": "AU",
+      "plays": 38
+    },
+    {
       "country": "NL",
       "plays": 37
     },
     {
       "country": "CA",
       "plays": 36
-    },
-    {
-      "country": "AU",
-      "plays": 25
     },
     {
       "country": "IS",
@@ -54,7 +54,7 @@
     },
     {
       "country": "ES",
-      "plays": 1
+      "plays": 3
     }
   ],
   "2025": [
@@ -68,7 +68,7 @@
     },
     {
       "country": "GB",
-      "plays": 1468
+      "plays": 1469
     },
     {
       "country": "AU",
@@ -174,7 +174,7 @@
     },
     {
       "country": "SE",
-      "plays": 249
+      "plays": 251
     },
     {
       "country": "KR",
@@ -1012,7 +1012,7 @@
     },
     {
       "country": "FR",
-      "plays": 7166
+      "plays": 7168
     },
     {
       "country": "GB",

@@ -1,27 +1,27 @@
 [
   {
     "genre": "Pop",
-    "plays": 36353,
+    "plays": 36361,
     "songs": 719
   },
   {
     "genre": "Dance",
-    "plays": 31110,
+    "plays": 31125,
     "songs": 495
   },
   {
     "genre": "Electronic",
-    "plays": 23895,
+    "plays": 23898,
     "songs": 393
   },
   {
     "genre": "Variete Francaise",
-    "plays": 18569,
+    "plays": 18572,
     "songs": 287
   },
   {
     "genre": "Alternative",
-    "plays": 14390,
+    "plays": 14392,
     "songs": 294
   },
   {
@@ -77,7 +77,7 @@
   {
     "genre": "mashup",
     "plays": 2977,
-    "songs": 72
+    "songs": 71
   },
   {
     "genre": "Soundtrack",
@@ -96,12 +96,12 @@
   },
   {
     "genre": "French Pop",
-    "plays": 1696,
+    "plays": 1698,
     "songs": 45
   },
   {
     "genre": "House",
-    "plays": 1641,
+    "plays": 1663,
     "songs": 29
   },
   {
@@ -126,7 +126,7 @@
   },
   {
     "genre": "Europop",
-    "plays": 764,
+    "plays": 766,
     "songs": 14
   },
   {
@@ -156,7 +156,7 @@
   },
   {
     "genre": "Indie",
-    "plays": 438,
+    "plays": 441,
     "songs": 8
   },
   {
@@ -617,6 +617,11 @@
   {
     "genre": "Electronica/Dance",
     "plays": 5,
+    "songs": 1
+  },
+  {
+    "genre": "Unspecified",
+    "plays": 0,
     "songs": 1
   },
   {

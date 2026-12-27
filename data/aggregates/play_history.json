@@ -375,66 +375,281 @@
     {
       "date": "2026-12-22",
       "plays": 15
+    },
+    {
+      "date": "2026-12-27",
+      "plays": 61
     }
   ],
   "windows": {
     "3d": {
       "days": 3,
-      "total_plays": 0,
-      "top_artists": [],
-      "top_genres": [],
-      "top_tracks": []
-    },
-    "14d": {
-      "days": 14,
-      "total_plays": 133,
+      "total_plays": 61,
       "top_artists": [
         {
-          "artist": "Bon Entendeur",
-          "plays": 59
+          "artist": "Jan Blomqvist",
+          "plays": 21
+        },
+        {
+          "artist": "Kylie Minogue",
+          "plays": 13
+        },
+        {
+          "artist": "Troye Sivan",
+          "plays": 5
         },
         {
           "artist": "Boston Bun",
-          "plays": 19
+          "plays": 3
+        },
+        {
+          "artist": "Boy Throb",
+          "plays": 3
+        },
+        {
+          "artist": "Kazy Lambist",
+          "plays": 3
+        },
+        {
+          "artist": "Claudio Capéo",
+          "plays": 2
+        },
+        {
+          "artist": "Ace of Base",
+          "plays": 2
+        },
+        {
+          "artist": "Lamchopz",
+          "plays": 2
+        },
+        {
+          "artist": "Xinobi",
+          "plays": 2
+        },
+        {
+          "artist": "Alain Souchon",
+          "plays": 2
+        },
+        {
+          "artist": "Global Communication",
+          "plays": 1
+        },
+        {
+          "artist": "HypnoLove & L'Impératrice",
+          "plays": 1
+        },
+        {
+          "artist": "Glee Cast",
+          "plays": 1
+        }
+      ],
+      "top_genres": [
+        {
+          "genre": "House",
+          "plays": 22
+        },
+        {
+          "genre": "Dance",
+          "plays": 15
+        },
+        {
+          "genre": "Pop",
+          "plays": 8
+        },
+        {
+          "genre": "Variete Francaise",
+          "plays": 3
+        },
+        {
+          "genre": "Electronic",
+          "plays": 3
+        },
+        {
+          "genre": "Indie",
+          "plays": 3
+        },
+        {
+          "genre": "Europop",
+          "plays": 2
+        },
+        {
+          "genre": "Alternative",
+          "plays": 2
+        },
+        {
+          "genre": "French Pop",
+          "plays": 2
+        },
+        {
+          "genre": "mashup",
+          "plays": 1
+        }
+      ],
+      "top_tracks": [
+        {
+          "song": "I don´t think about you (Original Mix)",
+          "artist": "Jan Blomqvist",
+          "plays": 21,
+          "genre": "House"
+        },
+        {
+          "song": "Light Years (From the Infinite Disco Livestream)",
+          "artist": "Kylie Minogue",
+          "plays": 13,
+          "genre": "Dance"
+        },
+        {
+          "song": "Rush",
+          "artist": "Troye Sivan",
+          "plays": 5,
+          "genre": "Pop"
+        },
+        {
+          "song": "Missing You",
+          "artist": "Boston Bun",
+          "plays": 3,
+          "genre": "Electronic"
+        },
+        {
+          "song": "4GETHER",
+          "artist": "Boy Throb",
+          "plays": 3,
+          "genre": "Pop"
+        },
+        {
+          "song": "Doing Yoga",
+          "artist": "Kazy Lambist",
+          "plays": 3,
+          "genre": "Indie"
+        },
+        {
+          "song": "Qu'est ce qu'il me restera",
+          "artist": "Claudio Capéo",
+          "plays": 2,
+          "genre": "Variete Francaise"
+        },
+        {
+          "song": "Happy Nation",
+          "artist": "Ace of Base",
+          "plays": 2,
+          "genre": "Europop"
+        },
+        {
+          "song": "Nights Out",
+          "artist": "Lamchopz",
+          "plays": 2,
+          "genre": "Alternative"
+        },
+        {
+          "song": "Far Away Place (Rampa Remix)",
+          "artist": "Xinobi & Rampas",
+          "plays": 2,
+          "genre": "Dance"
+        },
+        {
+          "song": "Et si en plus y'a personne",
+          "artist": "Alain Souchon",
+          "plays": 2,
+          "genre": "French Pop"
+        },
+        {
+          "song": "The Way (Secret Ingredients Mix)",
+          "artist": "Global Communication",
+          "plays": 1,
+          "genre": "House"
+        },
+        {
+          "song": "La piscine (L'Impératrice Remix)",
+          "artist": "HypnoLove & L'Impératrice",
+          "plays": 1,
+          "genre": "Variete Francaise"
+        },
+        {
+          "song": "Survivor × I Will Survive Slowed & Reverb",
+          "artist": "Glee Cast",
+          "plays": 1,
+          "genre": "mashup"
+        }
+      ]
+    },
+    "14d": {
+      "days": 14,
+      "total_plays": 158,
+      "top_artists": [
+        {
+          "artist": "Bon Entendeur",
+          "plays": 35
+        },
+        {
+          "artist": "Jan Blomqvist",
+          "plays": 22
+        },
+        {
+          "artist": "Boston Bun",
+          "plays": 16
         },
         {
           "artist": "Serge Gainsbourg",
           "plays": 14
         },
         {
-          "artist": "Polo & Pan",
-          "plays": 11
+          "artist": "Kylie Minogue",
+          "plays": 13
         },
         {
-          "artist": "Coldplay",
-          "plays": 6
+          "artist": "Polo & Pan",
+          "plays": 11
         },
         {
           "artist": "Jim Carrey",
           "plays": 5
         },
         {
+          "artist": "Troye Sivan",
+          "plays": 5
+        },
+        {
           "artist": "Glee Cast",
+          "plays": 5
+        },
+        {
+          "artist": "Boy Throb",
           "plays": 4
+        },
+        {
+          "artist": "Kazy Lambist",
+          "plays": 4
+        },
+        {
+          "artist": "Claudio Capéo",
+          "plays": 3
+        },
+        {
+          "artist": "Xinobi",
+          "plays": 3
         },
         {
           "artist": "Os Tincoas",
           "plays": 3
         },
         {
+          "artist": "Ace of Base",
+          "plays": 2
+        },
+        {
+          "artist": "Lamchopz",
+          "plays": 2
+        },
+        {
+          "artist": "Alain Souchon",
+          "plays": 2
+        },
+        {
           "artist": "Bertrand Burgalat",
           "plays": 2
         },
         {
-          "artist": "Claudio Capéo",
-          "plays": 1
-        },
-        {
           "artist": "Dexter Winsel",
-          "plays": 1
-        },
-        {
-          "artist": "Jan Blomqvist",
           "plays": 1
         },
         {
@@ -442,23 +657,15 @@
           "plays": 1
         },
         {
+          "artist": "Global Communication",
+          "plays": 1
+        },
+        {
           "artist": "Pino D'Angiò",
           "plays": 1
         },
         {
-          "artist": "Boy Throb",
-          "plays": 1
-        },
-        {
-          "artist": "Xinobi",
-          "plays": 1
-        },
-        {
-          "artist": "Benjamin",
-          "plays": 1
-        },
-        {
-          "artist": "Kazy Lambist",
+          "artist": "HypnoLove & L'Impératrice",
           "plays": 1
         },
         {
@@ -469,46 +676,54 @@
       "top_genres": [
         {
           "genre": "mashup",
-          "plays": 64
+          "plays": 40
         },
         {
           "genre": "Electronic",
-          "plays": 33
+          "plays": 30
+        },
+        {
+          "genre": "House",
+          "plays": 23
         },
         {
           "genre": "Variete Francaise",
-          "plays": 17
+          "plays": 20
         },
         {
-          "genre": "Alternative",
-          "plays": 7
+          "genre": "Dance",
+          "plays": 16
+        },
+        {
+          "genre": "Pop",
+          "plays": 9
         },
         {
           "genre": "Soundtrack",
           "plays": 5
         },
         {
+          "genre": "Indie",
+          "plays": 4
+        },
+        {
+          "genre": "Alternative",
+          "plays": 3
+        },
+        {
+          "genre": "Europop",
+          "plays": 2
+        },
+        {
           "genre": "Foreign",
           "plays": 2
         },
         {
+          "genre": "French Pop",
+          "plays": 2
+        },
+        {
           "genre": "Soft Rock",
-          "plays": 1
-        },
-        {
-          "genre": "House",
-          "plays": 1
-        },
-        {
-          "genre": "Pop",
-          "plays": 1
-        },
-        {
-          "genre": "Dance",
-          "plays": 1
-        },
-        {
-          "genre": "Indie",
           "plays": 1
         }
       ],
@@ -516,13 +731,19 @@
         {
           "song": "Decade Mixtape 2010's",
           "artist": "Bon Entendeur",
-          "plays": 59,
+          "plays": 35,
           "genre": "mashup"
+        },
+        {
+          "song": "I don´t think about you (Original Mix)",
+          "artist": "Jan Blomqvist",
+          "plays": 22,
+          "genre": "House"
         },
         {
           "song": "Missing You",
           "artist": "Boston Bun",
-          "plays": 19,
+          "plays": 16,
           "genre": "Electronic"
         },
         {
@@ -530,6 +751,12 @@
           "artist": "Serge Gainsbourg",
           "plays": 14,
           "genre": "Variete Francaise"
+        },
+        {
+          "song": "Light Years (From the Infinite Disco Livestream)",
+          "artist": "Kylie Minogue",
+          "plays": 13,
+          "genre": "Dance"
         },
         {
           "song": "Canopée",
@@ -544,16 +771,40 @@
           "genre": "Soundtrack"
         },
         {
+          "song": "Rush",
+          "artist": "Troye Sivan",
+          "plays": 5,
+          "genre": "Pop"
+        },
+        {
           "song": "Survivor × I Will Survive Slowed & Reverb",
           "artist": "Glee Cast",
-          "plays": 4,
+          "plays": 5,
           "genre": "mashup"
         },
         {
-          "song": "Don't Panic",
-          "artist": "Coldplay",
+          "song": "4GETHER",
+          "artist": "Boy Throb",
+          "plays": 4,
+          "genre": "Pop"
+        },
+        {
+          "song": "Doing Yoga",
+          "artist": "Kazy Lambist",
+          "plays": 4,
+          "genre": "Indie"
+        },
+        {
+          "song": "Qu'est ce qu'il me restera",
+          "artist": "Claudio Capéo",
           "plays": 3,
-          "genre": "Alternative"
+          "genre": "Variete Francaise"
+        },
+        {
+          "song": "Far Away Place (Rampa Remix)",
+          "artist": "Xinobi & Rampas",
+          "plays": 3,
+          "genre": "Dance"
         },
         {
           "song": "Deixa A Gira Girar (Jgb rework)",
@@ -562,21 +813,27 @@
           "genre": "Electronic"
         },
         {
-          "song": "Trouble",
-          "artist": "Coldplay",
-          "plays": 3,
+          "song": "Happy Nation",
+          "artist": "Ace of Base",
+          "plays": 2,
+          "genre": "Europop"
+        },
+        {
+          "song": "Nights Out",
+          "artist": "Lamchopz",
+          "plays": 2,
           "genre": "Alternative"
+        },
+        {
+          "song": "Et si en plus y'a personne",
+          "artist": "Alain Souchon",
+          "plays": 2,
+          "genre": "French Pop"
         },
         {
           "song": "L'homme idéal (Yuksek Radio Edit)",
           "artist": "Bertrand Burgalat",
           "plays": 2,
-          "genre": "Variete Francaise"
-        },
-        {
-          "song": "Qu'est ce qu'il me restera",
-          "artist": "Claudio Capéo",
-          "plays": 1,
           "genre": "Variete Francaise"
         },
         {
@@ -586,16 +843,16 @@
           "genre": "Soft Rock"
         },
         {
-          "song": "I don´t think about you (Original Mix)",
-          "artist": "Jan Blomqvist",
-          "plays": 1,
-          "genre": "House"
-        },
-        {
           "song": "Xica Da Silva",
           "artist": "Jorge Ben",
           "plays": 1,
           "genre": "Foreign"
+        },
+        {
+          "song": "The Way (Secret Ingredients Mix)",
+          "artist": "Global Communication",
+          "plays": 1,
+          "genre": "House"
         },
         {
           "song": "Okay okay",
@@ -604,28 +861,10 @@
           "genre": "Foreign"
         },
         {
-          "song": "4GETHER",
-          "artist": "Boy Throb",
+          "song": "La piscine (L'Impératrice Remix)",
+          "artist": "HypnoLove & L'Impératrice",
           "plays": 1,
-          "genre": "Pop"
-        },
-        {
-          "song": "Far Away Place (Rampa Remix)",
-          "artist": "Xinobi & Rampas",
-          "plays": 1,
-          "genre": "Dance"
-        },
-        {
-          "song": "2010s Ben Mixtape v36 (2010-2014)",
-          "artist": "Benjamin x Claude",
-          "plays": 1,
-          "genre": "mashup"
-        },
-        {
-          "song": "Doing Yoga",
-          "artist": "Kazy Lambist",
-          "plays": 1,
-          "genre": "Indie"
+          "genre": "Variete Francaise"
         },
         {
           "song": "Burning Down the House (2003 Remaster)",
@@ -637,7 +876,7 @@
     },
     "30d": {
       "days": 30,
-      "total_plays": 200,
+      "total_plays": 261,
       "top_artists": [
         {
           "artist": "Bon Entendeur",
@@ -645,11 +884,19 @@
         },
         {
           "artist": "Boston Bun",
-          "plays": 44
+          "plays": 47
+        },
+        {
+          "artist": "Jan Blomqvist",
+          "plays": 22
         },
         {
           "artist": "Serge Gainsbourg",
           "plays": 14
+        },
+        {
+          "artist": "Kylie Minogue",
+          "plays": 13
         },
         {
           "artist": "Polo & Pan",
@@ -668,12 +915,28 @@
           "plays": 5
         },
         {
+          "artist": "Troye Sivan",
+          "plays": 5
+        },
+        {
           "artist": "Moby",
           "plays": 5
         },
         {
           "artist": "Glee Cast",
+          "plays": 5
+        },
+        {
+          "artist": "Boy Throb",
           "plays": 4
+        },
+        {
+          "artist": "Kazy Lambist",
+          "plays": 4
+        },
+        {
+          "artist": "Claudio Capéo",
+          "plays": 3
         },
         {
           "artist": "Olivia Dean",
@@ -684,11 +947,23 @@
           "plays": 3
         },
         {
+          "artist": "Xinobi",
+          "plays": 3
+        },
+        {
           "artist": "Os Tincoas",
           "plays": 3
         },
         {
           "artist": "Mr.Vtage",
+          "plays": 2
+        },
+        {
+          "artist": "Ace of Base",
+          "plays": 2
+        },
+        {
+          "artist": "Lamchopz",
           "plays": 2
         },
         {
@@ -702,42 +977,6 @@
         {
           "artist": "Shakedown",
           "plays": 2
-        },
-        {
-          "artist": "Sinsémilia",
-          "plays": 2
-        },
-        {
-          "artist": "Synapson",
-          "plays": 2
-        },
-        {
-          "artist": "Bertrand Burgalat",
-          "plays": 2
-        },
-        {
-          "artist": "Claudio Capéo",
-          "plays": 1
-        },
-        {
-          "artist": "Dexter Winsel",
-          "plays": 1
-        },
-        {
-          "artist": "Jan Blomqvist",
-          "plays": 1
-        },
-        {
-          "artist": "Jorge Ben",
-          "plays": 1
-        },
-        {
-          "artist": "Pino D'Angiò",
-          "plays": 1
-        },
-        {
-          "artist": "Boy Throb",
-          "plays": 1
         }
       ],
       "top_genres": [
@@ -747,23 +986,35 @@
         },
         {
           "genre": "Electronic",
-          "plays": 60
+          "plays": 63
+        },
+        {
+          "genre": "House",
+          "plays": 23
         },
         {
           "genre": "Variete Francaise",
-          "plays": 17
+          "plays": 20
+        },
+        {
+          "genre": "Dance",
+          "plays": 18
         },
         {
           "genre": "Alternative",
-          "plays": 12
+          "plays": 14
         },
         {
           "genre": "Pop",
-          "plays": 6
+          "plays": 14
         },
         {
           "genre": "Soundtrack",
           "plays": 5
+        },
+        {
+          "genre": "Indie",
+          "plays": 4
         },
         {
           "genre": "R & B",
@@ -774,15 +1025,15 @@
           "plays": 3
         },
         {
-          "genre": "Dance",
-          "plays": 3
-        },
-        {
           "genre": "Soul",
           "plays": 3
         },
         {
           "genre": "Future Funk",
+          "plays": 2
+        },
+        {
+          "genre": "Europop",
           "plays": 2
         },
         {
@@ -798,15 +1049,11 @@
           "plays": 2
         },
         {
+          "genre": "French Pop",
+          "plays": 2
+        },
+        {
           "genre": "Soft Rock",
-          "plays": 1
-        },
-        {
-          "genre": "House",
-          "plays": 1
-        },
-        {
-          "genre": "Indie",
           "plays": 1
         }
       ],
@@ -820,14 +1067,26 @@
         {
           "song": "Missing You",
           "artist": "Boston Bun",
-          "plays": 44,
+          "plays": 47,
           "genre": "Electronic"
+        },
+        {
+          "song": "I don´t think about you (Original Mix)",
+          "artist": "Jan Blomqvist",
+          "plays": 22,
+          "genre": "House"
         },
         {
           "song": "S. S. in Uruguay",
           "artist": "Serge Gainsbourg",
           "plays": 14,
           "genre": "Variete Francaise"
+        },
+        {
+          "song": "Light Years (From the Infinite Disco Livestream)",
+          "artist": "Kylie Minogue",
+          "plays": 13,
+          "genre": "Dance"
         },
         {
           "song": "Canopée",
@@ -842,6 +1101,12 @@
           "genre": "Soundtrack"
         },
         {
+          "song": "Rush",
+          "artist": "Troye Sivan",
+          "plays": 5,
+          "genre": "Pop"
+        },
+        {
           "song": "We Are All Made of Stars",
           "artist": "Moby",
           "plays": 5,
@@ -850,8 +1115,26 @@
         {
           "song": "Survivor × I Will Survive Slowed & Reverb",
           "artist": "Glee Cast",
-          "plays": 4,
+          "plays": 5,
           "genre": "mashup"
+        },
+        {
+          "song": "4GETHER",
+          "artist": "Boy Throb",
+          "plays": 4,
+          "genre": "Pop"
+        },
+        {
+          "song": "Doing Yoga",
+          "artist": "Kazy Lambist",
+          "plays": 4,
+          "genre": "Indie"
+        },
+        {
+          "song": "Qu'est ce qu'il me restera",
+          "artist": "Claudio Capéo",
+          "plays": 3,
+          "genre": "Variete Francaise"
         },
         {
           "song": "Man I Need",
@@ -870,6 +1153,12 @@
           "artist": "Coldplay",
           "plays": 3,
           "genre": "Alternative"
+        },
+        {
+          "song": "Far Away Place (Rampa Remix)",
+          "artist": "Xinobi & Rampas",
+          "plays": 3,
+          "genre": "Dance"
         },
         {
           "song": "Deixa A Gira Girar (Jgb rework)",
@@ -902,70 +1191,28 @@
           "genre": "Future Funk"
         },
         {
+          "song": "Happy Nation",
+          "artist": "Ace of Base",
+          "plays": 2,
+          "genre": "Europop"
+        },
+        {
+          "song": "Nights Out",
+          "artist": "Lamchopz",
+          "plays": 2,
+          "genre": "Alternative"
+        },
+        {
           "song": "Waka Waka (This Time for Africa) [The Official 2010 FIFA World Cup Song] {feat. Freshlyground}",
           "artist": "Shakira",
           "plays": 2,
           "genre": "Pop"
-        },
-        {
-          "song": "Autobahn (Horalion Remix)",
-          "artist": "Horalion & Kraftwek",
-          "plays": 2,
-          "genre": "Electronic"
-        },
-        {
-          "song": "At Night (Alan Braxe Remix)",
-          "artist": "Shakedown",
-          "plays": 2,
-          "genre": "Dance"
-        },
-        {
-          "song": "Tout le bonheur du monde",
-          "artist": "Sinsémilia",
-          "plays": 2,
-          "genre": "Reggae"
-        },
-        {
-          "song": "Soro Te Karaba (feat. Victor Démé)",
-          "artist": "Synapson",
-          "plays": 2,
-          "genre": "World"
-        },
-        {
-          "song": "L'homme idéal (Yuksek Radio Edit)",
-          "artist": "Bertrand Burgalat",
-          "plays": 2,
-          "genre": "Variete Francaise"
-        },
-        {
-          "song": "Qu'est ce qu'il me restera",
-          "artist": "Claudio Capéo",
-          "plays": 1,
-          "genre": "Variete Francaise"
-        },
-        {
-          "song": "The Sweetest Pain",
-          "artist": "Dexter Winsel",
-          "plays": 1,
-          "genre": "Soft Rock"
-        },
-        {
-          "song": "I don´t think about you (Original Mix)",
-          "artist": "Jan Blomqvist",
-          "plays": 1,
-          "genre": "House"
-        },
-        {
-          "song": "Xica Da Silva",
-          "artist": "Jorge Ben",
-          "plays": 1,
-          "genre": "Foreign"
         }
       ]
     },
     "90d": {
       "days": 90,
-      "total_plays": 4749,
+      "total_plays": 4810,
       "top_artists": [
         {
           "artist": "Bon Entendeur",
@@ -988,11 +1235,11 @@
           "plays": 56
         },
         {
-          "artist": "Avicii",
-          "plays": 44
+          "artist": "Boston Bun",
+          "plays": 47
         },
         {
-          "artist": "Boston Bun",
+          "artist": "Avicii",
           "plays": 44
         },
         {
@@ -1009,7 +1256,7 @@
         },
         {
           "artist": "Global Communication",
-          "plays": 39
+          "plays": 40
         },
         {
           "artist": "Dua Lipa",
@@ -1022,6 +1269,10 @@
         {
           "artist": "Patrick Cowley",
           "plays": 36
+        },
+        {
+          "artist": "Kylie Minogue",
+          "plays": 34
         },
         {
           "artist": "Matchbox Twenty",
@@ -1062,28 +1313,24 @@
         {
           "artist": "Kungs",
           "plays": 28
-        },
-        {
-          "artist": "Illit",
-          "plays": 27
         }
       ],
       "top_genres": [
         {
           "genre": "Pop",
-          "plays": 938
+          "plays": 946
         },
         {
           "genre": "Dance",
-          "plays": 877
+          "plays": 892
         },
         {
           "genre": "Electronic",
-          "plays": 449
+          "plays": 452
         },
         {
           "genre": "Alternative",
-          "plays": 354
+          "plays": 356
         },
         {
           "genre": "Rock",
@@ -1091,7 +1338,7 @@
         },
         {
           "genre": "Variete Francaise",
-          "plays": 293
+          "plays": 296
         },
         {
           "genre": "Hip Hop/Rap",
@@ -1106,6 +1353,10 @@
           "plays": 126
         },
         {
+          "genre": "House",
+          "plays": 109
+        },
+        {
           "genre": "Future Funk",
           "plays": 108
         },
@@ -1116,10 +1367,6 @@
         {
           "genre": "City Pop",
           "plays": 90
-        },
-        {
-          "genre": "House",
-          "plays": 87
         },
         {
           "genre": "Variété française",
@@ -1163,7 +1410,7 @@
         },
         {
           "genre": "Europop",
-          "plays": 22
+          "plays": 24
         },
         {
           "genre": "Latin",
@@ -1180,13 +1427,13 @@
         {
           "song": "Missing You",
           "artist": "Boston Bun",
-          "plays": 44,
+          "plays": 47,
           "genre": "Electronic"
         },
         {
           "song": "The Way (Secret Ingredients Mix)",
           "artist": "Global Communication",
-          "plays": 39,
+          "plays": 40,
           "genre": "House"
         },
         {
@@ -1310,22 +1557,22 @@
           "genre": "Dance"
         },
         {
+          "song": "I don´t think about you (Original Mix)",
+          "artist": "Jan Blomqvist",
+          "plays": 22,
+          "genre": "House"
+        },
+        {
           "song": "Paprika Opening Full",
           "artist": "Satoshi Kon",
           "plays": 21,
           "genre": "J-Pop"
-        },
-        {
-          "song": "This Is What It Feels Like",
-          "artist": "Armin van Buuren",
-          "plays": 20,
-          "genre": "Dance"
         }
       ]
     },
     "180d": {
       "days": 180,
-      "total_plays": 7513,
+      "total_plays": 7565,
       "top_artists": [
         {
           "artist": "Purple Disco Machine",
@@ -1384,11 +1631,11 @@
           "plays": 51
         },
         {
-          "artist": "David Guetta",
-          "plays": 50
+          "artist": "Avicii",
+          "plays": 49
         },
         {
-          "artist": "Avicii",
+          "artist": "David Guetta",
           "plays": 49
         },
         {
@@ -1396,15 +1643,15 @@
           "plays": 48
         },
         {
+          "artist": "Boston Bun",
+          "plays": 47
+        },
+        {
           "artist": "France Football Anthem",
           "plays": 45
         },
         {
           "artist": "The Weeknd",
-          "plays": 44
-        },
-        {
-          "artist": "Boston Bun",
           "plays": 44
         },
         {
@@ -1431,27 +1678,27 @@
       "top_genres": [
         {
           "genre": "Dance",
-          "plays": 1607
+          "plays": 1621
         },
         {
           "genre": "Pop",
-          "plays": 1281
+          "plays": 1289
         },
         {
           "genre": "Electronic",
-          "plays": 753
+          "plays": 750
         },
         {
           "genre": "Variete Francaise",
-          "plays": 511
+          "plays": 513
         },
         {
           "genre": "Alternative",
-          "plays": 449
+          "plays": 451
         },
         {
           "genre": "Rock",
-          "plays": 434
+          "plays": 433
         },
         {
           "genre": "Hip Hop/Rap",
@@ -1474,16 +1721,16 @@
           "plays": 138
         },
         {
+          "genre": "House",
+          "plays": 117
+        },
+        {
           "genre": "Soundtrack",
           "plays": 117
         },
         {
           "genre": "Soft Rock",
           "plays": 109
-        },
-        {
-          "genre": "House",
-          "plays": 95
         },
         {
           "genre": "Oldies",
@@ -1523,7 +1770,7 @@
         },
         {
           "genre": "Europop",
-          "plays": 31
+          "plays": 33
         },
         {
           "genre": "J-Pop",
@@ -1568,16 +1815,16 @@
           "genre": "Dance"
         },
         {
+          "song": "Missing You",
+          "artist": "Boston Bun",
+          "plays": 47,
+          "genre": "Electronic"
+        },
+        {
           "song": "Sous les lumières de Paris",
           "artist": "France Football Anthem",
           "plays": 45,
           "genre": "Variete Francaise"
-        },
-        {
-          "song": "Missing You",
-          "artist": "Boston Bun",
-          "plays": 44,
-          "genre": "Electronic"
         },
         {
           "song": "Don't Do Me Like That",
@@ -1598,6 +1845,12 @@
           "genre": "Hip Hop/Rap"
         },
         {
+          "song": "The Way (Secret Ingredients Mix)",
+          "artist": "Global Communication",
+          "plays": 40,
+          "genre": "House"
+        },
+        {
           "song": "Elevator",
           "artist": "Beachcrimes & Tia Tia",
           "plays": 40,
@@ -1614,12 +1867,6 @@
           "artist": "Polo & Pan",
           "plays": 39,
           "genre": "Electronic"
-        },
-        {
-          "song": "The Way (Secret Ingredients Mix)",
-          "artist": "Global Communication",
-          "plays": 39,
-          "genre": "House"
         },
         {
           "song": "DRIVING MY LOVE",
@@ -1685,7 +1932,7 @@
     },
     "365d": {
       "days": 365,
-      "total_plays": 9728,
+      "total_plays": 9789,
       "top_artists": [
         {
           "artist": "Daft Punk",
@@ -1791,23 +2038,23 @@
       "top_genres": [
         {
           "genre": "Dance",
-          "plays": 2026
+          "plays": 2041
         },
         {
           "genre": "Pop",
-          "plays": 1654
+          "plays": 1662
         },
         {
           "genre": "Electronic",
-          "plays": 1033
+          "plays": 1036
         },
         {
           "genre": "Variete Francaise",
-          "plays": 712
+          "plays": 715
         },
         {
           "genre": "Alternative",
-          "plays": 555
+          "plays": 557
         },
         {
           "genre": "Rock",
@@ -1838,12 +2085,12 @@
           "plays": 171
         },
         {
-          "genre": "Soundtrack",
-          "plays": 127
+          "genre": "House",
+          "plays": 143
         },
         {
-          "genre": "House",
-          "plays": 121
+          "genre": "Soundtrack",
+          "plays": 127
         },
         {
           "genre": "Oldies",
@@ -1863,7 +2110,7 @@
         },
         {
           "genre": "French Pop",
-          "plays": 55
+          "plays": 57
         },
         {
           "genre": "Funk",
@@ -1964,15 +2211,15 @@
           "genre": "Dance"
         },
         {
-          "song": "Flying Fingers",
-          "artist": "MotorBass",
+          "song": "Missing You",
+          "artist": "Boston Bun",
           "plays": 47,
           "genre": "Electronic"
         },
         {
-          "song": "Missing You",
-          "artist": "Boston Bun",
-          "plays": 44,
+          "song": "Flying Fingers",
+          "artist": "MotorBass",
+          "plays": 47,
           "genre": "Electronic"
         },
         {
@@ -2000,6 +2247,12 @@
           "genre": "Hip Hop/Rap"
         },
         {
+          "song": "The Way (Secret Ingredients Mix)",
+          "artist": "Global Communication",
+          "plays": 40,
+          "genre": "House"
+        },
+        {
           "song": "Elevator",
           "artist": "Beachcrimes & Tia Tia",
           "plays": 40,
@@ -2016,12 +2269,6 @@
           "artist": "Maya",
           "plays": 40,
           "genre": "Variete Francaise"
-        },
-        {
-          "song": "The Way (Secret Ingredients Mix)",
-          "artist": "Global Communication",
-          "plays": 39,
-          "genre": "House"
         },
         {
           "song": "Can I Call You Tonight",
@@ -2514,6 +2761,11 @@
       "date": "2026-12-22",
       "id": "0a0b2d1a3ae13efb",
       "plays": 1
+    },
+    {
+      "date": "2026-12-27",
+      "id": "0a0b2d1a3ae13efb",
+      "plays": 2
     },
     {
       "date": "2026-10-17",
@@ -3464,6 +3716,11 @@
       "date": "2026-11-24",
       "id": "1be357c034291151",
       "plays": 6
+    },
+    {
+      "date": "2026-12-27",
+      "id": "1be357c034291151",
+      "plays": 2
     },
     {
       "date": "2026-10-17",
@@ -4461,6 +4718,11 @@
       "plays": 1
     },
     {
+      "date": "2026-12-27",
+      "id": "34e0dc7359f837f2",
+      "plays": 21
+    },
+    {
       "date": "2026-05-28",
       "id": "34f012b4e0b66c81",
       "plays": 2
@@ -4749,6 +5011,11 @@
       "date": "2026-10-17",
       "id": "3bf6d1f31cb5a77e",
       "plays": 4
+    },
+    {
+      "date": "2026-12-27",
+      "id": "3c6f4f3f2b730d92",
+      "plays": 2
     },
     {
       "date": "2026-10-17",
@@ -5806,6 +6073,11 @@
       "plays": 1
     },
     {
+      "date": "2026-12-27",
+      "id": "52fbba00911a4a64",
+      "plays": 5
+    },
+    {
       "date": "2026-06-02",
       "id": "5389549d180ecfbb",
       "plays": 1
@@ -6004,6 +6276,11 @@
       "date": "2026-11-24",
       "id": "573c38df8e2d1ec6",
       "plays": 6
+    },
+    {
+      "date": "2026-12-27",
+      "id": "573c38df8e2d1ec6",
+      "plays": 1
     },
     {
       "date": "2026-10-17",
@@ -6631,6 +6908,11 @@
       "plays": 1
     },
     {
+      "date": "2026-12-27",
+      "id": "66ae4e98656ebc05",
+      "plays": 3
+    },
+    {
       "date": "2026-06-19",
       "id": "66f1191f973173af",
       "plays": 1
@@ -6734,6 +7016,11 @@
       "date": "2026-07-25",
       "id": "69893b6151536e96",
       "plays": 2
+    },
+    {
+      "date": "2026-12-27",
+      "id": "698a597b01f358a1",
+      "plays": 13
     },
     {
       "date": "2026-06-02",
@@ -7474,6 +7761,11 @@
       "date": "2026-12-22",
       "id": "7b0be24e3bd5c501",
       "plays": 1
+    },
+    {
+      "date": "2026-12-27",
+      "id": "7b0be24e3bd5c501",
+      "plays": 3
     },
     {
       "date": "2026-07-20",
@@ -8296,6 +8588,11 @@
       "plays": 1
     },
     {
+      "date": "2026-12-27",
+      "id": "8b0431acec6cff0d",
+      "plays": 2
+    },
+    {
       "date": "2026-10-17",
       "id": "8b3d4f7c9801cb11",
       "plays": 4
@@ -9009,6 +9306,11 @@
       "date": "2026-10-17",
       "id": "9c9c3abb3e504c8e",
       "plays": 4
+    },
+    {
+      "date": "2026-12-27",
+      "id": "9cb1333e32343866",
+      "plays": 1
     },
     {
       "date": "2026-10-30",
@@ -11981,6 +12283,11 @@
       "plays": 1
     },
     {
+      "date": "2026-12-27",
+      "id": "e0b44b1aaf47a16c",
+      "plays": 3
+    },
+    {
       "date": "2026-10-30",
       "id": "e0b78453fbd1204e",
       "plays": 9
@@ -12234,6 +12541,11 @@
       "date": "2026-08-12",
       "id": "e5bd67da6dd6614b",
       "plays": 1
+    },
+    {
+      "date": "2026-12-27",
+      "id": "e5d47af5858e23fa",
+      "plays": 2
     },
     {
       "date": "2026-08-29",
@@ -13081,6 +13393,11 @@
       "plays": 4
     },
     {
+      "date": "2026-12-27",
+      "id": "f662149fa26db43f",
+      "plays": 1
+    },
+    {
       "date": "2026-10-30",
       "id": "f6712cb55bd8c643",
       "plays": 9
@@ -13517,6 +13834,6 @@
     }
   ],
   "first_snapshot": "2026-04-18",
-  "latest_snapshot": "2026-12-26",
-  "snapshot_count": 222
+  "latest_snapshot": "2026-12-27",
+  "snapshot_count": 223
 }
