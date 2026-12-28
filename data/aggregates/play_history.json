@@ -574,7 +574,7 @@
     },
     "14d": {
       "days": 14,
-      "total_plays": 158,
+      "total_plays": 146,
       "top_artists": [
         {
           "artist": "Bon Entendeur",
@@ -583,10 +583,6 @@
         {
           "artist": "Jan Blomqvist",
           "plays": 22
-        },
-        {
-          "artist": "Boston Bun",
-          "plays": 16
         },
         {
           "artist": "Serge Gainsbourg",
@@ -611,6 +607,10 @@
         {
           "artist": "Glee Cast",
           "plays": 5
+        },
+        {
+          "artist": "Boston Bun",
+          "plays": 4
         },
         {
           "artist": "Boy Throb",
@@ -679,16 +679,16 @@
           "plays": 40
         },
         {
-          "genre": "Electronic",
-          "plays": 30
-        },
-        {
           "genre": "House",
           "plays": 23
         },
         {
           "genre": "Variete Francaise",
           "plays": 20
+        },
+        {
+          "genre": "Electronic",
+          "plays": 18
         },
         {
           "genre": "Dance",
@@ -741,12 +741,6 @@
           "genre": "House"
         },
         {
-          "song": "Missing You",
-          "artist": "Boston Bun",
-          "plays": 16,
-          "genre": "Electronic"
-        },
-        {
           "song": "S. S. in Uruguay",
           "artist": "Serge Gainsbourg",
           "plays": 14,
@@ -781,6 +775,12 @@
           "artist": "Glee Cast",
           "plays": 5,
           "genre": "mashup"
+        },
+        {
+          "song": "Missing You",
+          "artist": "Boston Bun",
+          "plays": 4,
+          "genre": "Electronic"
         },
         {
           "song": "4GETHER",
@@ -876,15 +876,15 @@
     },
     "30d": {
       "days": 30,
-      "total_plays": 261,
+      "total_plays": 245,
       "top_artists": [
         {
           "artist": "Bon Entendeur",
-          "plays": 71
+          "plays": 69
         },
         {
           "artist": "Boston Bun",
-          "plays": 47
+          "plays": 46
         },
         {
           "artist": "Jan Blomqvist",
@@ -904,10 +904,6 @@
         },
         {
           "artist": "Coldplay",
-          "plays": 6
-        },
-        {
-          "artist": "Sade",
           "plays": 6
         },
         {
@@ -936,14 +932,6 @@
         },
         {
           "artist": "Claudio Capéo",
-          "plays": 3
-        },
-        {
-          "artist": "Olivia Dean",
-          "plays": 3
-        },
-        {
-          "artist": "Saint Pepsi",
           "plays": 3
         },
         {
@@ -977,16 +965,28 @@
         {
           "artist": "Shakedown",
           "plays": 2
+        },
+        {
+          "artist": "Sinsémilia",
+          "plays": 2
+        },
+        {
+          "artist": "Synapson",
+          "plays": 2
+        },
+        {
+          "artist": "Alain Souchon",
+          "plays": 2
         }
       ],
       "top_genres": [
         {
           "genre": "mashup",
-          "plays": 77
+          "plays": 74
         },
         {
           "genre": "Electronic",
-          "plays": 63
+          "plays": 62
         },
         {
           "genre": "House",
@@ -1006,7 +1006,7 @@
         },
         {
           "genre": "Pop",
-          "plays": 14
+          "plays": 11
         },
         {
           "genre": "Soundtrack",
@@ -1015,18 +1015,6 @@
         {
           "genre": "Indie",
           "plays": 4
-        },
-        {
-          "genre": "R & B",
-          "plays": 3
-        },
-        {
-          "genre": "Vaporwave",
-          "plays": 3
-        },
-        {
-          "genre": "Soul",
-          "plays": 3
         },
         {
           "genre": "Future Funk",
@@ -1061,13 +1049,13 @@
         {
           "song": "Decade Mixtape 2010's",
           "artist": "Bon Entendeur",
-          "plays": 71,
+          "plays": 69,
           "genre": "mashup"
         },
         {
           "song": "Missing You",
           "artist": "Boston Bun",
-          "plays": 47,
+          "plays": 46,
           "genre": "Electronic"
         },
         {
@@ -1137,18 +1125,6 @@
           "genre": "Variete Francaise"
         },
         {
-          "song": "Man I Need",
-          "artist": "Olivia Dean",
-          "plays": 3,
-          "genre": "R & B"
-        },
-        {
-          "song": "Enjoy yourself",
-          "artist": "Saint Pepsi",
-          "plays": 3,
-          "genre": "Vaporwave"
-        },
-        {
           "song": "Don't Panic",
           "artist": "Coldplay",
           "plays": 3,
@@ -1167,22 +1143,10 @@
           "genre": "Electronic"
         },
         {
-          "song": "Hang On To Your Love",
-          "artist": "Sade",
-          "plays": 3,
-          "genre": "Pop"
-        },
-        {
           "song": "Trouble",
           "artist": "Coldplay",
           "plays": 3,
           "genre": "Alternative"
-        },
-        {
-          "song": "Paradise",
-          "artist": "Sade",
-          "plays": 3,
-          "genre": "Soul"
         },
         {
           "song": "Tropical Coctel (ft. tuuwa)",
@@ -1207,6 +1171,30 @@
           "artist": "Shakira",
           "plays": 2,
           "genre": "Pop"
+        },
+        {
+          "song": "Autobahn (Horalion Remix)",
+          "artist": "Horalion & Kraftwek",
+          "plays": 2,
+          "genre": "Electronic"
+        },
+        {
+          "song": "At Night (Alan Braxe Remix)",
+          "artist": "Shakedown",
+          "plays": 2,
+          "genre": "Dance"
+        },
+        {
+          "song": "Tout le bonheur du monde",
+          "artist": "Sinsémilia",
+          "plays": 2,
+          "genre": "Reggae"
+        },
+        {
+          "song": "Soro Te Karaba (feat. Victor Démé)",
+          "artist": "Synapson",
+          "plays": 2,
+          "genre": "World"
         }
       ]
     },
@@ -1572,7 +1560,7 @@
     },
     "180d": {
       "days": 180,
-      "total_plays": 7565,
+      "total_plays": 7564,
       "top_artists": [
         {
           "artist": "Purple Disco Machine",
@@ -1588,7 +1576,7 @@
         },
         {
           "artist": "Bon Entendeur",
-          "plays": 218
+          "plays": 217
         },
         {
           "artist": "Anri",
@@ -1706,7 +1694,7 @@
         },
         {
           "genre": "mashup",
-          "plays": 251
+          "plays": 250
         },
         {
           "genre": "Comedy",
@@ -13834,6 +13822,6 @@
     }
   ],
   "first_snapshot": "2026-04-18",
-  "latest_snapshot": "2026-12-27",
-  "snapshot_count": 223
+  "latest_snapshot": "2026-12-28",
+  "snapshot_count": 224
 }
