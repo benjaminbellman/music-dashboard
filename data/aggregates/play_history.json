@@ -379,12 +379,16 @@
     {
       "date": "2026-12-27",
       "plays": 61
+    },
+    {
+      "date": "2026-12-29",
+      "plays": 4
     }
   ],
   "windows": {
     "3d": {
       "days": 3,
-      "total_plays": 61,
+      "total_plays": 65,
       "top_artists": [
         {
           "artist": "Jan Blomqvist",
@@ -408,6 +412,10 @@
         },
         {
           "artist": "Kazy Lambist",
+          "plays": 3
+        },
+        {
+          "artist": "Bertrand Burgalat",
           "plays": 3
         },
         {
@@ -435,6 +443,10 @@
           "plays": 1
         },
         {
+          "artist": "Bon Entendeur",
+          "plays": 1
+        },
+        {
           "artist": "HypnoLove & L'Impératrice",
           "plays": 1
         },
@@ -458,7 +470,7 @@
         },
         {
           "genre": "Variete Francaise",
-          "plays": 3
+          "plays": 6
         },
         {
           "genre": "Electronic",
@@ -477,12 +489,12 @@
           "plays": 2
         },
         {
-          "genre": "French Pop",
+          "genre": "mashup",
           "plays": 2
         },
         {
-          "genre": "mashup",
-          "plays": 1
+          "genre": "French Pop",
+          "plays": 2
         }
       ],
       "top_tracks": [
@@ -523,6 +535,12 @@
           "genre": "Indie"
         },
         {
+          "song": "L'homme idéal (Yuksek Radio Edit)",
+          "artist": "Bertrand Burgalat",
+          "plays": 3,
+          "genre": "Variete Francaise"
+        },
+        {
           "song": "Qu'est ce qu'il me restera",
           "artist": "Claudio Capéo",
           "plays": 2,
@@ -559,6 +577,12 @@
           "genre": "House"
         },
         {
+          "song": "Decade Mixtape 2010's",
+          "artist": "Bon Entendeur",
+          "plays": 1,
+          "genre": "mashup"
+        },
+        {
           "song": "La piscine (L'Impératrice Remix)",
           "artist": "HypnoLove & L'Impératrice",
           "plays": 1,
@@ -574,11 +598,11 @@
     },
     "14d": {
       "days": 14,
-      "total_plays": 146,
+      "total_plays": 150,
       "top_artists": [
         {
           "artist": "Bon Entendeur",
-          "plays": 35
+          "plays": 36
         },
         {
           "artist": "Jan Blomqvist",
@@ -602,6 +626,10 @@
         },
         {
           "artist": "Troye Sivan",
+          "plays": 5
+        },
+        {
+          "artist": "Bertrand Burgalat",
           "plays": 5
         },
         {
@@ -645,10 +673,6 @@
           "plays": 2
         },
         {
-          "artist": "Bertrand Burgalat",
-          "plays": 2
-        },
-        {
           "artist": "Dexter Winsel",
           "plays": 1
         },
@@ -676,15 +700,15 @@
       "top_genres": [
         {
           "genre": "mashup",
-          "plays": 40
+          "plays": 41
+        },
+        {
+          "genre": "Variete Francaise",
+          "plays": 23
         },
         {
           "genre": "House",
           "plays": 23
-        },
-        {
-          "genre": "Variete Francaise",
-          "plays": 20
         },
         {
           "genre": "Electronic",
@@ -731,7 +755,7 @@
         {
           "song": "Decade Mixtape 2010's",
           "artist": "Bon Entendeur",
-          "plays": 35,
+          "plays": 36,
           "genre": "mashup"
         },
         {
@@ -769,6 +793,12 @@
           "artist": "Troye Sivan",
           "plays": 5,
           "genre": "Pop"
+        },
+        {
+          "song": "L'homme idéal (Yuksek Radio Edit)",
+          "artist": "Bertrand Burgalat",
+          "plays": 5,
+          "genre": "Variete Francaise"
         },
         {
           "song": "Survivor × I Will Survive Slowed & Reverb",
@@ -831,12 +861,6 @@
           "genre": "French Pop"
         },
         {
-          "song": "L'homme idéal (Yuksek Radio Edit)",
-          "artist": "Bertrand Burgalat",
-          "plays": 2,
-          "genre": "Variete Francaise"
-        },
-        {
           "song": "The Sweetest Pain",
           "artist": "Dexter Winsel",
           "plays": 1,
@@ -876,11 +900,11 @@
     },
     "30d": {
       "days": 30,
-      "total_plays": 245,
+      "total_plays": 249,
       "top_artists": [
         {
           "artist": "Bon Entendeur",
-          "plays": 69
+          "plays": 70
         },
         {
           "artist": "Boston Bun",
@@ -916,6 +940,10 @@
         },
         {
           "artist": "Moby",
+          "plays": 5
+        },
+        {
+          "artist": "Bertrand Burgalat",
           "plays": 5
         },
         {
@@ -973,28 +1001,24 @@
         {
           "artist": "Synapson",
           "plays": 2
-        },
-        {
-          "artist": "Alain Souchon",
-          "plays": 2
         }
       ],
       "top_genres": [
         {
           "genre": "mashup",
-          "plays": 74
+          "plays": 75
         },
         {
           "genre": "Electronic",
           "plays": 62
         },
         {
-          "genre": "House",
+          "genre": "Variete Francaise",
           "plays": 23
         },
         {
-          "genre": "Variete Francaise",
-          "plays": 20
+          "genre": "House",
+          "plays": 23
         },
         {
           "genre": "Dance",
@@ -1049,7 +1073,7 @@
         {
           "song": "Decade Mixtape 2010's",
           "artist": "Bon Entendeur",
-          "plays": 69,
+          "plays": 70,
           "genre": "mashup"
         },
         {
@@ -1099,6 +1123,12 @@
           "artist": "Moby",
           "plays": 5,
           "genre": "Alternative"
+        },
+        {
+          "song": "L'homme idéal (Yuksek Radio Edit)",
+          "artist": "Bertrand Burgalat",
+          "plays": 5,
+          "genre": "Variete Francaise"
         },
         {
           "song": "Survivor × I Will Survive Slowed & Reverb",
@@ -1189,22 +1219,16 @@
           "artist": "Sinsémilia",
           "plays": 2,
           "genre": "Reggae"
-        },
-        {
-          "song": "Soro Te Karaba (feat. Victor Démé)",
-          "artist": "Synapson",
-          "plays": 2,
-          "genre": "World"
         }
       ]
     },
     "90d": {
       "days": 90,
-      "total_plays": 4810,
+      "total_plays": 4814,
       "top_artists": [
         {
           "artist": "Bon Entendeur",
-          "plays": 190
+          "plays": 191
         },
         {
           "artist": "Daft Punk",
@@ -1326,7 +1350,7 @@
         },
         {
           "genre": "Variete Francaise",
-          "plays": 296
+          "plays": 299
         },
         {
           "genre": "Hip Hop/Rap",
@@ -1334,7 +1358,7 @@
         },
         {
           "genre": "mashup",
-          "plays": 157
+          "plays": 158
         },
         {
           "genre": "Comedy",
@@ -1409,7 +1433,7 @@
         {
           "song": "Decade Mixtape 2010's",
           "artist": "Bon Entendeur",
-          "plays": 77,
+          "plays": 78,
           "genre": "mashup"
         },
         {
@@ -1560,7 +1584,7 @@
     },
     "180d": {
       "days": 180,
-      "total_plays": 7564,
+      "total_plays": 7568,
       "top_artists": [
         {
           "artist": "Purple Disco Machine",
@@ -1576,7 +1600,7 @@
         },
         {
           "artist": "Bon Entendeur",
-          "plays": 217
+          "plays": 218
         },
         {
           "artist": "Anri",
@@ -1678,7 +1702,7 @@
         },
         {
           "genre": "Variete Francaise",
-          "plays": 513
+          "plays": 516
         },
         {
           "genre": "Alternative",
@@ -1694,7 +1718,7 @@
         },
         {
           "genre": "mashup",
-          "plays": 250
+          "plays": 251
         },
         {
           "genre": "Comedy",
@@ -1775,7 +1799,7 @@
         {
           "song": "Decade Mixtape 2010's",
           "artist": "Bon Entendeur",
-          "plays": 77,
+          "plays": 78,
           "genre": "mashup"
         },
         {
@@ -1920,7 +1944,7 @@
     },
     "365d": {
       "days": 365,
-      "total_plays": 9789,
+      "total_plays": 9793,
       "top_artists": [
         {
           "artist": "Daft Punk",
@@ -1932,7 +1956,7 @@
         },
         {
           "artist": "Bon Entendeur",
-          "plays": 255
+          "plays": 256
         },
         {
           "artist": "Kungs",
@@ -2038,7 +2062,7 @@
         },
         {
           "genre": "Variete Francaise",
-          "plays": 715
+          "plays": 718
         },
         {
           "genre": "Alternative",
@@ -2058,7 +2082,7 @@
         },
         {
           "genre": "mashup",
-          "plays": 284
+          "plays": 285
         },
         {
           "genre": "City Pop",
@@ -2141,7 +2165,7 @@
         {
           "song": "Decade Mixtape 2010's",
           "artist": "Bon Entendeur",
-          "plays": 77,
+          "plays": 78,
           "genre": "mashup"
         },
         {
@@ -9081,6 +9105,11 @@
       "plays": 24
     },
     {
+      "date": "2026-12-29",
+      "id": "97bbc1dc11c86f78",
+      "plays": 1
+    },
+    {
       "date": "2026-07-04",
       "id": "97c172fcc502b663",
       "plays": 14
@@ -12871,6 +12900,11 @@
       "plays": 2
     },
     {
+      "date": "2026-12-29",
+      "id": "ed022d7ae6663df6",
+      "plays": 3
+    },
+    {
       "date": "2026-07-20",
       "id": "ed0d98980892fec8",
       "plays": 1
@@ -13822,6 +13856,6 @@
     }
   ],
   "first_snapshot": "2026-04-18",
-  "latest_snapshot": "2026-12-28",
-  "snapshot_count": 224
+  "latest_snapshot": "2026-12-29",
+  "snapshot_count": 225
 }
