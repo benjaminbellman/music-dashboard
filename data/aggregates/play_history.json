@@ -388,152 +388,28 @@
   "windows": {
     "3d": {
       "days": 3,
-      "total_plays": 65,
+      "total_plays": 4,
       "top_artists": [
-        {
-          "artist": "Jan Blomqvist",
-          "plays": 21
-        },
-        {
-          "artist": "Kylie Minogue",
-          "plays": 13
-        },
-        {
-          "artist": "Troye Sivan",
-          "plays": 5
-        },
-        {
-          "artist": "Boston Bun",
-          "plays": 3
-        },
-        {
-          "artist": "Boy Throb",
-          "plays": 3
-        },
-        {
-          "artist": "Kazy Lambist",
-          "plays": 3
-        },
         {
           "artist": "Bertrand Burgalat",
           "plays": 3
         },
         {
-          "artist": "Claudio Capéo",
-          "plays": 2
-        },
-        {
-          "artist": "Ace of Base",
-          "plays": 2
-        },
-        {
-          "artist": "Lamchopz",
-          "plays": 2
-        },
-        {
-          "artist": "Xinobi",
-          "plays": 2
-        },
-        {
-          "artist": "Alain Souchon",
-          "plays": 2
-        },
-        {
-          "artist": "Global Communication",
-          "plays": 1
-        },
-        {
           "artist": "Bon Entendeur",
-          "plays": 1
-        },
-        {
-          "artist": "HypnoLove & L'Impératrice",
-          "plays": 1
-        },
-        {
-          "artist": "Glee Cast",
           "plays": 1
         }
       ],
       "top_genres": [
         {
-          "genre": "House",
-          "plays": 22
-        },
-        {
-          "genre": "Dance",
-          "plays": 15
-        },
-        {
-          "genre": "Pop",
-          "plays": 8
-        },
-        {
           "genre": "Variete Francaise",
-          "plays": 6
-        },
-        {
-          "genre": "Electronic",
           "plays": 3
-        },
-        {
-          "genre": "Indie",
-          "plays": 3
-        },
-        {
-          "genre": "Europop",
-          "plays": 2
-        },
-        {
-          "genre": "Alternative",
-          "plays": 2
         },
         {
           "genre": "mashup",
-          "plays": 2
-        },
-        {
-          "genre": "French Pop",
-          "plays": 2
+          "plays": 1
         }
       ],
       "top_tracks": [
-        {
-          "song": "I don´t think about you (Original Mix)",
-          "artist": "Jan Blomqvist",
-          "plays": 21,
-          "genre": "House"
-        },
-        {
-          "song": "Light Years (From the Infinite Disco Livestream)",
-          "artist": "Kylie Minogue",
-          "plays": 13,
-          "genre": "Dance"
-        },
-        {
-          "song": "Rush",
-          "artist": "Troye Sivan",
-          "plays": 5,
-          "genre": "Pop"
-        },
-        {
-          "song": "Missing You",
-          "artist": "Boston Bun",
-          "plays": 3,
-          "genre": "Electronic"
-        },
-        {
-          "song": "4GETHER",
-          "artist": "Boy Throb",
-          "plays": 3,
-          "genre": "Pop"
-        },
-        {
-          "song": "Doing Yoga",
-          "artist": "Kazy Lambist",
-          "plays": 3,
-          "genre": "Indie"
-        },
         {
           "song": "L'homme idéal (Yuksek Radio Edit)",
           "artist": "Bertrand Burgalat",
@@ -541,56 +417,8 @@
           "genre": "Variete Francaise"
         },
         {
-          "song": "Qu'est ce qu'il me restera",
-          "artist": "Claudio Capéo",
-          "plays": 2,
-          "genre": "Variete Francaise"
-        },
-        {
-          "song": "Happy Nation",
-          "artist": "Ace of Base",
-          "plays": 2,
-          "genre": "Europop"
-        },
-        {
-          "song": "Nights Out",
-          "artist": "Lamchopz",
-          "plays": 2,
-          "genre": "Alternative"
-        },
-        {
-          "song": "Far Away Place (Rampa Remix)",
-          "artist": "Xinobi & Rampas",
-          "plays": 2,
-          "genre": "Dance"
-        },
-        {
-          "song": "Et si en plus y'a personne",
-          "artist": "Alain Souchon",
-          "plays": 2,
-          "genre": "French Pop"
-        },
-        {
-          "song": "The Way (Secret Ingredients Mix)",
-          "artist": "Global Communication",
-          "plays": 1,
-          "genre": "House"
-        },
-        {
           "song": "Decade Mixtape 2010's",
           "artist": "Bon Entendeur",
-          "plays": 1,
-          "genre": "mashup"
-        },
-        {
-          "song": "La piscine (L'Impératrice Remix)",
-          "artist": "HypnoLove & L'Impératrice",
-          "plays": 1,
-          "genre": "Variete Francaise"
-        },
-        {
-          "song": "Survivor × I Will Survive Slowed & Reverb",
-          "artist": "Glee Cast",
           "plays": 1,
           "genre": "mashup"
         }
@@ -598,11 +426,11 @@
     },
     "14d": {
       "days": 14,
-      "total_plays": 150,
+      "total_plays": 148,
       "top_artists": [
         {
           "artist": "Bon Entendeur",
-          "plays": 36
+          "plays": 35
         },
         {
           "artist": "Jan Blomqvist",
@@ -637,10 +465,6 @@
           "plays": 5
         },
         {
-          "artist": "Boston Bun",
-          "plays": 4
-        },
-        {
           "artist": "Boy Throb",
           "plays": 4
         },
@@ -650,6 +474,10 @@
         },
         {
           "artist": "Claudio Capéo",
+          "plays": 3
+        },
+        {
+          "artist": "Boston Bun",
           "plays": 3
         },
         {
@@ -700,7 +528,7 @@
       "top_genres": [
         {
           "genre": "mashup",
-          "plays": 41
+          "plays": 40
         },
         {
           "genre": "Variete Francaise",
@@ -712,7 +540,7 @@
         },
         {
           "genre": "Electronic",
-          "plays": 18
+          "plays": 17
         },
         {
           "genre": "Dance",
@@ -755,7 +583,7 @@
         {
           "song": "Decade Mixtape 2010's",
           "artist": "Bon Entendeur",
-          "plays": 36,
+          "plays": 35,
           "genre": "mashup"
         },
         {
@@ -807,12 +635,6 @@
           "genre": "mashup"
         },
         {
-          "song": "Missing You",
-          "artist": "Boston Bun",
-          "plays": 4,
-          "genre": "Electronic"
-        },
-        {
           "song": "4GETHER",
           "artist": "Boy Throb",
           "plays": 4,
@@ -829,6 +651,12 @@
           "artist": "Claudio Capéo",
           "plays": 3,
           "genre": "Variete Francaise"
+        },
+        {
+          "song": "Missing You",
+          "artist": "Boston Bun",
+          "plays": 3,
+          "genre": "Electronic"
         },
         {
           "song": "Far Away Place (Rampa Remix)",
@@ -1584,23 +1412,23 @@
     },
     "180d": {
       "days": 180,
-      "total_plays": 7568,
+      "total_plays": 7556,
       "top_artists": [
         {
           "artist": "Purple Disco Machine",
-          "plays": 274
+          "plays": 264
         },
         {
           "artist": "Daft Punk",
           "plays": 234
         },
         {
-          "artist": "Kungs",
-          "plays": 224
-        },
-        {
           "artist": "Bon Entendeur",
           "plays": 218
+        },
+        {
+          "artist": "Kungs",
+          "plays": 214
         },
         {
           "artist": "Anri",
@@ -1639,15 +1467,15 @@
           "plays": 53
         },
         {
-          "artist": "Demon",
-          "plays": 51
-        },
-        {
           "artist": "Avicii",
           "plays": 49
         },
         {
           "artist": "David Guetta",
+          "plays": 49
+        },
+        {
+          "artist": "Demon",
           "plays": 49
         },
         {
@@ -1690,7 +1518,7 @@
       "top_genres": [
         {
           "genre": "Dance",
-          "plays": 1621
+          "plays": 1609
         },
         {
           "genre": "Pop",
@@ -1793,7 +1621,7 @@
         {
           "song": "Substitution (Official Music Video) ft. Julian Perretta",
           "artist": "Kungs & Purple Disco Machine",
-          "plays": 220,
+          "plays": 210,
           "genre": "Dance"
         },
         {
@@ -1823,7 +1651,7 @@
         {
           "song": "Blunted People",
           "artist": "Demon",
-          "plays": 50,
+          "plays": 48,
           "genre": "Dance"
         },
         {
@@ -13856,6 +13684,6 @@
     }
   ],
   "first_snapshot": "2026-04-18",
-  "latest_snapshot": "2026-12-29",
-  "snapshot_count": 225
+  "latest_snapshot": "2026-12-30",
+  "snapshot_count": 226
 }
