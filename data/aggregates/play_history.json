@@ -1412,15 +1412,15 @@
     },
     "180d": {
       "days": 180,
-      "total_plays": 7556,
+      "total_plays": 7496,
       "top_artists": [
         {
           "artist": "Purple Disco Machine",
-          "plays": 264
+          "plays": 240
         },
         {
           "artist": "Daft Punk",
-          "plays": 234
+          "plays": 220
         },
         {
           "artist": "Bon Entendeur",
@@ -1428,7 +1428,7 @@
         },
         {
           "artist": "Kungs",
-          "plays": 214
+          "plays": 190
         },
         {
           "artist": "Anri",
@@ -1518,15 +1518,15 @@
       "top_genres": [
         {
           "genre": "Dance",
-          "plays": 1609
+          "plays": 1579
         },
         {
           "genre": "Pop",
-          "plays": 1289
+          "plays": 1273
         },
         {
           "genre": "Electronic",
-          "plays": 750
+          "plays": 736
         },
         {
           "genre": "Variete Francaise",
@@ -1621,7 +1621,7 @@
         {
           "song": "Substitution (Official Music Video) ft. Julian Perretta",
           "artist": "Kungs & Purple Disco Machine",
-          "plays": 210,
+          "plays": 186,
           "genre": "Dance"
         },
         {
@@ -13684,6 +13684,6 @@
     }
   ],
   "first_snapshot": "2026-04-18",
-  "latest_snapshot": "2026-12-30",
-  "snapshot_count": 226
+  "latest_snapshot": "2026-12-31",
+  "snapshot_count": 227
 }
