@@ -383,50 +383,35 @@
     {
       "date": "2026-12-29",
       "plays": 4
+    },
+    {
+      "date": "2027-01-01",
+      "plays": 1
     }
   ],
   "windows": {
     "3d": {
       "days": 3,
-      "total_plays": 4,
-      "top_artists": [
-        {
-          "artist": "Bertrand Burgalat",
-          "plays": 3
-        },
-        {
-          "artist": "Bon Entendeur",
-          "plays": 1
-        }
-      ],
+      "total_plays": 1,
+      "top_artists": [],
       "top_genres": [
         {
-          "genre": "Variete Francaise",
-          "plays": 3
-        },
-        {
-          "genre": "mashup",
+          "genre": "Unspecified",
           "plays": 1
         }
       ],
       "top_tracks": [
         {
-          "song": "L'homme idéal (Yuksek Radio Edit)",
-          "artist": "Bertrand Burgalat",
-          "plays": 3,
-          "genre": "Variete Francaise"
-        },
-        {
-          "song": "Decade Mixtape 2010's",
-          "artist": "Bon Entendeur",
+          "song": "2010s Ben Mixtape - v55",
+          "artist": "",
           "plays": 1,
-          "genre": "mashup"
+          "genre": "Unspecified"
         }
       ]
     },
     "14d": {
       "days": 14,
-      "total_plays": 148,
+      "total_plays": 135,
       "top_artists": [
         {
           "artist": "Bon Entendeur",
@@ -435,10 +420,6 @@
         {
           "artist": "Jan Blomqvist",
           "plays": 22
-        },
-        {
-          "artist": "Serge Gainsbourg",
-          "plays": 14
         },
         {
           "artist": "Kylie Minogue",
@@ -531,10 +512,6 @@
           "plays": 40
         },
         {
-          "genre": "Variete Francaise",
-          "plays": 23
-        },
-        {
           "genre": "House",
           "plays": 23
         },
@@ -545,6 +522,10 @@
         {
           "genre": "Dance",
           "plays": 16
+        },
+        {
+          "genre": "Variete Francaise",
+          "plays": 9
         },
         {
           "genre": "Pop",
@@ -577,6 +558,10 @@
         {
           "genre": "Soft Rock",
           "plays": 1
+        },
+        {
+          "genre": "Unspecified",
+          "plays": 1
         }
       ],
       "top_tracks": [
@@ -591,12 +576,6 @@
           "artist": "Jan Blomqvist",
           "plays": 22,
           "genre": "House"
-        },
-        {
-          "song": "S. S. in Uruguay",
-          "artist": "Serge Gainsbourg",
-          "plays": 14,
-          "genre": "Variete Francaise"
         },
         {
           "song": "Light Years (From the Infinite Disco Livestream)",
@@ -719,6 +698,12 @@
           "genre": "Variete Francaise"
         },
         {
+          "song": "2010s Ben Mixtape - v55",
+          "artist": "",
+          "plays": 1,
+          "genre": "Unspecified"
+        },
+        {
           "song": "Burning Down the House (2003 Remaster)",
           "artist": "Talking Heads",
           "plays": 1,
@@ -728,7 +713,7 @@
     },
     "30d": {
       "days": 30,
-      "total_plays": 249,
+      "total_plays": 250,
       "top_artists": [
         {
           "artist": "Bon Entendeur",
@@ -895,6 +880,10 @@
         {
           "genre": "Soft Rock",
           "plays": 1
+        },
+        {
+          "genre": "Unspecified",
+          "plays": 1
         }
       ],
       "top_tracks": [
@@ -1052,7 +1041,7 @@
     },
     "90d": {
       "days": 90,
-      "total_plays": 4814,
+      "total_plays": 4815,
       "top_artists": [
         {
           "artist": "Bon Entendeur",
@@ -1412,11 +1401,11 @@
     },
     "180d": {
       "days": 180,
-      "total_plays": 7496,
+      "total_plays": 7393,
       "top_artists": [
         {
           "artist": "Purple Disco Machine",
-          "plays": 240
+          "plays": 232
         },
         {
           "artist": "Daft Punk",
@@ -1428,7 +1417,7 @@
         },
         {
           "artist": "Kungs",
-          "plays": 190
+          "plays": 182
         },
         {
           "artist": "Anri",
@@ -1453,10 +1442,6 @@
         {
           "artist": "DJ Alex Man, PHURS, Andreea Flavia",
           "plays": 56
-        },
-        {
-          "artist": "Oliver Tree & Robin Schulz",
-          "plays": 55
         },
         {
           "artist": "Britney Spears",
@@ -1487,10 +1472,6 @@
           "plays": 47
         },
         {
-          "artist": "France Football Anthem",
-          "plays": 45
-        },
-        {
           "artist": "The Weeknd",
           "plays": 44
         },
@@ -1513,12 +1494,20 @@
         {
           "artist": "Illit",
           "plays": 43
+        },
+        {
+          "artist": "Global Communication",
+          "plays": 40
+        },
+        {
+          "artist": "Beachcrimes & Tia Tia",
+          "plays": 40
         }
       ],
       "top_genres": [
         {
           "genre": "Dance",
-          "plays": 1579
+          "plays": 1523
         },
         {
           "genre": "Pop",
@@ -1530,7 +1519,7 @@
         },
         {
           "genre": "Variete Francaise",
-          "plays": 516
+          "plays": 500
         },
         {
           "genre": "Alternative",
@@ -1542,7 +1531,7 @@
         },
         {
           "genre": "Hip Hop/Rap",
-          "plays": 357
+          "plays": 333
         },
         {
           "genre": "mashup",
@@ -1621,7 +1610,7 @@
         {
           "song": "Substitution (Official Music Video) ft. Julian Perretta",
           "artist": "Kungs & Purple Disco Machine",
-          "plays": 186,
+          "plays": 178,
           "genre": "Dance"
         },
         {
@@ -1634,12 +1623,6 @@
           "song": "Me And My Broken Heart",
           "artist": "DJ Alex Man, PHURS, Andreea Flavia",
           "plays": 56,
-          "genre": "Dance"
-        },
-        {
-          "song": "Miss You",
-          "artist": "Oliver Tree & Robin Schulz",
-          "plays": 55,
           "genre": "Dance"
         },
         {
@@ -1661,12 +1644,6 @@
           "genre": "Electronic"
         },
         {
-          "song": "Sous les lumières de Paris",
-          "artist": "France Football Anthem",
-          "plays": 45,
-          "genre": "Variete Francaise"
-        },
-        {
           "song": "Don't Do Me Like That",
           "artist": "Tom Petty & the Heartbreakers",
           "plays": 44,
@@ -1677,12 +1654,6 @@
           "artist": "Illit",
           "plays": 43,
           "genre": "K-Pop"
-        },
-        {
-          "song": "GUT GENUG",
-          "artist": "KITSCHKRIEG feat. BLUMENGARTEN & SHIRIN DAVID",
-          "plays": 41,
-          "genre": "Hip Hop/Rap"
         },
         {
           "song": "The Way (Secret Ingredients Mix)",
@@ -1727,6 +1698,12 @@
           "genre": "City Pop"
         },
         {
+          "song": "Miss You",
+          "artist": "Oliver Tree & Robin Schulz",
+          "plays": 31,
+          "genre": "Dance"
+        },
+        {
           "song": "Tell Me Why",
           "artist": "Supermode",
           "plays": 30,
@@ -1743,6 +1720,12 @@
           "artist": "TR3N TEN",
           "plays": 30,
           "genre": "Comedy"
+        },
+        {
+          "song": "Sous les lumières de Paris",
+          "artist": "France Football Anthem",
+          "plays": 29,
+          "genre": "Variete Francaise"
         },
         {
           "song": "Margaritaville",
@@ -1767,12 +1750,18 @@
           "artist": "Knightlife",
           "plays": 24,
           "genre": "Electronic"
+        },
+        {
+          "song": "Me Against the Music (feat. Madonna)",
+          "artist": "Britney Spears",
+          "plays": 24,
+          "genre": "Pop"
         }
       ]
     },
     "365d": {
       "days": 365,
-      "total_plays": 9793,
+      "total_plays": 9794,
       "top_artists": [
         {
           "artist": "Daft Punk",
@@ -10868,6 +10857,11 @@
       "plays": 6
     },
     {
+      "date": "2027-01-01",
+      "id": "c71cfb0ac5ed6ef4",
+      "plays": 1
+    },
+    {
       "date": "2026-05-21",
       "id": "c726f060de43aa05",
       "plays": 1
@@ -13684,6 +13678,6 @@
     }
   ],
   "first_snapshot": "2026-04-18",
-  "latest_snapshot": "2026-12-31",
-  "snapshot_count": 227
+  "latest_snapshot": "2027-01-01",
+  "snapshot_count": 228
 }
